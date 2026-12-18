@@ -11,7 +11,7 @@ const GITHUB_REPO = 'Evicten/evicten-research';
 const KEY = 'vi:state';
 
 /* ---------------- persistence ---------------- */
-const defaults = () => ({ projects: null, progress: {}, watched: {}, later: [], userLib: [], arxivLast: '', arxivMuted: {}, seeded: {}, starred: {}, autoplay: true });
+const defaults = () => ({ projects: null, progress: {}, watched: {}, later: [], userLib: [], arxivLast: '', arxivMuted: {}, seeded: {}, starred: {}, removed: {}, autoplay: true });
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 let saveTimer;
@@ -29,7 +29,12 @@ const hash = str => { let h = 0; for (const c of str) h = (h * 31 + c.charCodeAt
 const parseYT = s => { s = (s || '').trim(); const m = s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/) || s.match(/^([\w-]{11})$/); return m ? m[1] : null; };
 const parseArxiv = s => { s = (s || '').trim(); const m = s.match(/(?:arxiv\.org\/(?:abs|pdf|html)\/|arxiv:|^)(\d{4}\.\d{4,5}|[a-z-]+(?:\.[A-Z]{2})?\/\d{7})(?:v\d+)?(?:\.pdf)?\/?$/i); return m ? m[1] : null; };
 const parseDOI = s => { const m = (s || '').trim().match(/(?:doi\.org\/|doi:\s*|^)(10\.\d{4,9}\/\S+)$/i); return m ? m[1] : null; };
-const toast = msg => { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); };
+// toast(msg) shows a short message; toast(msg, {label, fn}) adds a button (e.g. Undo) and stays a little longer
+const toast = (msg, act) => {
+  const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.t);
+  if (act) { const b = document.createElement('button'); b.className = 'toast-act'; b.textContent = act.label; b.onclick = () => { t.hidden = true; act.fn(); }; t.append(' ', b); }
+  toast.t = setTimeout(() => t.hidden = true, act ? 6000 : 2200);
+};
 const fmtDate = iso => iso ? new Date(iso + 'T12:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
 const fmtDay = iso => iso ? new Date(iso + 'T12:00').toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' }) : '';
 const todayISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -38,17 +43,27 @@ const shortAuthors = (list, n = 3) => { const a = Array.isArray(list) ? list : S
 
 /* ---------------- data ---------------- */
 let LIB = { topics: [], notes: [], books: [] }, VT = { topics: [], series: [], videos: [] }, ARX = { papers: [] }, AUTH = { groups: [], authors: [] }, SEED = { projects: [] };
-let VMAP = new Map(), SERIES = new Map(), TOPICS = new Map(), AMAP = new Map(), LMAP = new Map();
+let VT_ALL = VT, VALL = new Map(), VMAP = new Map(), SERIES = new Map(), TOPICS = new Map(), AMAP = new Map(), LMAP = new Map();
 async function loadData() {
   const get = async (f, fb) => { try { const r = await fetch(`data/${f}`, { cache: 'no-cache' }); return r.ok ? await r.json() : fb; } catch (e) { return fb; } };
   [LIB, VT, ARX, AUTH, SEED] = await Promise.all([get('library.json', LIB), get('vitube.json', VT), get('arxiv.json', ARX), get('authors.json', AUTH), get('projects.json', SEED)]);
-  VMAP = new Map(VT.videos.map(v => [v.id, v]));
-  SERIES = new Map(VT.series.map(s => [s.id, s]));
-  for (const s of VT.series) s.videos.forEach((id, i) => { const v = VMAP.get(id); if (v && !v.series) { v.series = s.id; v.part = i + 1; } });
+  VT_ALL = VT; VALL = new Map(VT_ALL.videos.map(v => [v.id, v]));
+  applyRemoved();
   TOPICS = new Map([...LIB.topics, ...VT.topics].map(t => [t.id, t]));
   AMAP = new Map(AUTH.authors.map(a => [a.id, a]));
   rebuildLib();
   seedProjects();
+}
+// The Seminars catalog without what you removed (S.removed: video or course id -> time).
+// VT, VMAP and SERIES hold what is shown; VT_ALL and VALL keep the full catalog, for the Removed list.
+function applyRemoved() {
+  const gone = S.removed || {};
+  const videos = VT_ALL.videos.filter(v => !gone[v.id]).map(v => { const c = { ...v }; delete c.series; delete c.part; return c; });
+  VMAP = new Map(videos.map(v => [v.id, v]));
+  const series = VT_ALL.series.filter(s => !gone[s.id]).map(s => ({ ...s, videos: s.videos.filter(id => VMAP.has(id)) })).filter(s => s.videos.length);
+  SERIES = new Map(series.map(s => [s.id, s]));
+  for (const s of series) s.videos.forEach((id, i) => { const v = VMAP.get(id); if (v && !v.series) { v.series = s.id; v.part = i + 1; } });
+  VT = { ...VT_ALL, series, videos };
 }
 // Projects and reading-list items in data/projects.json are added to the personal lists once each.
 // S.seeded remembers what was added, so an item or project that you delete never comes back,
@@ -376,6 +391,23 @@ document.addEventListener('click', e => {
   const id = b.dataset.star; if (S.starred[id]) delete S.starred[id]; else S.starred[id] = Date.now();
   save(); render(true);
 });
+const isRemoved = id => !!(S.removed && S.removed[id]);
+const removeBtn = (id, cls = 'rm-btn') => isRemoved(id)
+  ? `<button class="${cls}" data-unremove="${id}" title="Put it back in Seminars">Restore</button>`
+  : `<button class="${cls}" data-remove="${id}" title="Remove from Seminars (you can undo this)" aria-label="Remove from Seminars">${cls === 'rm-btn' ? '✕' : 'Remove'}</button>`;
+function setRemoved(id, on) {
+  if (!S.removed) S.removed = {};
+  if (on) S.removed[id] = Date.now(); else delete S.removed[id];
+  save(); applyRemoved(); render(true);
+}
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-remove]'), u = e.target.closest('[data-unremove]'); if (!r && !u) return;
+  e.preventDefault(); e.stopPropagation();
+  if (u) { setRemoved(u.dataset.unremove, false); return toast('Back in Seminars'); }
+  const id = r.dataset.remove, name = VALL.get(id)?.title || VT_ALL.series.find(s => s.id === id)?.title || 'it';
+  setRemoved(id, true);
+  toast(`Removed “${name.length > 50 ? name.slice(0, 48) + '…' : name}”`, { label: 'Undo', fn: () => setRemoved(id, false) });
+});
 function cardHTML(v, opts = {}) {
   const p = prog(v.id), s = (opts.list && SERIES.get(opts.list)) || (v.series && SERIES.get(v.series));
   const part = s ? s.videos.indexOf(v.id) + 1 : 0;
@@ -385,7 +417,7 @@ function cardHTML(v, opts = {}) {
       <span class="badge-tl">${part ? `<span>Part ${part}/${s.videos.length}</span>` : ''}${isWatched(v.id) ? '<span>✓ Watched</span>' : ''}</span>
       ${v.duration ? `<span class="badge-dur">${fmtDur(v.duration)}</span>` : ''}
       ${p > 0.02 && !isWatched(v.id) ? `<span class="progress"><i style="width:${(p * 100).toFixed(1)}%"></i></span>` : ''}</a>
-    ${starBtn(v.id)}
+    ${starBtn(v.id)}${removeBtn(v.id)}
     <div class="card-text"><a href="${href}" class="card-title" title="${esc(v.title)}">${esc(v.title)}</a>
       <div class="card-meta">${esc([fmtMonth(vDate(v)), v.speaker || v.channel].filter(Boolean).join(' · '))}</div>
       ${s && !opts.inSeries ? `<div class="card-meta"><a href="#/seminars/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
@@ -396,7 +428,7 @@ function seriesCardHTML(s) {
   const done = vs.filter(v => isWatched(v.id)).length, total = vs.reduce((a, v) => a + (v.duration || 0), 0);
   const unit = s.kind === 'conference' ? 'talks' : 'lectures';
   return `<article class="card series-card"><a class="thumb" href="#/seminars/series/${s.id}"><img loading="lazy" src="${thumb(vs[0].id)}" alt=""><span class="series-count">${vs.length}<small>${unit}</small></span></a>
-    ${starBtn(s.id)}
+    ${starBtn(s.id)}${removeBtn(s.id)}
     <div class="card-text"><a href="#/seminars/series/${s.id}" class="card-title" title="${esc(s.title)}">${esc(s.title)}</a>
       <div class="card-meta">${esc([fmtMonth(sDate(s)), `${Math.max(1, Math.round(total / 3600))} h`].filter(Boolean).join(' · '))}${done ? ` · ${done}/${vs.length} watched` : ''}</div></div></article>`;
 }
@@ -428,19 +460,26 @@ function pageVitube(tab = '') {
       <div class="page-head"><h1>${SEM_TABS.find(t => t[0] === tab)[1]}</h1>
         <input class="filter" id="vtq" type="search" placeholder="Filter by title or speaker" value="${esc(VTF.q)}"></div>
       ${body}
-      ${VT.generated ? `<p class="quiet sem-foot">Last updated ${fmtDate(VT.generated)}</p>` : ''}
+      ${VT.generated || removedCount() ? `<p class="quiet sem-foot">${[VT.generated ? `Last updated ${fmtDate(VT.generated)}` : '', removedCount() ? `<a href="#" data-open="removed">${removedCount()} removed</a>` : ''].filter(Boolean).join(' · ')}</p>` : ''}
     </div></div>`;
   const q = $('#vtq'); q.oninput = () => { VTF.q = q.value; clearTimeout(q.t); q.t = setTimeout(() => { render(true); const n = $('#vtq'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 200); };
 }
+const removedCount = () => Object.keys(S.removed || {}).filter(id => VALL.has(id) || VT_ALL.series.some(s => s.id === id)).length;
 function pageSeries(id) {
-  const s = SERIES.get(id); if (!s) return notFound();
+  const s = SERIES.get(id);
+  if (!s) {
+    const r = isRemoved(id) && VT_ALL.series.find(x => x.id === id); if (!r) return notFound();
+    setTitle(r.title);
+    main().innerHTML = `<div class="page"><a class="back" href="#/seminars">← Seminars</a><div class="empty"><h3>${esc(r.title)}</h3><p>You removed this course from Seminars.</p><p>${removeBtn(id, 'pill-btn')}</p></div></div>`;
+    return;
+  }
   const vs = s.videos.map(x => VMAP.get(x)).filter(Boolean);
   const next = vs.find(v => !isWatched(v.id)) || vs[0];
   const total = vs.reduce((a, v) => a + (v.duration || 0), 0);
   setTitle(s.title);
   main().innerHTML = `<div class="page"><a class="back" href="#/seminars${isStarred(s.id) ? '/starred-courses' : ''}">← Seminars</a>
     <div class="page-head"><div><h1>${esc(s.title)}</h1><div class="sub">${esc([fmtMonth(sDate(s)), s.school, `${vs.length} ${s.kind === 'conference' ? 'talks' : 'lectures'}`, `${Math.max(1, Math.round(total / 3600))} h`].filter(Boolean).join(' · '))}</div></div>
-      <div class="watch-actions">${starBtn(s.id, 'pill-btn star-pill')}${next ? `<a class="pill-btn primary" style="display:inline-flex;align-items:center" href="#/watch/${next.id}?list=${s.id}">${vs.some(v => isWatched(v.id)) ? 'Continue' : 'Play all'}</a>` : ''}</div></div>
+      <div class="watch-actions">${starBtn(s.id, 'pill-btn star-pill')}${removeBtn(s.id, 'pill-btn')}${next ? `<a class="pill-btn primary" style="display:inline-flex;align-items:center" href="#/watch/${next.id}?list=${s.id}">${vs.some(v => isWatched(v.id)) ? 'Continue' : 'Play all'}</a>` : ''}</div></div>
     <div class="grid">${vs.map(v => cardHTML(v, { list: s.id, inSeries: true })).join('')}</div></div>`;
 }
 
@@ -492,7 +531,7 @@ function upNext(v, s) {
   return out.slice(0, 20);
 }
 function pageWatch(id, params) {
-  const v = VMAP.get(id) || { id, title: 'YouTube video', topics: [], channel: '' };
+  const v = VMAP.get(id) || VALL.get(id) || { id, title: 'YouTube video', topics: [], channel: '' };
   const listId = params.get('list') || v.series || null, s = listId && SERIES.get(listId);
   setTitle(v.title);
   const nexts = upNext(v, s);
@@ -506,6 +545,7 @@ function pageWatch(id, params) {
           ${listBtn('video', id, 'yt:' + id).replace('pill-sm', 'pill-btn')}
           <button class="pill-btn ${isWatched(id) ? 'on' : ''}" data-wact="watched">${isWatched(id) ? '✓ Watched' : 'Mark watched'}</button>
           <a class="pill-btn" style="display:inline-flex;align-items:center" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${id}">YouTube ↗</a>
+          ${VALL.has(id) ? removeBtn(id, 'pill-btn') : ''}
         </div></div>
       <div class="info-box">${[v.duration ? fmtDur(v.duration) : '', ...(v.topics || []).map(t => TOPICS.get(t)?.name).filter(Boolean)].filter(Boolean).map(esc).join(' · ')}
         ${s ? `<div style="margin-top:6px">Part ${s.videos.indexOf(id) + 1} of <a href="#/seminars/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
@@ -654,6 +694,18 @@ function openModal(kind, arg) {
       save(); rebuildLib(); close(); render(true); toast('Added');
     };
   }
+  if (kind === 'removed') {
+    const draw = () => {
+      const rows = Object.entries(S.removed || {}).sort((a, b) => b[1] - a[1]).map(([id]) => {
+        const v = VALL.get(id), s = !v && VT_ALL.series.find(x => x.id === id); if (!v && !s) return '';
+        const t = v ? v.title : s.title, meta = v ? [fmtMonth(vDate(v)), v.speaker || v.channel].filter(Boolean).join(' · ') : `Course · ${s.videos.length} lectures`;
+        return `<div class="rm-row"><div><a href="${v ? `#/watch/${id}` : `#/seminars/series/${id}`}" data-close>${esc(t)}</a><div class="card-meta">${esc(meta)}</div></div><button class="pill-btn" data-restore="${id}">Restore</button></div>`;
+      }).join('');
+      body.innerHTML = `<h2>Removed from Seminars</h2><p>Videos and courses you removed. They stay hidden on all your devices${CLOUD.user ? '' : ' once you sign in'}, also after the catalog is updated.</p>${rows || '<p class="quiet">Nothing removed.</p>'}`;
+      body.querySelectorAll('[data-restore]').forEach(b => b.onclick = () => { setRemoved(b.dataset.restore, false); draw(); });
+    };
+    draw();
+  }
   if (kind === 'backup') {
     body.innerHTML = `<h2>Back up / restore</h2><p>Download a copy of your reading lists, video progress and arXiv settings. Restoring adds the backup to what is already here; nothing is lost.</p>
       <div class="form-actions" style="justify-content:flex-start"><button class="pill-btn primary" id="dl">Download backup</button><label class="pill-btn" style="display:inline-flex;align-items:center">Restore from file<input type="file" id="ul" accept="application/json" hidden></label></div>`;
@@ -661,7 +713,7 @@ function openModal(kind, arg) {
     $('#ul').onchange = async e => {
       let d; try { d = JSON.parse(await e.target.files[0].text()); } catch (err) { return toast('Could not read that file'); }
       S = Object.assign(defaults(), SyncCore.union(SyncCore.pick(d), SyncCore.pick(S)));
-      persist(); save(); rebuildLib(); close(); render(); toast('Backup restored');
+      persist(); save(); rebuildLib(); applyRemoved(); close(); render(); toast('Backup restored');
     };
   }
   $('#modal').hidden = false;
@@ -673,7 +725,7 @@ document.addEventListener('click', e => {
 });
 
 /* ---------------- interface for cloud.js ---------------- */
-function refresh() { rebuildLib(); const r = (location.hash || '#/').split(/[/?]/)[1]; if (r === 'watch') { renderTabs(r); renderAccount(); } else render(true); }
+function refresh() { rebuildLib(); applyRemoved(); const r = (location.hash || '#/').split(/[/?]/)[1]; if (r === 'watch') { renderTabs(r); renderAccount(); } else render(true); }
 window.App = {
   getState: () => S,
   replaceState(st) { S = Object.assign(defaults(), st); if (!S.projects) S.projects = {}; persist(); refresh(); },

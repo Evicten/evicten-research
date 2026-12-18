@@ -147,6 +147,14 @@ a.item-title:hover { color: var(--accent); }
 .star-btn.on { color: #f5c542; }
 .star-pill.on { color: #c99a1a; }
 @media (hover: none) { .star-btn { opacity: 1; } }
+/* remove from Seminars: next to the star, shown on hover */
+.rm-btn { position: absolute; top: 8px; right: 46px; z-index: 2; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center;
+  background: rgba(0,0,0,.6); color: #fff; font-size: 14px; line-height: 1; opacity: 0; transition: opacity .15s; }
+.card:hover .rm-btn, .rm-btn:focus-visible { opacity: 1; }
+.rm-btn:hover { background: #b3261e; }
+.rm-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border, rgba(127,127,127,.2)); }
+.rm-row a { color: inherit; font-weight: 500; }
+.toast-act { margin-left: 10px; background: none; border: 0; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; padding: 0; }
 @media (max-width: 760px) {
   .sem { grid-template-columns: 1fr; gap: 12px; }
   .sem-nav { position: static; flex-direction: row; overflow-x: auto; scrollbar-width: none; }

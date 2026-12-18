@@ -7,8 +7,8 @@
 // Keys that are saved to the cloud, and how deep each map goes.
 // For a map, each entry is saved as its own field, so two devices that change
 // different entries at the same time don't overwrite each other.
-const KEYS = ['projects', 'progress', 'watched', 'later', 'userLib', 'arxivLast', 'arxivMuted', 'seeded', 'starred', 'autoplay'];
-const DEPTH = { projects: 1, progress: 1, watched: 1, arxivMuted: 1, seeded: 1, starred: 1 };
+const KEYS = ['projects', 'progress', 'watched', 'later', 'userLib', 'arxivLast', 'arxivMuted', 'seeded', 'starred', 'removed', 'autoplay'];
+const DEPTH = { projects: 1, progress: 1, watched: 1, arxivMuted: 1, seeded: 1, starred: 1, removed: 1 };
 
 const clone = x => x === undefined ? undefined : JSON.parse(JSON.stringify(x));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -73,6 +73,7 @@ function union(a, b) {
   out.seeded = { ...(b.seeded || {}), ...(a.seeded || {}) };
   // starred: keep the stars from both sides (a's time wins when both starred the same item)
   out.starred = { ...(b.starred || {}), ...(a.starred || {}) };
+  out.removed = { ...(b.removed || {}), ...(a.removed || {}) };
   out.autoplay = a.autoplay !== undefined ? a.autoplay : b.autoplay;
   // A key with no rule above is still kept (a's value first), so a new key is never dropped.
   for (const k of KEYS) if (out[k] === undefined) out[k] = clone(a[k] !== undefined ? a[k] : b[k]);
