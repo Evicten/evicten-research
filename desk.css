@@ -108,7 +108,7 @@ a.item-title:hover { color: var(--accent); }
 .paper details p { color: var(--text-2); margin: 6px 0 0; font-size: 14px; line-height: 1.55; }
 .paper-actions { display: flex; gap: 8px; align-items: center; margin-top: 10px; font-size: 12px; }
 
-/* ViTube */
+/* Seminars */
 .filter { height: 38px; width: 280px; max-width: 100%; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); outline: none; }
 .filter:focus { border-color: var(--accent); }
 .card .card-text { padding: 0 2px; }

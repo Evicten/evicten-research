@@ -1,6 +1,6 @@
 # evicten-research
 
-A personal research site: research directions with reading lists, lecture notes and textbooks, new arXiv papers by people I follow, and a small catalog of lectures (ViTube). It is a static site (GitHub Pages works), built from the code of [AriTube](https://github.com/Evicten/aritube).
+A personal research site: research directions with reading lists, lecture notes and textbooks, new arXiv papers by people I follow, and a small catalog of lectures (Seminars). It is a static site (GitHub Pages works), built from the code of [AriTube](https://github.com/Evicten/aritube).
 
 ## Run locally
 
@@ -16,7 +16,7 @@ Then open http://localhost:8766. The site loads its data with `fetch`, so openin
 - **Projects** (`#/projects`): one page per research direction, each with a reading list. Add papers by arXiv link or ID, DOI, YouTube link or any web address (titles and authors come from OpenAlex). Click an item's status to move it from *To read* to *Reading* to *Done*. Hover over an item to add a note, reorder it, move it to another project or remove it.
 - **Lecture notes** (`#/notes`, `#/notes/books`): lecture notes and textbooks by topic, from `data/library.json`. You can add your own entries on the site.
 - **arXiv** (`#/arxiv`): new papers by the authors in `data/authors.json`, newest first, grouped by day. Papers that arrived since your last visit have a green edge. On the Authors page you can hide someone's papers (only for you).
-- **ViTube** (`#/vitube`): a fixed catalog of lectures and talks from `data/vitube.json`, with lecture series that play in order and progress that is remembered. The catalog is refreshed by hand, once in a while.
+- **Seminars** (`#/seminars`): a fixed catalog of lectures and talks from `data/vitube.json`, with lecture series that play in order and progress that is remembered. The catalog is refreshed by hand, once in a while.
 
 Every paper, note, book and video has a **+ List** button that adds it to one or more reading lists.
 
@@ -26,7 +26,7 @@ Every paper, note, book and video has a **+ List** button that adds it to one or
 - `sync-core.js`, `cloud.js`, `firebase-backend.js`, `firebase-config.js`, `firestore.rules`: optional sync with Firebase (from AriTube)
 - `data/projects.json`: the research directions that a new browser starts with
 - `data/library.json`: lecture notes and textbooks
-- `data/vitube.json`: the ViTube catalog
+- `data/vitube.json`: the Seminars catalog
 - `data/authors.json`: the authors followed on arXiv
 - `data/arxiv.json`: recent papers by those authors, written by `tools/arxiv_fetch.py`
 - `.github/workflows/nightly.yml`: runs `tools/arxiv_fetch.py` every night and commits `data/arxiv.json`

@@ -1,5 +1,5 @@
 /* evicten-research: research directions with reading lists, lecture notes and textbooks, new arXiv papers,
-   and a small fixed catalog of lectures (ViTube). Built from AriTube's code.
+   and a small fixed catalog of lectures (Seminars). Built from AriTube's code.
    Data: data/*.json (static, in the repository). Personal state (reading lists, video progress,
    arXiv settings) lives in localStorage; when signed in, cloud.js keeps it in sync with Firebase. */
 (() => {
@@ -154,9 +154,9 @@ document.addEventListener('click', e => {
 const listBtn = (kind, id, itemId) => { const n = inProjects(itemId).length; return `<button class="pill-sm ${n ? 'on' : ''}" data-tolist="${kind}|${esc(id)}" title="Add to a project's reading list">${n ? '✓ In list' : '+ List'}</button>`; };
 
 /* ---------------- top bar ---------------- */
-const TABS = [['', 'Desk'], ['projects', 'Projects'], ['notes', 'Lecture notes'], ['arxiv', 'arXiv'], ['vitube', 'ViTube']];
+const TABS = [['', 'Desk'], ['projects', 'Projects'], ['notes', 'Lecture notes'], ['arxiv', 'arXiv'], ['seminars', 'Seminars']];
 function renderTabs(first) {
-  const cur = first === 'watch' ? 'vitube' : (first || '');
+  const cur = first === 'watch' || first === 'vitube' ? 'seminars' : (first || '');
   const nNew = newPapers().length;
   $('#tabs').innerHTML = TABS.map(([id, label]) => `<a class="tab ${cur === id ? 'active' : ''}" href="#/${id}">${label}${id === 'arxiv' && nNew ? `<span class="dot-count">${nNew}</span>` : ''}</a>`).join('');
 }
@@ -247,7 +247,7 @@ function pageProject(id) {
       <div class="watch-actions"><button class="pill-btn primary" data-open="add-item" data-arg="${id}">+ Add</button><button class="pill-btn" data-open="edit-project" data-arg="${id}">Edit</button></div></div>
     <div class="chips">${chip('all', `All ${p.items.length}`)}${chip('todo', `To read ${c.todo}`)}${chip('reading', `Reading ${c.reading}`)}${chip('done', `Done ${c.done}`)}</div>
     ${list.length ? sectionsHTML(p, list).map(([name, items]) => `${name ? `<h2 class="list-section">${esc(name)} <small>${items.length}</small></h2>` : ''}<div class="items">${items.map(i => itemRow(i, id)).join('')}</div>`).join('')
-      : `<div class="empty"><h3>${p.items.length ? 'Nothing with this status' : 'The reading list is empty'}</h3><p>Add papers, notes, books or videos with <b>+ Add</b>, or with the <b>+ List</b> buttons on the arXiv, Lecture notes and ViTube tabs.</p></div>`}
+      : `<div class="empty"><h3>${p.items.length ? 'Nothing with this status' : 'The reading list is empty'}</h3><p>Add papers, notes, books or videos with <b>+ Add</b>, or with the <b>+ List</b> buttons on the arXiv, Lecture notes and Seminars tabs.</p></div>`}
   </div>`;
 }
 // Split a reading list into its sections: the project's own order first, then any other section
@@ -353,7 +353,7 @@ function pageAuthors() {
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-mute]'); if (b) { const id = b.dataset.mute; if (S.arxivMuted[id]) delete S.arxivMuted[id]; else S.arxivMuted[id] = true; save(); render(true); } });
 
-/* ViTube */
+/* Seminars */
 const prog = id => { const p = S.progress[id]; return p && p.d ? Math.min(1, p.t / p.d) : 0; };
 const isWatched = id => !!S.watched[id] || prog(id) > 0.92;
 let VTF = { topic: 'all', q: '' };
@@ -368,17 +368,17 @@ function cardHTML(v, opts = {}) {
       ${p > 0.02 && !isWatched(v.id) ? `<span class="progress"><i style="width:${(p * 100).toFixed(1)}%"></i></span>` : ''}</a>
     <div class="card-text"><a href="${href}" class="card-title" title="${esc(v.title)}">${esc(v.title)}</a>
       <div class="card-meta">${esc([v.speaker, v.channel].filter(Boolean).join(' · '))}</div>
-      ${s && !opts.inSeries ? `<div class="card-meta"><a href="#/vitube/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
+      ${s && !opts.inSeries ? `<div class="card-meta"><a href="#/seminars/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
   </article>`;
 }
 function seriesCardHTML(s) {
   const vs = s.videos.map(id => VMAP.get(id)).filter(Boolean); if (!vs.length) return '';
   const done = vs.filter(v => isWatched(v.id)).length, total = vs.reduce((a, v) => a + (v.duration || 0), 0);
-  return `<article class="card series-card"><a class="thumb" href="#/vitube/series/${s.id}"><img loading="lazy" src="${thumb(vs[0].id)}" alt=""><span class="series-count">${vs.length}<small>${s.kind === 'conference' ? 'talks' : 'lectures'}</small></span></a>
-    <div class="card-text"><a href="#/vitube/series/${s.id}" class="card-title">${esc(s.title)}</a><div class="card-meta">${esc(TOPICS.get(s.topic)?.name || '')} · ${Math.max(1, Math.round(total / 3600))}h${done ? ` · ${done}/${vs.length} watched` : ''}</div></div></article>`;
+  return `<article class="card series-card"><a class="thumb" href="#/seminars/series/${s.id}"><img loading="lazy" src="${thumb(vs[0].id)}" alt=""><span class="series-count">${vs.length}<small>${s.kind === 'conference' ? 'talks' : 'lectures'}</small></span></a>
+    <div class="card-text"><a href="#/seminars/series/${s.id}" class="card-title">${esc(s.title)}</a><div class="card-meta">${esc(TOPICS.get(s.topic)?.name || '')} · ${Math.max(1, Math.round(total / 3600))}h${done ? ` · ${done}/${vs.length} watched` : ''}</div></div></article>`;
 }
 function pageVitube() {
-  setTitle('ViTube');
+  setTitle('Seminars');
   const terms = VTF.q.toLowerCase().split(/\s+/).filter(Boolean);
   const hay = v => `${v.title} ${v.channel} ${v.speaker || ''} ${v.series ? SERIES.get(v.series)?.title : ''}`.toLowerCase();
   const list = VT.videos.filter(v => (VTF.topic === 'all' || v.topics.includes(VTF.topic)) && terms.every(t => hay(v).includes(t)));
@@ -388,7 +388,7 @@ function pageVitube() {
   const singles = list.filter(v => !v.series);
   const filtered = VTF.topic !== 'all' || terms.length;
   main().innerHTML = `<div class="page">
-    <div class="page-head"><div><h1>ViTube</h1><div class="sub">${VT.videos.length} hand-picked lectures and talks${VT.generated ? ` · catalog of ${fmtDate(VT.generated)}` : ''}</div></div>
+    <div class="page-head"><div><h1>Seminars</h1><div class="sub">${VT.videos.length} hand-picked lectures and talks${VT.generated ? ` · catalog of ${fmtDate(VT.generated)}` : ''}</div></div>
       <input class="filter" id="vtq" type="search" placeholder="Filter by title or speaker" value="${esc(VTF.q)}"></div>
     <div class="chips">${chip('all', 'All')}${VT.topics.filter(t => VT.videos.some(v => v.topics.includes(t.id))).map(t => chip(t.id, esc(t.name))).join('')}</div>
     ${cont.length && !filtered ? `<div class="row-title"><h2>Continue watching</h2></div><div class="shelf">${cont.slice(0, 10).map(v => cardHTML(v)).join('')}</div>` : ''}
@@ -405,7 +405,7 @@ function pageSeries(id) {
   const next = vs.find(v => !isWatched(v.id)) || vs[0];
   const total = vs.reduce((a, v) => a + (v.duration || 0), 0);
   setTitle(s.title);
-  main().innerHTML = `<div class="page"><a class="back" href="#/vitube">← ViTube</a>
+  main().innerHTML = `<div class="page"><a class="back" href="#/seminars">← Seminars</a>
     <div class="page-head"><div><h1>${esc(s.title)}</h1><div class="sub">${vs.length} ${s.kind === 'conference' ? 'talks' : 'lectures'} · ${Math.max(1, Math.round(total / 3600))} h · ${esc(TOPICS.get(s.topic)?.name || '')}</div></div>
       <div class="watch-actions">${next ? `<a class="pill-btn primary" style="display:inline-flex;align-items:center" href="#/watch/${next.id}?list=${s.id}">${vs.some(v => isWatched(v.id)) ? 'Continue' : 'Play all'}</a>` : ''}</div></div>
     <div class="grid">${vs.map(v => cardHTML(v, { list: s.id, inSeries: true })).join('')}</div></div>`;
@@ -474,7 +474,7 @@ function pageWatch(id, params) {
           <a class="pill-btn" style="display:inline-flex;align-items:center" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${id}">YouTube ↗</a>
         </div></div>
       <div class="info-box">${[v.duration ? fmtDur(v.duration) : '', ...(v.topics || []).map(t => TOPICS.get(t)?.name).filter(Boolean)].filter(Boolean).map(esc).join(' · ')}
-        ${s ? `<div style="margin-top:6px">Part ${s.videos.indexOf(id) + 1} of <a href="#/vitube/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
+        ${s ? `<div style="margin-top:6px">Part ${s.videos.indexOf(id) + 1} of <a href="#/seminars/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
     </div>
     <aside>
       ${s ? `<div class="playlist"><div class="playlist-head"><b>${esc(s.title)}</b><span>${s.videos.indexOf(id) + 1} / ${s.videos.length}</span></div>
@@ -665,7 +665,7 @@ function render(keepScroll) {
     case 'projects': parts[1] ? pageProject(parts[1]) : pageProjects(); break;
     case 'notes': pageNotes(parts[1]); break;
     case 'arxiv': parts[1] === 'authors' ? pageAuthors() : pageArxiv(); break;
-    case 'vitube': parts[1] === 'series' ? pageSeries(parts[2]) : pageVitube(); break;
+    case 'seminars': case 'vitube': parts[1] === 'series' ? pageSeries(parts[2]) : pageVitube(); break;
     case 'watch': pageWatch(parts[1], params); break;
     default: notFound();
   }
