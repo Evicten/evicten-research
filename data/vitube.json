@@ -188,23 +188,42 @@
    "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
   },
   {
-   "id": "aps-2025-summer-school",
-   "title": "Applied Probability Society Summer School 2025 — Theory of Neural Networks",
+   "id": "aps-2025-loureiro",
+   "title": "Bruno Loureiro — APS Summer School 2025",
    "topic": "dltheory",
-   "kind": "school",
+   "kind": "course",
    "videos": [
     "jPEE8h_Sy1U",
     "ah4ehCyUTOo",
     "0biIjmxJmvc",
     "Pdaog70Wik8",
-    "lHtrKQXDgy8",
+    "lHtrKQXDgy8"
+   ],
+   "school": "Applied Probability Society Summer School 2025 — Theory of Neural Networks"
+  },
+  {
+   "id": "aps-2025-telgarsky",
+   "title": "Matus Telgarsky — APS Summer School 2025",
+   "topic": "dltheory",
+   "kind": "course",
+   "videos": [
     "OjyPVFX-fAY",
     "rLFNU9c1hr4",
-    "Tp8XV_u1vxw",
+    "Tp8XV_u1vxw"
+   ],
+   "school": "Applied Probability Society Summer School 2025 — Theory of Neural Networks"
+  },
+  {
+   "id": "aps-2025-koltchinskii",
+   "title": "Vladimir Koltchinskii — APS Summer School 2025",
+   "topic": "highdim",
+   "kind": "course",
+   "videos": [
     "DTqK6YoOJAM",
     "gdf--j2oPyg",
     "jsrbe0xYlzk"
-   ]
+   ],
+   "school": "Applied Probability Society Summer School 2025 — Theory of Neural Networks"
   },
   {
    "id": "ictp-2026-statphys-ml",

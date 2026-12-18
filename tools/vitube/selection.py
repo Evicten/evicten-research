@@ -29,10 +29,10 @@ mt=[('Qp_lTq2zC2Y','Surya Ganguli',['statphys'],'20260924'),('w2thrO5Xkug','Ceng
  ('6rNv0YSqOos','Michael Douglas',['mlfound','statphys'],'20260925'),('J2Sje7qVQw4','Matthieu Wyart',['unsup','statphys'],'20260925')]
 for a,b,c,d in mt: add(a,b,c,R,d)  # separate talks, listed with the talks
 # 4 APS 2025 summer school
-ser('aps-2025-summer-school','Applied Probability Society Summer School 2025 — Theory of Neural Networks','dltheory','school',
-  lec(['jPEE8h_Sy1U','ah4ehCyUTOo','0biIjmxJmvc','Pdaog70Wik8','lHtrKQXDgy8'],'Bruno Loureiro',['dltheory','statphys'])
- +lec(['OjyPVFX-fAY','rLFNU9c1hr4','Tp8XV_u1vxw'],'Matus Telgarsky',['dltheory'])
- +lec(['DTqK6YoOJAM','gdf--j2oPyg','jsrbe0xYlzk'],'Vladimir Koltchinskii',['highdim','mlfound']))
+APS='Applied Probability Society Summer School 2025 — Theory of Neural Networks'
+ser('aps-2025-loureiro','Bruno Loureiro — APS Summer School 2025','dltheory','course',lec(['jPEE8h_Sy1U','ah4ehCyUTOo','0biIjmxJmvc','Pdaog70Wik8','lHtrKQXDgy8'],'Bruno Loureiro',['dltheory','statphys']),school=APS)
+ser('aps-2025-telgarsky','Matus Telgarsky — APS Summer School 2025','dltheory','course',lec(['OjyPVFX-fAY','rLFNU9c1hr4','Tp8XV_u1vxw'],'Matus Telgarsky',['dltheory']),school=APS)
+ser('aps-2025-koltchinskii','Vladimir Koltchinskii — APS Summer School 2025','highdim','course',lec(['DTqK6YoOJAM','gdf--j2oPyg','jsrbe0xYlzk'],'Vladimir Koltchinskii',['highdim','mlfound']),school=APS)
 # 5 ICTP spring college 2026
 ser('ictp-2026-statphys-ml','ICTP Spring College 2026 — A Statistical Physics Perspective on the Theory of Machine Learning','statphys','course',
   lec(['RXzWXf5PzEE','HGGkMr-LVZc','ng3udztmv0U','5-1EBobEjj4','qaKKkGmqCZ0','UfpV8kmTU5I','HQ0KrRHPRJk','pDsi7ZJwdqY','tsopdw8429I'],'Mauro Pastore',['statphys']))
