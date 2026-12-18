@@ -71,7 +71,11 @@ function union(a, b) {
   out.arxivLast = [a.arxivLast, b.arxivLast].filter(Boolean).sort().pop();
   out.arxivMuted = { ...(b.arxivMuted || {}), ...(a.arxivMuted || {}) };
   out.seeded = { ...(b.seeded || {}), ...(a.seeded || {}) };
+  // starred: keep the stars from both sides (a's time wins when both starred the same item)
+  out.starred = { ...(b.starred || {}), ...(a.starred || {}) };
   out.autoplay = a.autoplay !== undefined ? a.autoplay : b.autoplay;
+  // A key with no rule above is still kept (a's value first), so a new key is never dropped.
+  for (const k of KEYS) if (out[k] === undefined) out[k] = clone(a[k] !== undefined ? a[k] : b[k]);
   for (const k of KEYS) if (out[k] === undefined) delete out[k];
   return out;
 }
