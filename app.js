@@ -400,7 +400,7 @@ function seriesCardHTML(s) {
     <div class="card-text"><a href="#/seminars/series/${s.id}" class="card-title" title="${esc(s.title)}">${esc(s.title)}</a>
       <div class="card-meta">${esc([fmtMonth(sDate(s)), `${Math.max(1, Math.round(total / 3600))} h`].filter(Boolean).join(' · '))}${done ? ` · ${done}/${vs.length} watched` : ''}</div></div></article>`;
 }
-const SEM_TABS = [['', 'Courses & schools'], ['talks', 'Talks'], ['starred-courses', '★ Starred courses'], ['starred-talks', '★ Starred talks']];
+const SEM_TABS = [['starred-courses', '★ Starred courses'], ['starred-talks', '★ Starred talks'], ['', 'Courses & schools'], ['talks', 'Talks']];
 function pageVitube(tab = '') {
   if (!SEM_TABS.some(t => t[0] === tab)) tab = '';
   setTitle(SEM_TABS.find(t => t[0] === tab)[1].replace('★ ', '') + ' · Seminars');
