@@ -21,13 +21,13 @@ pol=[('A9V_VEkgkGE','Cengiz Pehlevan',['statphys','scaling']),('O3pQR4XH7UQ','Ma
  ('nZaE_leqF6Y','Eva Silverstein',['statphys','dltheory']),('oPIqhsjwzSs','Surya Ganguli',['statphys']),('hcRN2Xo5O4I','Yuhai Tu',['statphys','dltheory']),
  ('0HC0ptZoMn4','Michael Douglas',['statphys','mlfound']),('Rx04_kAX0CA','Florent Krzakala',['statphys','dltheory']),('mZ_DpkL95os','Maissam Barkeshli',['statphys','dltheory']),
  ('6SbbTxcYqyI','Julia Kempe',['statphys','scaling']),('Oz9rGYZRXxs','Lenka Zdeborová',['statphys','dltheory'])]
-ser('physics-of-learning-survey','Physics of Learning — Survey Lectures (Simons Collaboration)','statphys','course',[(a,b,c,G) for a,b,c in pol])
+for a,b,c in pol: add(a,b,c,G)  # separate talks, listed with the talks
 # 3 Simons collaboration meeting 2026
 mt=[('Qp_lTq2zC2Y','Surya Ganguli',['statphys'],'20260924'),('w2thrO5Xkug','Cengiz Pehlevan',['scaling','statphys'],'20260924'),
  ('2JBPy2NdIXw','Andrea Montanari',['dltheory','highdim'],'20260924'),('1mjxmQbrQos','Yasaman Bahri',['dltheory','statphys'],'20260924'),
  ('HI7c6cT_BO0','Eva Silverstein',['dltheory','statphys'],'20260924'),('pI1VzLYuxlM','Andrew Saxe',['dltheory'],'20260925'),
  ('6rNv0YSqOos','Michael Douglas',['mlfound','statphys'],'20260925'),('J2Sje7qVQw4','Matthieu Wyart',['unsup','statphys'],'20260925')]
-ser('simons-physics-of-learning-2026','Simons Collaboration on the Physics of Learning — Annual Meeting 2026','statphys','conference',[(a,b,c,R,d) for a,b,c,d in mt])
+for a,b,c,d in mt: add(a,b,c,R,d)  # separate talks, listed with the talks
 # 4 APS 2025 summer school
 ser('aps-2025-summer-school','Applied Probability Society Summer School 2025 — Theory of Neural Networks','dltheory','school',
   lec(['jPEE8h_Sy1U','ah4ehCyUTOo','0biIjmxJmvc','Pdaog70Wik8','lHtrKQXDgy8'],'Bruno Loureiro',['dltheory','statphys'])

@@ -188,44 +188,6 @@
    "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
   },
   {
-   "id": "physics-of-learning-survey",
-   "title": "Physics of Learning — Survey Lectures (Simons Collaboration)",
-   "topic": "statphys",
-   "kind": "course",
-   "videos": [
-    "A9V_VEkgkGE",
-    "O3pQR4XH7UQ",
-    "x3DrcQs3Lk8",
-    "ua9wjI3805c",
-    "U0287BnDQGg",
-    "A2IWWceVbpk",
-    "nZaE_leqF6Y",
-    "oPIqhsjwzSs",
-    "hcRN2Xo5O4I",
-    "0HC0ptZoMn4",
-    "Rx04_kAX0CA",
-    "mZ_DpkL95os",
-    "6SbbTxcYqyI",
-    "Oz9rGYZRXxs"
-   ]
-  },
-  {
-   "id": "simons-physics-of-learning-2026",
-   "title": "Simons Collaboration on the Physics of Learning — Annual Meeting 2026",
-   "topic": "statphys",
-   "kind": "conference",
-   "videos": [
-    "Qp_lTq2zC2Y",
-    "w2thrO5Xkug",
-    "2JBPy2NdIXw",
-    "1mjxmQbrQos",
-    "HI7c6cT_BO0",
-    "pI1VzLYuxlM",
-    "6rNv0YSqOos",
-    "J2Sje7qVQw4"
-   ]
-  },
-  {
    "id": "aps-2025-summer-school",
    "title": "Applied Probability Society Summer School 2025 — Theory of Neural Networks",
    "topic": "dltheory",
