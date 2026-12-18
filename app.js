@@ -428,7 +428,7 @@ function pageVitube(tab = '') {
       <div class="page-head"><h1>${SEM_TABS.find(t => t[0] === tab)[1]}</h1>
         <input class="filter" id="vtq" type="search" placeholder="Filter by title or speaker" value="${esc(VTF.q)}"></div>
       ${body}
-      <p class="quiet sem-foot">${VT.videos.length} hand-picked lectures and talks${VT.generated ? ` · catalog of ${fmtDate(VT.generated)}` : ''}</p>
+      ${VT.generated ? `<p class="quiet sem-foot">Last updated ${fmtDate(VT.generated)}</p>` : ''}
     </div></div>`;
   const q = $('#vtq'); q.oninput = () => { VTF.q = q.value; clearTimeout(q.t); q.t = setTimeout(() => { render(true); const n = $('#vtq'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 200); };
 }
