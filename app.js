@@ -299,16 +299,15 @@ function newPapers() {
   const since = prevSeen ?? S.arxivLast;
   return visiblePapers().filter(p => since ? p.seen > since : p.published >= daysAgo(7));
 }
-const AF = { range: 'new', group: 'all' };
+const AF = { range: null }; // today, week or month. Opens on today, or on the past week when today has nothing
 function pageArxiv() {
   setTitle('arXiv');
   if (prevSeen === null) { prevSeen = S.arxivLast || ''; if (ARX.updated && S.arxivLast !== ARX.updated) { S.arxivLast = ARX.updated; save(); } }
-  const nNew = newPapers().length;
-  if (AF.range === 'new' && !nNew) AF.range = 'week';
-  const cut = { week: daysAgo(7), month: daysAgo(31), all: '' }[AF.range];
+  // arXiv dates a paper by its submission, and announces it about a day later, so "Today" covers today and yesterday
+  const cuts = { today: daysAgo(1), week: daysAgo(7), month: daysAgo(31) };
+  if (!AF.range) AF.range = visiblePapers().some(p => p.published >= cuts.today) ? 'today' : 'week';
   const newIds = new Set(newPapers().map(p => p.id));
-  let list = visiblePapers().filter(p => AF.range === 'new' ? newIds.has(p.id) : p.published >= cut);
-  if (AF.group !== 'all') list = list.filter(p => p.by.some(id => AMAP.get(id)?.group === AF.group));
+  const list = visiblePapers().filter(p => p.published >= cuts[AF.range]);
   // group by submission day
   const days = new Map(); for (const p of list) { if (!days.has(p.published)) days.set(p.published, []); days.get(p.published).push(p); }
   const chip = (k, v, label) => `<button class="chip ${AF[k] === v ? 'on' : ''}" data-af="${k}" data-v="${v}">${label}</button>`;
@@ -325,10 +324,9 @@ function pageArxiv() {
   main().innerHTML = `<div class="page narrow">
     <div class="page-head"><div><h1>arXiv</h1><div class="sub">New papers by ${fol.size} people you follow.${ARX.updated ? ` Checked ${fmtDate(ARX.updated)}.` : ' Not fetched yet.'}</div></div>
       <div class="watch-actions"><a class="pill-btn" style="display:inline-flex;align-items:center" href="#/arxiv/authors">Authors</a></div></div>
-    <div class="chips">${nNew ? chip('range', 'new', `New ${nNew}`) : ''}${chip('range', 'week', 'Past week')}${chip('range', 'month', 'Past month')}${chip('range', 'all', 'Everything')}
-      <span class="chip-sep"></span>${chip('group', 'all', 'All authors')}${AUTH.groups.map(g => chip('group', g.id, esc(g.name))).join('')}</div>
+    <div class="chips">${chip('range', 'today', 'Today')}${chip('range', 'week', 'Past week')}${chip('range', 'month', 'Past month')}</div>
     ${list.length ? [...days.entries()].map(([d, ps]) => `<section class="day"><h3>${fmtDay(d)}</h3>${ps.map(row).join('')}</section>`).join('')
-      : `<div class="empty"><h3>No papers in this range</h3><p>Try a longer range. The list is updated every night.</p></div>`}
+      : `<div class="empty"><h3>No papers in this range</h3><p>${AF.range === 'month' ? 'The list is updated every night.' : 'Try a longer range. The list is updated every night.'}</p></div>`}
   </div>`;
 }
 function sameName(name, a) {
