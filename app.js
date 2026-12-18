@@ -76,7 +76,7 @@ function seedProjects() {
   if (changed) save();
 }
 function rebuildLib() {
-  LMAP = new Map([...LIB.notes.map(e => ({ ...e, kind: 'notes' })), ...LIB.books.map(e => ({ ...e, kind: 'book' })), ...S.userLib.map(e => ({ ...e, mine: true }))].map(e => [e.id, e]));
+  LMAP = new Map([...LIB.notes.map(e => ({ ...e, kind: 'notes' })), ...LIB.books.map(e => ({ ...e, kind: 'book' })), ...(LIB.problems || []).map(e => ({ ...e, kind: 'problems' })), ...(LIB.blogs || []).map(e => ({ ...e, kind: 'blog' })), ...S.userLib.map(e => ({ ...e, mine: true }))].map(e => [e.id, e]));
 }
 
 /* ---------------- projects & reading lists ---------------- */
@@ -96,7 +96,7 @@ function addItem(pid, item) {
 }
 // what a thing on the site looks like as a reading-list item
 const itemFromPaper = p => ({ id: 'arxiv:' + p.id, kind: 'paper', title: p.title, authors: shortAuthors(p.authors, 4), year: +p.published.slice(0, 4), url: `https://arxiv.org/abs/${p.id}` });
-const itemFromLib = e => ({ id: 'lib:' + e.id, kind: e.kind === 'book' ? 'book' : 'notes', title: e.title, authors: e.authors, year: e.year, url: e.url });
+const itemFromLib = e => ({ id: 'lib:' + e.id, kind: { book: 'book', problems: 'paper', blog: 'link' }[e.kind] || 'notes', title: e.title, authors: e.authors, year: e.year, url: e.url });
 const itemFromVideo = v => ({ id: 'yt:' + v.id, kind: 'video', title: v.title, authors: v.speaker || v.channel || '', year: v.date ? +String(v.date).slice(0, 4) : null, url: `https://www.youtube.com/watch?v=${v.id}` });
 const itemHref = it => it.kind === 'video' && it.id.startsWith('yt:') ? `#/watch/${it.id.slice(3)}` : it.url;
 
@@ -264,10 +264,12 @@ const sectionNames = p => [...new Set([...(p?.sections || []), ...(p?.items || [
 document.addEventListener('click', e => { const b = e.target.closest('[data-pf]'); if (b) { PF = b.dataset.pf; render(true); } });
 
 /* Lecture notes & textbooks */
-function pageNotes(which) {
-  const books = which === 'books';
-  setTitle(books ? 'Textbooks' : 'Lecture notes');
-  const all = [...LMAP.values()].filter(e => books ? e.kind === 'book' : e.kind !== 'book');
+// the four kinds of reading on the Lecture notes tab: [route, kind, tab label, what "+ Add" adds]
+const LIB_TABS = [['', 'notes', 'Lecture notes', 'notes'], ['books', 'book', 'Textbooks', 'a book'], ['problems', 'problems', 'Open problems', 'a paper'], ['blogs', 'blog', 'Blog posts', 'a blog post']];
+function pageNotes(which = '') {
+  const tab = LIB_TABS.find(t => t[0] === which) || LIB_TABS[0], kind = tab[1];
+  setTitle(tab[2]);
+  const all = [...LMAP.values()].filter(e => (e.kind || 'notes') === kind);
   const groups = LIB.topics.map(t => [t, all.filter(e => e.topic === t.id)]).filter(g => g[1].length);
   const other = all.filter(e => !TOPICS.has(e.topic));
   if (other.length) groups.push([{ id: 'other', name: 'Other' }, other]);
@@ -278,12 +280,12 @@ function pageNotes(which) {
     ${listBtn('lib', e.id, 'lib:' + e.id)}
   </div>`;
   main().innerHTML = `<div class="page narrow">
-    <div class="page-head"><div><h1>Lecture notes</h1><div class="sub">${books ? 'Textbooks and monographs, by topic.' : 'Lecture notes, reviews and long tutorials, by topic.'}</div></div>
-      <div class="watch-actions"><button class="pill-btn" data-open="add-lib" data-arg="${books ? 'book' : 'notes'}">+ Add ${books ? 'a book' : 'notes'}</button></div></div>
-    <div class="seg"><a class="${books ? '' : 'on'}" href="#/notes">Lecture notes <small>${[...LMAP.values()].filter(e => e.kind !== 'book').length}</small></a><a class="${books ? 'on' : ''}" href="#/notes/books">Textbooks <small>${[...LMAP.values()].filter(e => e.kind === 'book').length}</small></a></div>
+    <div class="page-head"><div><h1>Lecture notes</h1></div>
+      <div class="watch-actions"><button class="pill-btn" data-open="add-lib" data-arg="${kind}">+ Add ${tab[3]}</button></div></div>
+    <div class="seg">${LIB_TABS.map(t => `<a class="${t === tab ? 'on' : ''}" href="#/notes${t[0] ? '/' + t[0] : ''}">${t[2]}</a>`).join('')}</div>
     ${groups.length > 2 ? `<div class="toc">${groups.map(([t, l]) => `<a href="#" data-jump="t-${t.id}">${esc(t.name)} <small>${l.length}</small></a>`).join('')}</div>` : ''}
     ${groups.length ? groups.map(([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`).join('')
-      : '<div class="empty"><h3>Nothing here yet</h3><p>The catalog is still being put together.</p></div>'}
+      : `<div class="empty"><h3>Nothing here yet</h3><p>Add ${tab[3]} with <b>+ Add</b>, or ask Claude to fill this list.</p></div>`}
   </div>`;
 }
 document.addEventListener('click', e => {
@@ -637,8 +639,8 @@ function openModal(kind, arg) {
     };
   }
   if (kind === 'add-lib') {
-    const isBook = arg === 'book';
-    body.innerHTML = `<h2>Add ${isBook ? 'a textbook' : 'lecture notes'}</h2><p>It is saved to your own list${CLOUD.user ? ' and synced' : ' in this browser'}.</p>
+    const lk = LIB_TABS.some(t => t[1] === arg) ? arg : 'notes';
+    body.innerHTML = `<h2>Add ${{ notes: 'lecture notes', book: 'a textbook', problems: 'an open-problems or position paper', blog: 'a blog post' }[lk]}</h2><p>It is saved to your own list${CLOUD.user ? ' and synced' : ' in this browser'}.</p>
       <form id="fLib"><div class="field"><label>Title</label><input name="title" required autofocus></div>
       <div class="field"><label>Authors</label><input name="authors"></div>
       <div class="row2"><div class="field"><label>Year</label><input name="year" inputmode="numeric"></div>
@@ -648,7 +650,7 @@ function openModal(kind, arg) {
       <div class="form-actions"><button type="button" class="pill-btn" data-close>Cancel</button><button class="pill-btn primary">Add</button></div></form>`;
     $('#fLib').onsubmit = e => {
       e.preventDefault(); const f = e.target;
-      S.userLib.push({ id: 'u-' + slug(f.title.value).slice(0, 40) + '-' + Date.now().toString(36), kind: isBook ? 'book' : 'notes', title: f.title.value.trim(), authors: f.authors.value.trim(), year: +f.year.value || null, topic: f.topic.value, url: f.url.value.trim(), blurb: f.blurb.value.trim() });
+      S.userLib.push({ id: 'u-' + slug(f.title.value).slice(0, 40) + '-' + Date.now().toString(36), kind: lk, title: f.title.value.trim(), authors: f.authors.value.trim(), year: +f.year.value || null, topic: f.topic.value, url: f.url.value.trim(), blurb: f.blurb.value.trim() });
       save(); rebuildLib(); close(); render(true); toast('Added');
     };
   }

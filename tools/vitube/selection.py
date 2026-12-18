@@ -13,6 +13,7 @@ LH=[('bahri',['lwePEWAjSaQ','yt9-Leh8twQ','lRS2wiyGIlg'],'Yasaman Bahri',['dlthe
  ('vanden-eijnden',['pHLPgLz7y88','KUWYL_nFqe4','ptTnFeDxkc0','vQSr4srbQ3E'],'Eric Vanden-Eijnden',['unsup','dltheory'])]
 for sid,ids,spk,tp in LH:
     ser('les-houches-2022-'+sid,spk+' — Les Houches 2022','statphys','course',lec(ids,spk,tp),school='Les Houches 2022 — Statistical Physics and Machine Learning')
+ser('les-houches-2022-barak','Boaz Barak — Les Houches 2022','statphys','course',lec(['PLyK7ADl0bw','LFSXmvm_scA','B6qhUuMm4kY','55hvhERFvFw','Y0wsSb5mVUQ','axooQwKVTKs','-d-mUM91NlQ'],'Boaz Barak',['dltheory','mlfound']),school='Les Houches 2022 — Statistical Physics and Machine Learning')
 add('UDBH3OJaor8','Matthieu Wyart',['dltheory'],G)  # a single lecture: listed with the talks
 # 2 Physics of Learning survey lectures
 pol=[('A9V_VEkgkGE','Cengiz Pehlevan',['statphys','scaling']),('O3pQR4XH7UQ','Matthieu Wyart',['statphys','dltheory']),('x3DrcQs3Lk8','Julia Kempe',['statphys','scaling']),
@@ -110,3 +111,89 @@ S=[
 ('j70NgYLjapM','James Halverson',['physics','dltheory'],G),('Bm0W6LfzQhs','James Halverson',['physics'],R),
 ]
 for it in S: add(*it)
+
+# ==== Added 2026-12-18 ====
+# (talks already in the catalog above are left out here)
+def course(sid,title,school,spk,ids,tp,lv=G,kind='course'):
+    ser(sid,title,tp[0],kind,lec(ids,spk,tp,lv),school=school)
+# Beg Rohu 2018: Deep Learning and Statistical Physics (one course per lecturer; single lectures go to the talks)
+BR18='Beg Rohu 2018 — Deep Learning and Statistical Physics'
+course('beg-rohu-2018-kurchan','Jorge Kurchan — Beg Rohu 2018',BR18,'Jorge Kurchan',['6Mgmwv1gr0E','ug_1iOBenYc','y152TB07NeE','7-nnha72IAo','fIp0Az66tQw'],['statphys','physics'])
+course('beg-rohu-2018-bottou','Léon Bottou — Beg Rohu 2018',BR18,'Léon Bottou',['5S0YEleyPas','5mpU_IA6qho','k0mmjNEeqFo'],['mlfound','dltheory'])
+course('beg-rohu-2018-ben-arous','Gérard Ben Arous — Beg Rohu 2018',BR18,'Gérard Ben Arous',['SMQMc47GHas','jWU1SVIcdfk','GKs4BN2Ocls','SZ66RLHRQng','WZ3AE1RQ_es','Pyx3ImWAt9Q'],['highdim','statphys'])
+course('beg-rohu-2018-mezard','Marc Mézard — Beg Rohu 2018',BR18,'Marc Mézard',['IiupsyYM8fQ','bXr6HyrMR_4','hZECzgY23Bs','OaxFpq3bu84'],['statphys'])
+course('beg-rohu-2018-mallat','Stéphane Mallat — Beg Rohu 2018',BR18,'Stéphane Mallat',['PVirThf1iyY','Zq2PiNys6fs','-hl6rMv-v6Q','PCOe_xF4_i8'],['dltheory','mlfound'])
+course('beg-rohu-2018-sompolinsky','Haim Sompolinsky — Beg Rohu 2018',BR18,'Haim Sompolinsky',['542QXIFlw6Y','c_ez2O2QnCM','s7QIGFOJTvE','6w-41I57QHE','Q5VDFVJgPFw','1Kha53xM7W8','m85lyfYzTyc','c_AeKLXagxs'],['statphys'])
+add('kLN613yeI2Q','Florent Krzakala',['statphys'],G)
+add('m56aSOtI3NA','Joan Bruna',['dltheory'],G)
+# ICTS Statistical Physics of Machine Learning 2020 (all of it)
+IC20='ICTS 2020 — Statistical Physics of Machine Learning'
+course('icts-2020-ben-arous','Gérard Ben Arous — Exploring the random landscapes of inference (ICTS 2020)',IC20,'Gérard Ben Arous',['pEt46b43xlw','rrxfjhPFoSs','GAZS7UoOPXw'],['highdim','statphys'])
+course('icts-2020-mezard','Marc Mézard — Statistical physics, inference and AI (ICTS 2020)',IC20,'Marc Mézard',['BATiiKZFsCk','8A7OvKeOgus','r3E1bZ3atqs'],['statphys'])
+course('icts-2020-netrapalli','Praneeth Netrapalli — First-order convex optimization (ICTS 2020)',IC20,'Praneeth Netrapalli',['C81FvUxKtiU','F2t1ieqCItQ'],['mlfound'])
+for vid,spk,tp in [('p3zZTthoLIQ','Praneeth Netrapalli',['mlfound']),('qZtW0l20DB8','Pratik Chaudhari',['dltheory']),('4enxUOEOP2Q','Hariharan Narayanan',['highdim']),
+  ('BfoBQTF55Ro','Simona Cocco',['statphys','unsup']),('_M9B2FuZu7M','David Saad',['statphys','dltheory']),('Klxhyv3yXdY','Piyush Srivastava',['statphys']),
+  ('aj17gHNZNIo','Serge Gratton',['mlfound']),('P-KEYIi-QA0','Serge Gratton',['mlfound']),('-Tk1B_H4Kd8','Lénaïc Chizat',['dltheory']),
+  ('3wtG03VMSic','Cynthia Rush',['statphys','highdim']),('OG3WQFuiQzw','Nisheeth Vishnoi',['mlfound']),('uKYrU2LNGZY','Stefano Spigler',['dltheory','statphys']),('KDURMipDQpg','Mario Geiger',['dltheory'])]:
+    add(vid,spk,tp,G)
+# ICTS Data Science: Probabilistic and Optimization Methods II (only the on-topic lectures)
+ICDS='ICTS — Data Science: Probabilistic and Optimization Methods II'
+course('icts-ds2-montanari','Andrea Montanari — The mathematics of large ML models (ICTS)',ICDS,'Andrea Montanari',['_fF6z1wMhCI','mGuKFFQXjmc','yRDauxgj3wU'],['dltheory','highdim'])
+course('icts-ds2-pehlevan','Cengiz Pehlevan — Mean-field theory of neural feature dynamics (ICTS)',ICDS,'Cengiz Pehlevan',['fUw0IsnSs4E','CT8x7Ntwee8'],['dltheory','scaling'])
+course('icts-ds2-nagaraj','Dheeraj Nagaraj — An introduction to diffusion and flow models (ICTS)',ICDS,'Dheeraj Nagaraj',['SPgj84dG3vk','-tdGK3UqeAs','Qugn4w9qyPM','zBpi-P3mZm0'],['unsup'])
+course('icts-ds2-makkuva','Ashok Makkuva — How LLMs learn structured data (ICTS)',ICDS,'Ashok Makkuva',['2LI989JkRgE','eiDZ9nQuPsE'],['dltheory','unsup'])
+# Beg Rohu 2021 (only the on-topic lecturers)
+BR21='Beg Rohu 2021'
+course('beg-rohu-2021-ganguli','Surya Ganguli — Beg Rohu 2021',BR21,'Surya Ganguli',['OmSzWFjSOZs','a8x9Yhoku3Q','T7jrDiEdQns','ZMvDX4kTXtg'],['statphys','dltheory'])
+course('beg-rohu-2021-vanden-eijnden','Eric Vanden-Eijnden — Beg Rohu 2021',BR21,'Eric Vanden-Eijnden',['DTeh7-BqlDo','Gaj0GOprEF0'],['unsup','dltheory'])
+# Montanari, Online Open Probability School
+course('oops-montanari','Andrea Montanari — Mean field methods in high-dimensional statistics and nonconvex optimization (OOPS)',None,'Andrea Montanari',['6a8zWbdzelU','K1T6TCHXTpE','xplAu4F4ALU','doOxBlPoapc','Jlqqk4I5fpI'],['highdim','statphys'])
+# Speicher, Random Matrices and Machine Learning
+course('speicher-rm-ml','Roland Speicher — High-dimensional analysis: random matrices and machine learning',None,'Roland Speicher',
+  ['ueMufuzD3RA','WzudInluI-0','kIBoJEXPB4w','m_-XXrWlBmA','Knobw35s6RU','qBopYmi0p5Q','cCtWiyPqJio','mFllGQPX0KM','rJ0sTwqD7iY','3FFaopNV7xw','isLIlb4GAss','Ehy_sU_muEM','ifOKsbktbok','ekV6rWW5tAA','BIHQxBQSCGM',
+   '0sP_l_lif3o','tzuABpmgPFY','b-DkVBoMKms','jGvQB3bKVyQ','Es59qcUoryo','FHaNH45fbkU','QiEZgbrJuc8','KsoCB1pQg_o','nk8MIpI6Beo','u0IIq5DVOe0','AJPg0khuGZQ','jzG94AQg2Xc','FRnq2SmqKeY','j4wnlPZvQV0','_kx2ugJ1_wA'],['highdim','dltheory'])
+# Beg Rohu 2024: Speicher on free probability
+course('beg-rohu-2024-speicher','Roland Speicher — Free probability and random matrices (Beg Rohu 2024)','Beg Rohu 2024 — Concepts and Methods of Statistical Physics','Roland Speicher',
+  ['tqsjLEyQ94c','HDCz6HNK7rQ','pz8Cuyf1yjA','XuRX9Bmh1lc','Km22ubiMZY4'],['highdim'])
+# São Paulo School on Disordered Systems (ICTP-SAIFR)
+SP='São Paulo School of Advanced Science on Disordered Systems (ICTP-SAIFR)'
+course('saifr-wyart','Matthieu Wyart — Machine learning (São Paulo school)',SP,'Matthieu Wyart',['Byvsa3qSQK8','QBwrZ9G7bhY','jgmh7HeDwN0'],['dltheory','statphys'])
+course('saifr-cugliandolo','Leticia Cugliandolo — Complexity and mean-field theory (São Paulo school)',SP,'Leticia Cugliandolo',['gK938PeZLCA','PSUoQO-lJPY','F79J-tAlVM4'],['statphys','physics'])
+# Princeton ORFE Deep Learning Theory Summer School 2021 (one long video per day)
+course('princeton-dlt-2021','Princeton ORFE Deep Learning Theory Summer School 2021',None,'',['PHcodnoOlgI','PRyEApLxcSQ','OBrjyorRCxo','sS4vvt4dp5U','0BUl_5cMilM','2rRUfmo4Ays','dM1PDZ8Bgkw'],['dltheory'],kind='school')
+# Simons Institute Deep Learning Boot Camp: multi-part tutorials are courses, single tutorials are talks
+SDL='Simons Institute — Deep Learning Boot Camp'
+course('simons-dl-bootcamp-generalization','Generalization — Simons Deep Learning Boot Camp',SDL,'',['Ntl_WNW8yGc','QO8HOqQ_6BQ','8hZD5bMBbY4','n5Zxi22801Q'],['mlfound','dltheory'])
+course('simons-dl-bootcamp-overparam','Recent developments in over-parametrized neural networks — Simons Deep Learning Boot Camp',SDL,'',['uC2IGoTE2u4','NGon2JyjO6Y'],['dltheory'])
+course('simons-dl-bootcamp-implicit','Implicit regularization — Simons Deep Learning Boot Camp',SDL,'',['7uRVR9hsF0g','IkuOmf7ey14'],['dltheory'])
+course('simons-dl-bootcamp-nn','Nearest neighbors — Simons Deep Learning Boot Camp',SDL,'',['g4bu_6GaMK8','8zUWHvg9DM0'],['mlfound'])
+for vid,tp in [('KU6IaE37B9o',['dltheory']),('QWjPGHVrcEQ',['mlfound']),('tvYpLysVmcs',['unsup'])]: add(vid,'',tp,G)
+# Simons Institute LLM and Transformers Boot Camp 2025: separate talks
+for vid,tp in [('gh7tff8roKw',['interp']),('4gvgWCY4eEU',['mlfound']),('hxrR39mAlR4',['dltheory']),
+  ('G5KIQUt6SV0',['interp']),('sh5GrLobjXU',['mlfound']),('0_Ui4y_v0Mw',['interp'])]: add(vid,'',tp,R)
+# Statistical Physics for Ambitious Interpretability workshop, Boston 2026: talks
+for vid,spk,tp in [('cE7uOoIpKew','Dmitry Vaintrob',['interp','mlfound']),('pwI44IuTrAs','Logan Smith',['interp']),('s1rz9dv5dL8','Blake Bordelon',['scaling','statphys']),
+  ('WwntqB_gMUQ','Haim Sompolinsky',['statphys']),('LYUiM9-gfmU','Zohar Ringel',['statphys','dltheory']),
+  ('-6eqsnVdJdo','Ben Gerraty',['statphys']),('ZQeLDM6wBh4','Yevgeny Liokumovich',['interp']),('fPe4wynV-Rc','Pierfrancesco Beneventano',['mlfound']),
+  ('xW9KBwMkSmc','Lucas Teixeira',['interp']),('1iwiLrw27KA','Noa Rubin',['dltheory','statphys']),('ma_wTiDLNXA','Max Hennick',['interp']),
+  ('pgDb_NTYJ-E','Dan Kunin',['dltheory']),('2jVseTbTfw0','Ari Brill',['unsup','scaling']),('kwpEMIoYS-Y','Andrew Mack',['interp'])]:
+    add(vid,spk,tp,R)
+# IPAM 2024 Theory and Practice of Deep Learning: talks
+for vid,spk,tp in [('y0KxsLJvG14','Adityanarayanan Radhakrishnan',['dltheory']),('2QwdaGIOjcw','Leena Vankadara',['scaling']),('GfAT2zkB6-U','Sam Smith',['mlfound']),
+  ('qZVJuFv-wyw','Elvis Dohmatob',['scaling']),
+  ('Oy_FKrC1sJU','Gintare Karolina Dziugaite',['dltheory']),('z21MmCk4ogM','Misha Belkin',['dltheory']),('9p52ku7MFEo','Cengiz Pehlevan',['interp']),
+  ('e5sr9y8Xvw8','Fanny Yang',['highdim']),('SXO_VQzB8RQ','Boris Hanin',['dltheory','scaling']),('TagaYWEhrNQ','Oliver Eberle',['interp']),
+  ('XQgUT-mbLG8','Paul Riechers',['interp']),('VDI3u1o9sCI','Vidya Muthukumar',['mlfound']),('pJqV2YNlkWc','Dan Roy',['scaling','mlfound']),
+  ('HGMP8V2JWG0','Mauro Maggioni',['unsup']),('FkP7yxwSLRw','Mayank Mehta',['physics']),('ah6Ushan4CM','Nikos Tsilivis',['mlfound']),
+  ('PPuH5SN6X78','Patrick Shafto',['mlfound']),('VmZy1Fn48zo','Shaowei Lin',['mlfound']),('ZygqsXDCISk','Wu Lin',['mlfound'])]:
+    add(vid,spk,tp,R)
+# ICTP 6th Youth in High-Dimensions: the two-part tutorials are courses; ML and high-dimensional talks only (no opening remarks, art or creativity talks)
+YHD='ICTP — 6th Youth in High-Dimensions'
+course('yhd6-sgd-glm','High-dimensional dynamics of SGD for GLMs and Gaussian mixtures (Youth in High-Dimensions)',YHD,'',['0RSEmjG8Two','ZQO4Ea6UjQM'],['highdim','dltheory'],R)
+course('yhd6-transformers','Model systems for internal structure in Transformers (Youth in High-Dimensions)',YHD,'',['mdWAdOpZpZo','UJsHF3gglgA'],['interp','dltheory'],R)
+for vid,tp in [('tXohuNgYjFk',['mlfound']),('e1IM7fFNHcQ',['mlfound']),('hIODT78I3RY',['highdim']),('kiCOGVXmJ9c',['unsup']),('FTGRXhPVjFc',['statphys','interp']),
+  ('0MaNmvsQy78',['unsup']),('HgV84NiFL0c',['dltheory']),('91VmM8l14kI',['highdim']),('zB3e6YqpuCE',['highdim']),('h298fNGCGKk',['interp']),
+  ('aD3rL7iidnA',['highdim']),('hD36QvWt824',['highdim','unsup']),('hHWRpbCKmWs',['highdim']),('krOZEphV4xs',['highdim']),('_S6jqKE7wHI',['dltheory']),
+  ('IkJbAjoaBZg',['unsup']),('UWE35Fb7Y_U',['dltheory']),('YAa1R8i0VEc',['highdim']),('z8WNC5DKdCU',['statphys']),('LgCzsxK8D9o',['dltheory']),
+  ('9aAEJF2Quy0',['statphys']),('Llzqpunn5_8',['dltheory']),('DtPVKyn4dRg',['highdim']),('tklwq1tkgiM',['unsup'])]:
+    add(vid,'',tp,R)
