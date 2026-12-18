@@ -704,6 +704,209 @@
     "UJsHF3gglgA"
    ],
    "school": "ICTP — 6th Youth in High-Dimensions"
+  },
+  {
+   "id": "les-houches-2022-bach",
+   "title": "Francis Bach — Les Houches 2022",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "xyH7iZ7fs9o",
+    "armgQuJHuts",
+    "8OYTTqhDUSc",
+    "P8n31_xUOq0"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "hcm-bach",
+   "title": "Francis Bach — Large-scale machine learning and convex optimization (Hausdorff Center)",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "V7lBkV9-kgc",
+    "4C65WnxoWPg",
+    "naXDNOMNazo",
+    "KGx23IxC_Fk"
+   ]
+  },
+  {
+   "id": "cirm-bach",
+   "title": "Francis Bach — Large-scale machine learning and convex optimization (CIRM)",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "RPIfP00emcs",
+    "nM4lK9ORQx8"
+   ]
+  },
+  {
+   "id": "mlss-cadiz-bach",
+   "title": "Francis Bach — Stochastic optimization (MLSS Cadiz)",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "CMNOcjSB9j4",
+    "ZD_vgLQMqwE"
+   ],
+   "school": "Machine Learning Summer School, Cadiz"
+  },
+  {
+   "id": "mlss-2018-bach",
+   "title": "Francis Bach — MLSS 2018 Madrid",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "kMIQp8H2qI0",
+    "-pbw3t_AJL4",
+    "FLoaKxS9ee4"
+   ],
+   "school": "Machine Learning Summer School 2018, Madrid"
+  },
+  {
+   "id": "mlss-2020-bach",
+   "title": "Francis Bach — Optimization (MLSS 2020)",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "0MeNygohD6c",
+    "hg2h53bU5ic"
+   ],
+   "school": "Machine Learning Summer School 2020, Tübingen"
+  },
+  {
+   "id": "tasi-halverson-physics4ml",
+   "title": "James Halverson — Physics for machine learning (TASI)",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "to9Srqa_nes",
+    "7SH2cE9I7-8",
+    "n4Lgv48hgNw"
+   ],
+   "school": "TASI"
+  },
+  {
+   "id": "icts-krzakala-info-to-learning",
+   "title": "Florent Krzakala — From information theory to learning via statistical physics (ICTS)",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "i0N6mn9L-GA",
+    "lV9EW5vklNc",
+    "8S6spV57P8U"
+   ]
+  },
+  {
+   "id": "mit-simons-zdeborova",
+   "title": "Lenka Zdeborová — Simons Lectures at MIT",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "94XXGGNDeCc",
+    "lgfXgk92_HQ"
+   ]
+  },
+  {
+   "id": "icts-zdeborova-csp",
+   "title": "Lenka Zdeborová — A journey through the statistical physics of constraint satisfaction and inference (ICTS)",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "nfB4Ucccws0",
+    "6M9A4Odz0Fs",
+    "Wwj8rO9FLKc"
+   ]
+  },
+  {
+   "id": "luxembourg-hanin",
+   "title": "Boris Hanin — Lectures on deep learning (University of Luxembourg)",
+   "topic": "dltheory",
+   "kind": "course",
+   "videos": [
+    "G5W_oOnKMgc",
+    "-Mq3_mhEaYw",
+    "bIigKIm9B2s",
+    "yj9dWhefDe0",
+    "WvqcQshIl0s"
+   ]
+  },
+  {
+   "id": "romads-hanin",
+   "title": "Boris Hanin — Neural networks and Gaussian processes (RoMaDS)",
+   "topic": "dltheory",
+   "kind": "course",
+   "videos": [
+    "k3hVE_rx0mE",
+    "qANuMTwvsx8",
+    "xQ6fpaDDD-g"
+   ]
+  },
+  {
+   "id": "cinvestav-loureiro",
+   "title": "Bruno Loureiro — A physicist's view of neural networks (Cinvestav)",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "F4vm75MxK_4",
+    "JoYhm6vWmDE"
+   ]
+  },
+  {
+   "id": "ammi-2022-bruna",
+   "title": "Joan Bruna — Geometric Deep Learning (AMMI 2022)",
+   "topic": "dltheory",
+   "kind": "course",
+   "videos": [
+    "plIJYzVKfdI",
+    "DpnA8NNUtyU",
+    "Mj7UoabhWYQ"
+   ],
+   "school": "AMMI 2022 — Geometric Deep Learning"
+  },
+  {
+   "id": "icts-chizat-particle",
+   "title": "Lénaïc Chizat — Particle methods for optimization over measures (ICTS)",
+   "topic": "dltheory",
+   "kind": "course",
+   "videos": [
+    "9JCTeORXsts",
+    "kJUWODntOZ4",
+    "-6BbWABoSWs"
+   ]
+  },
+  {
+   "id": "cirm-chizat-schrodinger",
+   "title": "Lénaïc Chizat — Trajectory inference with Schrödinger bridges (CIRM)",
+   "topic": "mlfound",
+   "kind": "course",
+   "videos": [
+    "GPR0QTAdZdE",
+    "8z3VgnQPRrM",
+    "71x1JKMU1WU"
+   ]
+  },
+  {
+   "id": "ictp-salam-2020-mezard",
+   "title": "Marc Mézard — Salam Distinguished Lectures 2020 (ICTP)",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "oSUnILjIZJY",
+    "w0Gl81jeqHg",
+    "cqWYS3TXDUk"
+   ]
+  },
+  {
+   "id": "isit-2015-abbe-montanari",
+   "title": "Emmanuel Abbe & Andrea Montanari — Information theory meets machine learning (ISIT 2015 tutorial)",
+   "topic": "highdim",
+   "kind": "course",
+   "videos": [
+    "iOyvearDP9c",
+    "et6irrSDdN0"
+   ],
+   "school": "ISIT 2015"
   }
  ],
  "videos": [
@@ -6037,6 +6240,4423 @@
    "speaker": "",
    "topics": [
     "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "qyoFsBE9b7g",
+   "title": "Guilhem Semerjian: \"Random Constraint Satisfaction Problems, Classical and Quantum Results\"",
+   "channel": "Google TechTalks",
+   "duration": 3392,
+   "date": "20150813",
+   "speaker": "Guilhem Semerjian",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "TVD2_bslGZI",
+   "title": "Random constraint satisfaction problems: the statistical mechanics approach... - Guilhem Semerjian",
+   "channel": "Institute for Advanced Study",
+   "duration": 3359,
+   "date": "20160805",
+   "speaker": "Guilhem Semerjian",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tXx56rifQ1w",
+   "title": "Guilhem Semerjian - Phase transitions in inference problems on sparse random graphs",
+   "channel": "Chimera Channel",
+   "duration": 2713,
+   "date": "20180924",
+   "speaker": "Guilhem Semerjian",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "7UK1ARq0Uq0",
+   "title": "Guilhem Semerjian - Replica symmetry breaking in random constraint satisfaction problems",
+   "channel": "Chimera Channel",
+   "duration": 2014,
+   "date": "20190918",
+   "speaker": "Guilhem Semerjian",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "4TQOjqvI8KQ",
+   "title": "Guilhem Semerjian -- Mini-cours : Reconstruction sur l'arbre",
+   "channel": "Matrices Et Graphes Aléatoires GDR CNRS",
+   "duration": 5404,
+   "date": "20211223",
+   "speaker": "Guilhem Semerjian",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "xyH7iZ7fs9o",
+   "title": "Francis Bach - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5372,
+   "date": "20220719",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "armgQuJHuts",
+   "title": "Francis Bach - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5681,
+   "date": "20220722",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "8OYTTqhDUSc",
+   "title": "Francis Bach - Lecture 3 (part 1)",
+   "channel": "LesHouches2022",
+   "duration": 2652,
+   "date": "20220726",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "P8n31_xUOq0",
+   "title": "Francis Bach - Lecture 3 (part 2)",
+   "channel": "LesHouches2022",
+   "duration": 2771,
+   "date": "20220726",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "V7lBkV9-kgc",
+   "title": "Francis Bach: Large scale Machine Learning and Convex Optimization (Lecture 1)",
+   "channel": "Hausdorff Center for Mathematics",
+   "duration": 4055,
+   "date": "20160215",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "4C65WnxoWPg",
+   "title": "Francis Bach: Large scale Machine Learning and Convex Optimization (Lecture 2)",
+   "channel": "Hausdorff Center for Mathematics",
+   "duration": 4922,
+   "date": "20160215",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "naXDNOMNazo",
+   "title": "Francis Bach: Large scale Machine Learning and Convex Optimization (Lecture 3)",
+   "channel": "Hausdorff Center for Mathematics",
+   "duration": 3879,
+   "date": "20160215",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "KGx23IxC_Fk",
+   "title": "Francis Bach: Large scale Machine Learning and Convex Optimization (Lecture 4)",
+   "channel": "Hausdorff Center for Mathematics",
+   "duration": 4560,
+   "date": "20160215",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "RPIfP00emcs",
+   "title": "Francis Bach : Large-scale machine learning and convex optimization 1/2",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 4937,
+   "date": "20160301",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nM4lK9ORQx8",
+   "title": "Francis Bach: Large-scale machine learning and convex optimization 2/2",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 5321,
+   "date": "20160301",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "CMNOcjSB9j4",
+   "title": "Francis Bach 1: Stochastic Optimization",
+   "channel": "MLSS Cadiz",
+   "duration": 5167,
+   "date": "20160517",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ZD_vgLQMqwE",
+   "title": "Francis Bach 2: Stochastic Optimization",
+   "channel": "MLSS Cadiz",
+   "duration": 5362,
+   "date": "20160517",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "kMIQp8H2qI0",
+   "title": "MLSS 2018 Madrid - Francis Bach 1",
+   "channel": "MLSS2018 Madrid",
+   "duration": 5551,
+   "date": "20181003",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "-pbw3t_AJL4",
+   "title": "MLSS 2018 Madrid - Francis Bach 2",
+   "channel": "MLSS2018 Madrid",
+   "duration": 5386,
+   "date": "20181003",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "FLoaKxS9ee4",
+   "title": "MLSS 2018 Madrid - Francis Bach 3",
+   "channel": "MLSS2018 Madrid",
+   "duration": 5548,
+   "date": "20181003",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "0MeNygohD6c",
+   "title": "Optimization, part 1 - Francis Bach - MLSS 2020, Tübingen",
+   "channel": "virtual mlss2020",
+   "duration": 5930,
+   "date": "20200702",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "hg2h53bU5ic",
+   "title": "Optimization, part 2 - Francis Bach - MLSS 2020, Tübingen",
+   "channel": "virtual mlss2020",
+   "duration": 6156,
+   "date": "20200704",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "OJEvpjiBfds",
+   "title": "Francis Bach: Scaling Laws for Gradient Descent & Sign Descent for Linear Bigram Models under Zipf's",
+   "channel": "Centre de recherches mathématiques - CRM",
+   "duration": 5128,
+   "date": "20250616",
+   "speaker": "Francis Bach",
+   "topics": [
+    "scaling",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "4qOG2Yl4_hc",
+   "title": "Francis Bach: Optimization in machine learning: from convexity to non-convexity",
+   "channel": "Centre de recherches mathématiques - CRM",
+   "duration": 3498,
+   "date": "20250616",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gg9R9LgzVEE",
+   "title": "Can learning theory resist deep learning? Francis Bach, INRIA",
+   "channel": "The Alan Turing Institute",
+   "duration": 2551,
+   "date": "20200129",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "WVIjHWb0Ck0",
+   "title": "\"Information theory through kernel methods\" by Francis Bach, Inria.",
+   "channel": "PRAIRIE-PSAI",
+   "duration": 3679,
+   "date": "20220915",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AMyK9ZmDni4",
+   "title": "Fall 2020 LIDS Seminar — Francis Bach (INRIA)",
+   "channel": "MIT Laboratory for Information and Decision Systems (MIT LIDS)",
+   "duration": 3380,
+   "date": "20201123",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "xvAm3wmmO3g",
+   "title": "Francis Bach - On the effectiveness of Richardson Extrapolation in Machine Learning",
+   "channel": "MTL MLOpt",
+   "duration": 3867,
+   "date": "20200626",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "19IXayufFv4",
+   "title": "Francis Bach \" Beyond stochastic gradient descent for large-scale machine learning\"",
+   "channel": "Data science colloquium CFM-ENS",
+   "duration": 3012,
+   "date": "20170628",
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "WopNCEVk5BQ",
+   "title": "Alex Damian - Understanding Optimization in Deep Learning with Central Flows",
+   "channel": "One world theoretical machine learning",
+   "duration": 3315,
+   "date": "20260715",
+   "speaker": "Alex Damian",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "SSzPOKtCMUM",
+   "title": "2026 Conference on Physics and AI: Surya Ganguli",
+   "channel": "Stanford HAI",
+   "duration": 2972,
+   "date": "20260630",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "alDG5yaOETo",
+   "title": "Surya Ganguli (Stanford): The Origins of Scaling Laws",
+   "channel": "Q",
+   "duration": 3719,
+   "date": "20260803",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "J_7U4msD2bQ",
+   "title": "Towards a Science of Intelligence: How Do Brains & Machines Learn, Think, & Imagine | Surya Ganguli",
+   "channel": "中央研究院Academia Sinica",
+   "duration": 4641,
+   "date": "20261027",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "VFI5N7kNhW8",
+   "title": "Surya Ganguli- Applied Physics/Physics Colloquium",
+   "channel": "Stanford Physics",
+   "duration": 4669,
+   "date": "20260211",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "rAwsJGy9VL8",
+   "title": "How much data do we need to imagine new images and learn language? with Surya Ganguli",
+   "channel": "Kempner Institute at Harvard University",
+   "duration": 1888,
+   "date": "20261014",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "unsup",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "RRbgxs5JX04",
+   "title": "Surya Ganguli | Towards understanding the geometry of high dimensional nonlinear maps",
+   "channel": "Harvard CMSA",
+   "duration": 3198,
+   "date": "20260921",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "iqUjMX4GklY",
+   "title": "Neuroscience and AI: a symbiosis",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4281,
+   "date": "20250228",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "10j_G2X45zA",
+   "title": "Theoretical neuroscience and deep learning theory  Surya Ganguli",
+   "channel": "Wei Wei",
+   "duration": 5581,
+   "date": "20160828",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FKi6sWK9Qo0",
+   "title": "Neural networks and the brain: from the retina to semantic cognition - Surya Ganguli",
+   "channel": "Stanford",
+   "duration": 2197,
+   "date": "20181116",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "CSGONuMrj2s",
+   "title": "Symposium: Brains, Minds and Machines - Surya Ganguli",
+   "channel": "Microsoft Research",
+   "duration": 2465,
+   "date": "20160622",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "3Kfei1_hAiY",
+   "title": "Surya Ganguli, A theory of neural dimensionality: McGovern Institute Symposium",
+   "channel": "McGovern Institute",
+   "duration": 2409,
+   "date": "20160602",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Qf_L9V3g8Mc",
+   "title": "NIPS 2016 Workshop on Nonconvex Optimization: Surya Ganguli (landscape/capacity of deep networks)",
+   "channel": "Nonconvex Optimization",
+   "duration": 1703,
+   "date": "20170616",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jLmK0l5SKm4",
+   "title": "Theories of Learning, Imagination and Reasoning: of Mice and Machines with Surya Ganguli",
+   "channel": "Kempner Institute at Harvard University",
+   "duration": 2331,
+   "date": "20250606",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "HebR8QF1plk",
+   "title": "Dr Surya Ganguli (Keynote #2) - Mathematical theories of neural computation",
+   "channel": "MAIN Conference",
+   "duration": 3764,
+   "date": "20211130",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "KmfbkR1bIDE",
+   "title": "Distinguished Seminar Series: Surya Ganguli",
+   "channel": "allen institute",
+   "duration": 4396,
+   "date": "20210119",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ZGU3AcJbC3U",
+   "title": "Surya Ganguli -- SAHD 2015",
+   "channel": "Sahd 2015",
+   "duration": 1723,
+   "date": "20150908",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "UJ6FToAg7Ks",
+   "title": "Surya Ganguli - Deep Learning Theory: From Generalization to the Brain",
+   "channel": "DeepMath",
+   "duration": 3622,
+   "date": "20200110",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "D_TyXVzD3hs",
+   "title": "Surya Ganguli | Statistical mechanics of neural networks",
+   "channel": "Harvard CMSA",
+   "duration": 5021,
+   "date": "20221013",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "zmr0B8D6vwk",
+   "title": "Surya Ganguli - On the beneficial role of dynamic criticality and chaos in deep learning",
+   "channel": "Chimera Channel",
+   "duration": 1534,
+   "date": "20190918",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "MhZ_QjZKzHU",
+   "title": "A mathematical theory of learning in deep neural networks - Surya Ganguli",
+   "channel": "Initiative for the Theoretical Sciences",
+   "duration": 4639,
+   "date": "20201208",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "uEJjdCL6i_k",
+   "title": "A Theory of Neural Dimensionality, Dynamics and Measurement by Surya Ganguli",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 1844,
+   "date": "20180117",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "70BmdmI6OHs",
+   "title": "2026 Conference on Physics and AI: Yasaman Bahri",
+   "channel": "Stanford HAI",
+   "duration": 2596,
+   "date": "20260630",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "EzjgQKB70po",
+   "title": "Yasaman Bahri|On the emergence of representational geometry from the statistics of natural language",
+   "channel": "Harvard CMSA",
+   "duration": 4122,
+   "date": "20261107",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "unsup",
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "xIo5er6jR9U",
+   "title": "Yasaman Bahri: Theoretical Building Blocks From The Study of Wide Networks | IACS Seminar",
+   "channel": "Harvard Institute for Applied Computational Science",
+   "duration": 5186,
+   "date": "20200921",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "QShZGggNyEQ",
+   "title": "\"Building a science of modern deep learning: lessons from overparameterized networks\" Yasaman Bahri",
+   "channel": "Brown University Department of Physics",
+   "duration": 4825,
+   "date": "20201019",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tECNnHxJH_M",
+   "title": "Yasaman Bahri - Towards an Understanding of Wide Neural Networks",
+   "channel": "DeepMath",
+   "duration": 4297,
+   "date": "20200110",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "m76CBPdlCpc",
+   "title": "Yasaman Bahri: Introduction to Deep Learning",
+   "channel": "Kavli Institute for Theoretical Physics",
+   "duration": 3689,
+   "date": "20190217",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gBFmS8qyuFQ",
+   "title": "The Large Learning Rate Phase of Deep Learning with Yasaman Bahri",
+   "channel": "CoreWeave",
+   "duration": 2167,
+   "date": "20200819",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sn7z9Bdu8ik",
+   "title": "CS 201 YASAMAN BAHRI JANUARY 14 2021",
+   "channel": "UCLA Computer Science",
+   "duration": 4150,
+   "date": "20210115",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "WbHfM774bKc",
+   "title": "YINS Seminar: Yasaman Bahri (Google Brain) 10/27/21, “Dynamics and scaling laws in deep learning”",
+   "channel": "Yale Institute for Network Science",
+   "duration": 4029,
+   "date": "20211109",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "atgLeT2Z4xY",
+   "title": "Learning and prediction in artificial deep neural networks | Yasaman BahriGoogle DeepMind",
+   "channel": "The Theoretical Neuroscience Channel",
+   "duration": 2814,
+   "date": "20240825",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Ff_jllXzMfk",
+   "title": "Machine learning and theoretical physics: some applications - Miranda Cheng",
+   "channel": "ICTS String Seminars",
+   "duration": 6048,
+   "date": "20211027",
+   "speaker": "Miranda Cheng",
+   "topics": [
+    "physics",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cE1mR4rsMT0",
+   "title": "Miranda Cheng - Math, AI, and Us",
+   "channel": "Seed Seminar",
+   "duration": 1964,
+   "date": "20261027",
+   "speaker": "Miranda Cheng",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "k_J4CZsHw08",
+   "title": "Miranda Cheng Guest Lecture",
+   "channel": "mlmtp23",
+   "duration": 4143,
+   "date": "20231025",
+   "speaker": "Miranda Cheng",
+   "topics": [
+    "physics",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "C8b0q8EOpl8",
+   "title": "IAIFI Summer Workshop 2023 - Miranda Cheng",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 3226,
+   "date": "20230817",
+   "speaker": "Miranda Cheng",
+   "topics": [
+    "physics",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "-75IcM8Axf8",
+   "title": "How will we do mathematics in 2030? - Michael R. Douglas",
+   "channel": "Institute for Advanced Study",
+   "duration": 3670,
+   "date": "20191217",
+   "speaker": "Michael R. Douglas",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ryW9wfQ9hLo",
+   "title": "Michael Douglas | March 11, 2025 | AI in math and theoretical physics: status and prospects",
+   "channel": "Mathematical Picture Language",
+   "duration": 4223,
+   "date": "20250313",
+   "speaker": "Michael R. Douglas",
+   "topics": [
+    "mlfound",
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "2QSVXzpn4fw",
+   "title": "Michael Douglas:  AI and mathematics: what has been achieved—&how we will know it is right #ICBS2026",
+   "channel": "BIMSA",
+   "duration": 3020,
+   "date": "20260817",
+   "speaker": "Michael R. Douglas",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cy9jY031gZQ",
+   "title": "IAIFI Summer Workshop 2025 - Michael Douglas, Harvard University",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 3068,
+   "date": "20250827",
+   "speaker": "Michael R. Douglas",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "dGHFAphB_6g",
+   "title": "Michael Douglas: Numerical Calabi-Yau metrics from holomorphic networks",
+   "channel": "SCSHGAP—Robert Bryant, Director",
+   "duration": 4471,
+   "date": "20210525",
+   "speaker": "Michael R. Douglas",
+   "topics": [
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ZWFI3fArT1c",
+   "title": "Michael Douglas | Numerical Higher Dimensional Geometry",
+   "channel": "Harvard CMSA",
+   "duration": 4261,
+   "date": "20220119",
+   "speaker": "Michael R. Douglas",
+   "topics": [
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "to9Srqa_nes",
+   "title": "James Halverson Lecture 1 Physics4ML",
+   "channel": "TASI videos",
+   "duration": 4746,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "7SH2cE9I7-8",
+   "title": "James Halverson Lecture 2 Physics4ML",
+   "channel": "TASI videos",
+   "duration": 4746,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "n4Lgv48hgNw",
+   "title": "James Halverson Lecture 3 Physics4ML",
+   "channel": "TASI videos",
+   "duration": 4746,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "3t8DpMqHCik",
+   "title": "Swarms of Neural Networks with Jim Halverson",
+   "channel": "Aspen Physics",
+   "duration": 3825,
+   "date": "20260930",
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tOjx8mDp1nY",
+   "title": "James Halverson | Learning the Topological Invariance of Knots",
+   "channel": "Harvard CMSA",
+   "duration": 3331,
+   "date": "20241106",
+   "speaker": "James Halverson",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "bGKJRBYj-MI",
+   "title": "Jim Halverson: Field Theory for Machine Learning",
+   "channel": "Physics4AI",
+   "duration": 6106,
+   "date": "20250321",
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "qseSPgHHFtQ",
+   "title": "James Halverson | Machine Learning for Mathematics",
+   "channel": "Harvard CMSA",
+   "duration": 3313,
+   "date": "20220420",
+   "speaker": "James Halverson",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "10Qh55EQ90s",
+   "title": "James Halverson | Sparsity and Symbols with Kolmogorov-Arnold Networks",
+   "channel": "Harvard CMSA",
+   "duration": 3777,
+   "date": "20250929",
+   "speaker": "James Halverson",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "-O9_BjREtmo",
+   "title": "Machine Learning: Where to Apply in Theoretical Physics by Jim Halverson",
+   "channel": "Bethe Center for Theoretical Physics Bonn",
+   "duration": 5773,
+   "date": "20210609",
+   "speaker": "James Halverson",
+   "topics": [
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "uj6w2Wfy3Yg",
+   "title": "James Halverson - Ricci Flow with Infinite Neural Networks",
+   "channel": "21st String Phenomenology Conference",
+   "duration": 1872,
+   "date": "20220720",
+   "speaker": "James Halverson",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "54ldO72hhnc",
+   "title": "Deep Learning for Theory From Particle Physics to the Poincare Conjecture - Jim Halverson",
+   "channel": "Caltech PMA",
+   "duration": 4268,
+   "date": "20231222",
+   "speaker": "James Halverson",
+   "topics": [
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8GIibRPR-dM",
+   "title": "Jim Halverson - Building Quantum Field Theories Out of Neurons - 11-10-21",
+   "channel": "Leinweber Institute for Theoretical Physics",
+   "duration": 3690,
+   "date": "20211215",
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "SipMBhiThvk",
+   "title": "SOL2024- Neural Networks and Conformal Field Theory by Jim Halverson",
+   "channel": "IST Strings",
+   "duration": 2901,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "dNoVjb07DAE",
+   "title": "Jim Halverson: Metric Flows and Calabi–Yau Metrics with Infinite-Width Neural Networks",
+   "channel": "Strings and Geometry 2023",
+   "duration": 2453,
+   "date": "20230316",
+   "speaker": "James Halverson",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "O39J0a2UYGE",
+   "title": "IAIFI Summer Workshop 2024 | Jim Halverson",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 2665,
+   "date": "20240822",
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "SjmgN6FP0lw",
+   "title": "Julia Kempe | Who Teaches the Teacher? Self-Improving Reasoning Systems",
+   "channel": "Harvard CMSA",
+   "duration": 3476,
+   "date": "20261201",
+   "speaker": "Julia Kempe",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "i0N6mn9L-GA",
+   "title": "From information theory to learning via Statistical Physics: Introduction: by Florent Krzakala",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 5562,
+   "date": "20161229",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "lV9EW5vklNc",
+   "title": "From information theory to learning via Statistical Physics: From statistical  by Florent Krzakala",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 5583,
+   "date": "20170102",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "8S6spV57P8U",
+   "title": "From information theory to learning via Statistical Physics by Florent Krzakala",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 5550,
+   "date": "20161230",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "yMIpR__AhV4",
+   "title": "Florent Krzakala - Asymptotics of Neural Networks in High Dimensions",
+   "channel": "RoMaDS",
+   "duration": 3401,
+   "date": "20251020",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "k65KqtJsEVU",
+   "title": "Statistical Physics and Learning - Florent Krzakala, Sorbonne Université",
+   "channel": "The Alan Turing Institute",
+   "duration": 2434,
+   "date": "20200129",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "rQeKsYFnXJE",
+   "title": "Florent Krzakala | Generative models are the new sparsity",
+   "channel": "CEA",
+   "duration": 3359,
+   "date": "20200330",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6pf4cQ5R1r8",
+   "title": "Prof. Florent Krzakala | Computing with Light and Disorder: From Scattering to Neural Network Tra...",
+   "channel": "Newton Gateway to Mathematics",
+   "duration": 2268,
+   "date": "20260922",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XFYdf0dhsaQ",
+   "title": "Florent Krzakala - Statistical physics & machine learning: Lessons from simple models",
+   "channel": "MECO47 in Erice",
+   "duration": 2631,
+   "date": "20220718",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "HyieQD-O9Tc",
+   "title": "MDLW01 | Prof. Florent Krzakala | Generalization in machine learning: lessons from simple HD models",
+   "channel": "INI Seminar Room 1",
+   "duration": 1764,
+   "date": "20251215",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "dFCghDh2aQE",
+   "title": "Florent Krzakala - On statistical physics and inference problems",
+   "channel": "Chimera Channel",
+   "duration": 3499,
+   "date": "20181004",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "eA2CodjYNRs",
+   "title": "Gotham City Physics X ML - Florent Krzakala (April 30, 2019)",
+   "channel": "Simons Foundation",
+   "duration": 2097,
+   "date": "20190614",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "_mucaD_tQPo",
+   "title": "Conférence plénière de Florent Krzakala au Colloque Gretsi 2015",
+   "channel": "Dominique Ginhac",
+   "duration": 3677,
+   "date": "20150930",
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "alhwyzOPDhA",
+   "title": "Brice Ménard (J. Hopkins Univ) Data with Science and Science with Data",
+   "channel": "Data science colloquium CFM-ENS",
+   "duration": 4476,
+   "date": "20220128",
+   "speaker": "Brice Ménard",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "qsYx-6rZmoU",
+   "title": "Cengiz Pehlevan: A Function Approximation of Perspective on Sensory Representations | IACS Seminar",
+   "channel": "Harvard Institute for Applied Computational Science",
+   "duration": 4210,
+   "date": "20201027",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6vBAk21TqH0",
+   "title": "Charting the Solution Space of Task-Trained Recurrent Neural Networks | Cengiz Pehlevan",
+   "channel": "NSF-Simons NITMB",
+   "duration": 2223,
+   "date": "20261102",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "rfFixOP1DM8",
+   "title": "Scaling Neural Networks: Laws and Limits",
+   "channel": "Fields Institute",
+   "duration": 3290,
+   "date": "20260506",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AWBRognuelc",
+   "title": "Summary Statistics of Learning Link Changing Neural Representations to Behavior with Cengiz Pehlevan",
+   "channel": "Kempner Institute at Harvard University",
+   "duration": 2319,
+   "date": "20250606",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "4O9NirKL8gU",
+   "title": "IAIFI Summer Workshop 2023 - Cengiz Pehlevan",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 2635,
+   "date": "20230816",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Bg-4KlFAF6o",
+   "title": "IEEE Turkey TUAC 2021 - Day I, Session 2, Keynote Speech (Cengiz Pehlevan)",
+   "channel": "IEEE Türkiye Section",
+   "duration": 3810,
+   "date": "20210711",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "rCCb9dBWGF8",
+   "title": "World Wide Theoretical Neuroscience Seminar: Cengiz Pehlevan, December 2, 2020",
+   "channel": "The Theoretical Neuroscience Channel",
+   "duration": 3513,
+   "date": "20201202",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "0WdXpSNramk",
+   "title": "Cengiz Pehlevan | Solvable Models of Scaling and Emergence in Deep Learning",
+   "channel": "Harvard CMSA",
+   "duration": 3447,
+   "date": "20241106",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Cv9Y1Hq5PU0",
+   "title": "Cengiz Pehlevan - The Influence of Learning Rule on Representations and Generalization",
+   "channel": "ELSC Video",
+   "duration": 2924,
+   "date": "20230706",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "c7X74_i1eBc",
+   "title": "Cengiz Pehlevan, Harvard University | Machine Learning Workshop",
+   "channel": "International Physics of Living Systems",
+   "duration": 1650,
+   "date": "20220810",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "n7GIqQqVjis",
+   "title": "Cengiz Pehlevan | Building sensory representations through learning",
+   "channel": "Harvard CMSA",
+   "duration": 3185,
+   "date": "20190906",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "S1VNfd-ojNE",
+   "title": "Irina Rish: AI for Neuroscience & Neuroscience for AI",
+   "channel": "HIITTV",
+   "duration": 3590,
+   "date": "20211203",
+   "speaker": "Irina Rish",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "5wwbOBFBMbs",
+   "title": "DLRL Summer School 2021 - Lifelong Learning - Irina Rish",
+   "channel": "CIFAR",
+   "duration": 3733,
+   "date": "20210928",
+   "speaker": "Irina Rish",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "nRN9aQ_k6do",
+   "title": "The Effects of Data Pruning, Representation Capacity, and Latent Trajectories | Irina Rish (UdeM)",
+   "channel": "IVADO",
+   "duration": 1992,
+   "date": "20260420",
+   "speaker": "Irina Rish",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6pYksGXatKQ",
+   "title": "Towards General and Robust AI at Scale - Irina Rish",
+   "channel": "IARAI Research",
+   "duration": 4637,
+   "date": "20220202",
+   "speaker": "Irina Rish",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "QzmYQjrGFmM",
+   "title": "Continual Learning at Scale - Irina Rish -CoLLAs 2023",
+   "channel": "Conference on Lifelong Learning Agents (CoLLAs)",
+   "duration": 3836,
+   "date": "20230921",
+   "speaker": "Irina Rish",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FdXkjFmQSiE",
+   "title": "Neural Backpropagation Workshop 2019 - Irina Rish",
+   "channel": "Mila - Institut québécois d'IA",
+   "duration": 2934,
+   "date": null,
+   "speaker": "Irina Rish",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jct3NvqGOAU",
+   "title": "Scaling Laws, Emergent Behaviors, and AI Democratization with Irina Rish, PhD",
+   "channel": "Open Data Science and AI Conference",
+   "duration": 2166,
+   "date": "20240620",
+   "speaker": "Irina Rish",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "5Y9wYbhfYkM",
+   "title": "Dr Irina Rish - Introduction to Continual Learning",
+   "channel": "MAIN Conference",
+   "duration": 2971,
+   "date": "20201204",
+   "speaker": "Irina Rish",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XTt-hmHKrSA",
+   "title": "Irina Rish - Rethinking Intelligence from Dynamical Systems Perspective",
+   "channel": "MAIN Conference",
+   "duration": 1861,
+   "date": "20250106",
+   "speaker": "Irina Rish",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "UR0h9yv3qvg",
+   "title": "Scaling to AGI — Irina Rish",
+   "channel": "The Curve",
+   "duration": 3173,
+   "date": "20250110",
+   "speaker": "Irina Rish",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6jOeI-5QSfg",
+   "title": "Eva Silverstein - BI for AI: Energy Conserving Dynamics for optimization and sampling",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 3768,
+   "date": "20220514",
+   "speaker": "Eva Silverstein",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AT5sRjfjb1Q",
+   "title": "IAIFI Summer Workshop 2026: Eva Silverstein",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 2981,
+   "date": "20260917",
+   "speaker": "Eva Silverstein",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "dzSdM9RYVcg",
+   "title": "IAIFI Summer Workshop 2023 - Eva Silverstein",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 2786,
+   "date": "20230818",
+   "speaker": "Eva Silverstein",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "nmN0lwL6cMY",
+   "title": "Mattiew Wyart | Deriving Nueral Scaling Laws from the Statistics of Natural Languages",
+   "channel": "Harvard CMSA",
+   "duration": 2420,
+   "date": "20260921",
+   "speaker": "Matthieu Wyart",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "RYQ-EepzuvU",
+   "title": "Matthieu Wyart - What in the structure of data make them learnable?",
+   "channel": "RoMaDS",
+   "duration": 3365,
+   "date": "20231003",
+   "speaker": "Matthieu Wyart",
+   "topics": [
+    "dltheory",
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "o0JRMtNieXg",
+   "title": "Matthieu Wyart- A Phase Diagram for Deep Learning Unifying Jamming, Feature Learning & Lazy Training",
+   "channel": "TOPML Workshop",
+   "duration": 3543,
+   "date": "20210530",
+   "speaker": "Matthieu Wyart",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "94XXGGNDeCc",
+   "title": "Lenka Zdeborova - Phase transitions in computational problems, Day 1, Simons Lectures April 2024",
+   "channel": "MIT Department of Mathematics",
+   "duration": 4113,
+   "date": "20241002",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "lgfXgk92_HQ",
+   "title": "Lenka Zdeborova - Inference, learning and optimization in complex landscapes I, Day 2, Simons Lectur",
+   "channel": "MIT Department of Mathematics",
+   "duration": 3950,
+   "date": "20241002",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nfB4Ucccws0",
+   "title": "Journey trough statistical physics of constraint satisfaction.. by Lenka Zdeborova",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 5571,
+   "date": "20161230",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6M9A4Odz0Fs",
+   "title": "Journey trough statistical physics of constraint satisfaction and inference... by Lenka Zdeborova",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 5571,
+   "date": "20170102",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Wwj8rO9FLKc",
+   "title": "Journey trough statistical physics of constraint satisfaction and inference by Lenka Zdeborova",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 5537,
+   "date": "20161230",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ui_nFsQpShw",
+   "title": "MDLW01 | Prof. Lenka Zdeborová | Insights on neuralnetworks from statistical physics solvable models",
+   "channel": "INI Seminar Room 1",
+   "duration": 1923,
+   "date": "20251215",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "IqeP-xzNue8",
+   "title": "Munich AI Lecture: Lenka Zdeborova",
+   "channel": "Munich AI Lectures",
+   "duration": 3312,
+   "date": "20260209",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ew3xTcEeht0",
+   "title": "The Physics of Algorithms, by Prof. Lenka Zdeborová",
+   "channel": "EPFL School of Computer and Communication Sciences",
+   "duration": 1782,
+   "date": "20221202",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "0wANiD2umcQ",
+   "title": "Lenka Zdeborova |  What has statistical physics to say about machine learning?",
+   "channel": "CEA",
+   "duration": 4052,
+   "date": "20200330",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "B1VKyRrHz0w",
+   "title": "Lenka Zdeborová, \"What physics teaches us about computation in high dimensions\"",
+   "channel": "Joint Mathematics Meetings",
+   "duration": 3605,
+   "date": "20210204",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FA38XhGplfU",
+   "title": "Statistical physics for machine learning | AI & Physics | Lenka Zdeborová",
+   "channel": "AMLD Intelligence Summit",
+   "duration": 1475,
+   "date": "20200221",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cqYemUC51Yg",
+   "title": "The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks",
+   "channel": "Seminar Series: Women in Data Science and Maths",
+   "duration": 3141,
+   "date": "20261003",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "9GkxEEqEGhg",
+   "title": "Lenka Zdeborova - Phase transition in regression and simple neural networks",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 4389,
+   "date": "20181205",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "PPlyN93dJno",
+   "title": "Lenka Zdeborova (Institut De Physique Théorique) -- Understanding ML with statistical physics",
+   "channel": "FODSI",
+   "duration": 3316,
+   "date": "20191220",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Dp18yN-fGjc",
+   "title": "2019 MATH + X Symposium: Lenka Zdeborova",
+   "channel": "Rice Engineering and Computing",
+   "duration": 2319,
+   "date": "20190322",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "TOiVKb_rnFI",
+   "title": "Lenka Zdeborova: Algorithms in high-dimensional non-convex landscapes",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 3402,
+   "date": "20190725",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sKlleeD855U",
+   "title": "MSML2020 Invited Talk by Prof. Lenka Zdeborová, CNRS France",
+   "channel": "MSML2020Conference",
+   "duration": 2613,
+   "date": "20200817",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "oWPq7s4r_ag",
+   "title": "MLAI 2019 #12. Lenka Zdeborová – When statistical physics meets machine learning",
+   "channel": "Telecom Paris",
+   "duration": 3689,
+   "date": "20191213",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tRKInNzZYOM",
+   "title": "When proofs inspire physics by Lenka Zdeborova",
+   "channel": "Société Mathématique de France - SMF",
+   "duration": 3359,
+   "date": "20230407",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "LSkuh_3KPfw",
+   "title": "Lenka Zdeborova: Statistical physics of learning a rule: Decades old story continued",
+   "channel": "IPhT-TV",
+   "duration": 3200,
+   "date": "20180613",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8xhza0jI7uo",
+   "title": "Lenka Zdeborova - Insights on gradient based algorithms in high-dimensional non-convex optimization",
+   "channel": "MTL MLOpt",
+   "duration": 4721,
+   "date": "20210825",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "G6vORyQ02zY",
+   "title": "1W-MINDS: May 11, Lenka Zdeborová: Insights on learning with neural networks from exactly...",
+   "channel": "1W-MINDS",
+   "duration": 4639,
+   "date": "20230511",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sY-xUYiH_AA",
+   "title": "Lenka Zdeborova - Overparametrization: Insights from Solvable Models",
+   "channel": "TOPML Workshop",
+   "duration": 3557,
+   "date": "20220602",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "C1U2PodpnsI",
+   "title": "Lenka Zdeborová: \"Understanding machine learning via exactly solvable statistical physics models\"",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 3165,
+   "date": "20191210",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "eI0_UjW0jk0",
+   "title": "Uncertainty in neural network | Scientific Machine Learning | Lenka Zdeborová",
+   "channel": "AMLD Intelligence Summit",
+   "duration": 1958,
+   "date": "20240513",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "MnaLdyov6zg",
+   "title": "Generalization in Attention-Based Models | Lenka Zdeborová (EPFL)",
+   "channel": "Centre de Recerca Matemàtica",
+   "duration": 3153,
+   "date": "20260119",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Dz7_bqH-6Vs",
+   "title": "23 20150826 Lenka Zdeborova",
+   "channel": "Harvard CMSA",
+   "duration": 2832,
+   "date": "20160913",
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "EQEONo7QSOQ",
+   "title": "Andrea Montanari - Solving overparametrized systems of nonlinear equations - IPAM at UCLA",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 3479,
+   "date": "20240228",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Z0tG-8OU4Iw",
+   "title": "Andrea Montanari - Algorithms and computational phase transitions in low-rank estimation",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 4645,
+   "date": "20181205",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gu8Kcuaz8oA",
+   "title": "ANDREA MONTANARI › LINEA • 10.10.2026",
+   "channel": "LINEA",
+   "duration": 3231,
+   "date": "20261017",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ZIaf4_sIoIU",
+   "title": "Large Matrices beyond Singular Value Decomposition, by Andrea Montanari Phd. Stanford  03 22, 2010",
+   "channel": "San Francisco Bay ACM",
+   "duration": 4569,
+   "date": "20110425",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "9KI7tRuS3Ss",
+   "title": "Seminario Andrea Montanari: mathematical problems in modern machine learning",
+   "channel": "Dipartimento di Matematica, Università di Pisa",
+   "duration": 3670,
+   "date": "20200415",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "HwHGsgJzO1g",
+   "title": "Mean field asymptotics in high-dimensional statistics – A. Montanari – ICM2018",
+   "channel": "Rio ICM2018",
+   "duration": 2598,
+   "date": "20181016",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "rrbhF2Q1BP8",
+   "title": "Andrea Montanari - Full replica symmetry breaking and computational complexity",
+   "channel": "Chimera Channel",
+   "duration": 2171,
+   "date": "20190918",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FiX-u9hkuo0",
+   "title": "Overparameterization in machine learning: insights from linear models – Andrea Montanari",
+   "channel": "UMN School of Mathematics",
+   "duration": 4382,
+   "date": "20230322",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cO02mQicZ0A",
+   "title": "STSW01 | Prof. Andrea Montanari | An Instability in Variational Methods for Learning Topic Models",
+   "channel": "INI Seminar Room 1",
+   "duration": 2755,
+   "date": "20251215",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "bOwMty9ugfw",
+   "title": "Andrea Montanari - From Projection Pursuit to Interpolation Thresholds in Small Neural Networks",
+   "channel": "TOPML Workshop",
+   "duration": 3735,
+   "date": "20220602",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XzfS92PW3D8",
+   "title": "11 20150825 Andrea Montanari",
+   "channel": "Harvard CMSA",
+   "duration": 2692,
+   "date": "20160913",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cZlxYXhr5AQ",
+   "title": "Andrea Montanari on \"Phase transitions in semi-definite relaxations\"",
+   "channel": "CMU Theory",
+   "duration": 4045,
+   "date": "20160325",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "xahHi0z-Lrk",
+   "title": "MDLW01 | Prof. Andrea Montanari | Minimum complexity interpolation in random features models",
+   "channel": "INI Seminar Room 1",
+   "duration": 2272,
+   "date": "20240226",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "eVzY8PA24Tc",
+   "title": "The generalization error of overparametrized models - Andrea Montanari (Stanford) MAD+ 24 Jun 2020",
+   "channel": "Math and Data Plus",
+   "duration": 3219,
+   "date": "20200808",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "S-1fhoUfQIE",
+   "title": "SNAPP Seminar  ||  Andrea Montanari (Stanford University) ||  August 10, 2020",
+   "channel": "SNAPP Seminar",
+   "duration": 4985,
+   "date": "20200811",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ekglaIGjT-Y",
+   "title": "Prof. Andrea Montanari | Iterative Algorithms",
+   "channel": "INI Seminar Room 1",
+   "duration": 4126,
+   "date": "20251215",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "1q6moQLR53w",
+   "title": "IMS Medallion Lecture: \"High-dimensional interpolators...\" Andrea Montanari",
+   "channel": "Institute of Mathematical Statistics",
+   "duration": 3555,
+   "date": "20210921",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "GRTlfSoWWGI",
+   "title": "Structured Regularization Summer School - A. Montanari - 1/4 - 19/06/2017",
+   "channel": "Institut Henri Poincaré",
+   "duration": 5663,
+   "date": "20170621",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "YIXyKwU-Qig",
+   "title": "Dynamical Mean Field Theory, Random Matrices and Learning in High Dimensions",
+   "channel": "Kevin Han Huang",
+   "duration": 5577,
+   "date": "20260713",
+   "speaker": "Blake Bordelon",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "7tehWWs_mw0",
+   "title": "Training Dynamics in Large Networks: From Super-Wide to the Scaling Law Regime",
+   "channel": "Kevin Han Huang",
+   "duration": 3807,
+   "date": "20260713",
+   "speaker": "Blake Bordelon",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "K7uv-W27VlE",
+   "title": "[RMT + NLA] Elliot Paquette: Optimization Algorithms in the Large II",
+   "channel": "Tom Trogdon",
+   "duration": 2146,
+   "date": "20221014",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "YmPe-GBu9Ts",
+   "title": "Vector Lecture Series - Elliot Paquette",
+   "channel": "Vector Institute",
+   "duration": 3349,
+   "date": "20240416",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ymXxnbhKrkc",
+   "title": "The Homogenization of SGD in High Dimensions by Elliot Paquette",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 3106,
+   "date": "20230105",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "THWNc72Jrj4",
+   "title": "Elliot Paquette - Local laws of sample covariance matrices beyond the separable case",
+   "channel": "Erwin Schrödinger International Institute for Mathematics and Physics (ESI)",
+   "duration": 2990,
+   "date": "20260415",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ve6SADm9POo",
+   "title": "Elliot Paquette: The Circular Beta Ensemble: Magic, Mystery, and the Extremes of Random Matrices",
+   "channel": "Centre de recherches mathématiques - CRM",
+   "duration": 3165,
+   "date": "20260224",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "q1qd67AxQk8",
+   "title": "JIPS - Elliot Paquette (McGill) / Edge scaling limit of the Gaussian beta- ensembles char poly",
+   "channel": "JIPS Joint Israeli Probability Seminar",
+   "duration": 3860,
+   "date": "20210408",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "9mPDSS_XYpI",
+   "title": "Elliot Paquette: The scaling limits of the characteristic polynomial of the Gaussian-beta-ensemble",
+   "channel": "Israel Institute for Advanced Studies",
+   "duration": 3605,
+   "date": "20230523",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AFxvKSLTRxE",
+   "title": "Elliot Paquette -- The edge scaling limit of the Gaussian beta-ensemble characteristic polynomial",
+   "channel": "Matrices Et Graphes Aléatoires GDR CNRS",
+   "duration": 3927,
+   "date": "20210112",
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "2xW3LM4gzas",
+   "title": "Courtney Paquette: High-dimensional Optimization in Machine Learning with Applications to Scaling...",
+   "channel": "Centre de recherches mathématiques - CRM",
+   "duration": 3893,
+   "date": "20260505",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "highdim",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Jx6sth0-3QU",
+   "title": "Courtney Paquette - Scaling Law: Compute Optimal Curves on a Simple Model",
+   "channel": "DIMACS CCICADA",
+   "duration": 2463,
+   "date": "20240617",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "5TT0CJ3Tz78",
+   "title": "Courtney Paquette | Scaling Stochastic Momentum from Theory to LLMs",
+   "channel": "Harvard CMSA",
+   "duration": 5302,
+   "date": "20260225",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "koSvZkgBzyM",
+   "title": "Courtney Paquette - Hitting the High-D(imensional) Notes: An ODE for SGD learning dynamics",
+   "channel": "MTL MLOpt",
+   "duration": 3727,
+   "date": "20240427",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sefbcirkxhY",
+   "title": "[USS 2022] Keynote talk #2: Courtney Paquette, PhD",
+   "channel": "UNIQUE Centre Student Symposium",
+   "duration": 3432,
+   "date": "20220623",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "hGtnDHB5ezo",
+   "title": "DLRL Summer School - Courtney Paquette - Optimization",
+   "channel": "CIFAR",
+   "duration": 3440,
+   "date": "20241008",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ixSFXMekd2M",
+   "title": "[RMT + NLA] Courtney Paquette: Optimization Algorithms in the Large I",
+   "channel": "Tom Trogdon",
+   "duration": 2419,
+   "date": "20221014",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "21m5ns7IHpY",
+   "title": "ORIE Colloquium on 2/9/2021 - Courtney Paquette: Halting Time is Predictable for Large Models",
+   "channel": "Cornell ORIE",
+   "duration": 3893,
+   "date": "20210513",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ruJfSH616_Q",
+   "title": "SGD in the Large: Average-case Analysis, Asymptotics, and Stepsize Criticality",
+   "channel": "Centre de recherches mathématiques - CRM",
+   "duration": 5403,
+   "date": "20211018",
+   "speaker": "Courtney Paquette",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "G5W_oOnKMgc",
+   "title": "Boris Hanin's lectures on Deep Learning. Lecture 1: Introduction to neural networks",
+   "channel": "University of Luxembourg",
+   "duration": 6219,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "-Mq3_mhEaYw",
+   "title": "Boris Hanin's lectures on Deep Learning. Lecture 2: Networks at infinite width",
+   "channel": "University of Luxembourg",
+   "duration": 5871,
+   "date": "20240725",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "bIigKIm9B2s",
+   "title": "Boris Hanin's lectures on Deep Learning. Lecture 3: Mean-field limits",
+   "channel": "University of Luxembourg",
+   "duration": 5777,
+   "date": "20240725",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "yj9dWhefDe0",
+   "title": "Boris Hanin's lectures on Deep Learning. Lecture 4: Neural networks at infinite depth and width",
+   "channel": "University of Luxembourg",
+   "duration": 5889,
+   "date": "20240725",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "WvqcQshIl0s",
+   "title": "Boris Hanin's lectures on Deep Learning. Lecture 5: Nodal sets of random ReLU networks",
+   "channel": "University of Luxembourg",
+   "duration": 4833,
+   "date": "20240725",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "k3hVE_rx0mE",
+   "title": "Boris Hanin - Neural networks and Gaussian processes - Lect 1: Introduction to neural networks",
+   "channel": "RoMaDS",
+   "duration": 6583,
+   "date": "20230119",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "qANuMTwvsx8",
+   "title": "Boris Hanin - Neural networks and Gaussian processes - Lect 2: NN at finite depth and infinite width",
+   "channel": "RoMaDS",
+   "duration": 6929,
+   "date": "20230119",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "xQ6fpaDDD-g",
+   "title": "Boris Hanin - Neural networks and Gaussian processes - Lect 3: NN at large depth and finite width",
+   "channel": "RoMaDS",
+   "duration": 6490,
+   "date": "20230120",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "JrggzPASSDA",
+   "title": "Boris Hanin | The Score Hamiltonian: Diffusion Models via Adiabatic Transport",
+   "channel": "Harvard CMSA",
+   "duration": 3051,
+   "date": "20260921",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "QLz_Lu9pOnQ",
+   "title": "Boris Hanin | Random Neural Networks at Finite Width and Large Depth",
+   "channel": "Rocky Mountain Mathematical Physics Seminar",
+   "duration": 3523,
+   "date": "20211108",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XKEaicP5jiU",
+   "title": "Boris Hanin: Theory of Machine Learning",
+   "channel": "Harvard CMSA",
+   "duration": 5085,
+   "date": "20240918",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "0PJJ29jYIsg",
+   "title": "Boris Hanin | Scaling Limits of Neural Networks",
+   "channel": "Harvard CMSA",
+   "duration": 3435,
+   "date": "20240923",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jCmnKzYSxcs",
+   "title": "JIPS - 27/10/20 - Boris Hanin (Princeton)",
+   "channel": "JIPS Joint Israeli Probability Seminar",
+   "duration": 6661,
+   "date": "20201028",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "A1Xc3V6KkR8",
+   "title": "Boris Hanin: Computing 1/N corrections in Neural Networks",
+   "channel": "Physics4AI",
+   "duration": 5353,
+   "date": "20250326",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory",
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "DRSvhtOAaXs",
+   "title": "Boris Hanin: Ensembles of Neural Networks: different kinds of scaling limits and order parameters",
+   "channel": "Physics4AI",
+   "duration": 5235,
+   "date": "20250321",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XuC2KHqH0Gk",
+   "title": "Boris Hanin | What is a Neural Network?",
+   "channel": "Rocky Mountain Mathematical Physics Seminar",
+   "duration": 3906,
+   "date": "20211104",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ZjIc_mh8qRQ",
+   "title": "TAMIDS Tutorial  Boris Hanin 2020 06 12",
+   "channel": "Texas A&M Institute of Data Science",
+   "duration": 7498,
+   "date": "20200905",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "EC9oVJTTtgQ",
+   "title": "AIM Seminars 2023: Boris Hanin",
+   "channel": "CNR IAC",
+   "duration": 3220,
+   "date": "20230322",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Ksgr1a9ofMY",
+   "title": "1W-MINDS, March 3, 2022, Boris Hanin:  Random Fully Connected Neural Networks as Perturbatively...",
+   "channel": "1W-MINDS",
+   "duration": 3492,
+   "date": "20220303",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8yT4Q21jMbQ",
+   "title": "IAIFI Summer Workshop - Boris Hanin",
+   "channel": "IAIFI: Institute for AI & Fundamental Interactions",
+   "duration": 2441,
+   "date": "20230816",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6gDibuhHt3k",
+   "title": "Boris Hanin - Finite Width, Large Depth Neural Networks as Perturbatively Solvable Models",
+   "channel": "One world theoretical machine learning",
+   "duration": 3530,
+   "date": "20210310",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "bBuZXD2p-_g",
+   "title": "Boris Hanin | Kernel Learning on Manifolds",
+   "channel": "Harvard CMSA",
+   "duration": 2850,
+   "date": "20251014",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cqk_JnH8GBw",
+   "title": "Day 2 Talk 2: Neural Networks at Finite Width and Large Depth (Boris Hanin, Princeton U.)",
+   "channel": "SLowDNN Workshop",
+   "duration": 4381,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "L-zMXCjeqmY",
+   "title": "Boris Hanin - Scaling Limits of Neural Networks",
+   "channel": "DIMACS CCICADA",
+   "duration": 2363,
+   "date": "20240617",
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "F4vm75MxK_4",
+   "title": "SemDep: A Physicist´s View of Neural Networks, Bruno Loureiro, CNRS/ENS  PrAIrie, Francia.",
+   "channel": "Cinvestav Computación",
+   "duration": 3868,
+   "date": "20261031",
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "JoYhm6vWmDE",
+   "title": "SemDep: A Physicist´s View of Neural Networks, Bruno Loureiro, CNRS/ENS  PrAIrie, France. Filminas.",
+   "channel": "Cinvestav Computación",
+   "duration": 3901,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "yknXuSzIzFI",
+   "title": "Bruno Loureiro - Learning Features with Two-layer Neural Networks, One Step at a Time",
+   "channel": "DIMACS CCICADA",
+   "duration": 2121,
+   "date": "20240617",
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "LQLknU9ctE0",
+   "title": "Seminar Series: Complex Systems. Bruno Loureiro (École Polytechnique Fédérale de Lausanne)",
+   "channel": "Isaac Perez Castillo",
+   "duration": 5104,
+   "date": "20210525",
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AlGVI6YRRRY",
+   "title": "Bruno Loureiro, Dimension-free limits of stochastic gradient descent for two-layers neural networks",
+   "channel": "aurelien lucchi",
+   "duration": 2751,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "bEtoWuGcZFs",
+   "title": "Seminários do PPGF: A Física Estatística do Machine Learning - Dr. Bruno Loureiro (CNRS)",
+   "channel": "Colóquios e Seminários UDESC",
+   "duration": 4597,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "i81psWdnugk",
+   "title": "Minimum Complexity Interpolation in Random Features Models",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 1318,
+   "date": "20210622",
+   "speaker": "Theodor Misiakiewicz",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "qxGECQW4clU",
+   "title": "From overparametrized neural networks to harmonic regression",
+   "channel": "Norbert Wiener Center",
+   "duration": 3305,
+   "date": null,
+   "speaker": "Theodor Misiakiewicz",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "plIJYzVKfdI",
+   "title": "AMMI 2022 Course \"Geometric Deep Learning\" - Lecture 2 (Learning in High Dimensions) - Joan Bruna",
+   "channel": "Michael Bronstein",
+   "duration": 4780,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "DpnA8NNUtyU",
+   "title": "AMMI 2022 Course \"Geometric Deep Learning\" - Lecture 4 (Geometric Priors II) - Joan Bruna",
+   "channel": "Michael Bronstein",
+   "duration": 3217,
+   "date": "20220727",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Mj7UoabhWYQ",
+   "title": "AMMI 2022 Course \"Geometric Deep Learning\" - Lecture 7 (Grids) - Joan Bruna",
+   "channel": "Michael Bronstein",
+   "duration": 3921,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "hGQOTJsSUuY",
+   "title": "A Dynamic Perspective on High-Dimensional Learning | Joan Bruna Estrach (New York University)",
+   "channel": "Columbia Data Science Institute",
+   "duration": 2571,
+   "date": "20260511",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ZO3pD2ashIQ",
+   "title": "MDLW01 | Joan Bruna | On the Sample Complexity of Learning Under Invariance and Geometric Stability",
+   "channel": "INI Seminar Room 1",
+   "duration": 1812,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "L7K0SYYj0A0",
+   "title": "Joan Bruna",
+   "channel": "IIMAS - UNAM",
+   "duration": 1836,
+   "date": "20260503",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "od1yqfm0UD4",
+   "title": "VMVW02 | Dr. Joan Bruna | Geometry and Topology of Neural Network Optimization",
+   "channel": "INI Seminar Room 1",
+   "duration": 2368,
+   "date": "20251215",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "zuzO9JqeWN0",
+   "title": "Joan Bruna \"Learning Graph Inverse Problems with Neural Networks\"",
+   "channel": "Data science colloquium CFM-ENS",
+   "duration": 3990,
+   "date": "20180627",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jirKF9CkO7g",
+   "title": "Geometric Insights into the convergence of Non-linear TD Learning Joan Bruna",
+   "channel": "Institute for Advanced Study",
+   "duration": 2983,
+   "date": "20200213",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "pyS0Qf-o9Bk",
+   "title": "Joan Bruna: Convolutional Neural Networks against the Curse of Dimensionality",
+   "channel": "Laboratori Innovació i Suport Audiovisual, UPC “LISA”",
+   "duration": 3927,
+   "date": "20160613",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "oDgX10BLLEY",
+   "title": "On Provable Posterior Sampling with Denoising Oracles – Joan Bruna",
+   "channel": "UMN School of Mathematics",
+   "duration": 3580,
+   "date": "20250723",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "_sNEYmS0BdI",
+   "title": "Joan Bruna - Prospects and Challenges of Machine Learning in the Physical World",
+   "channel": "Physics Informed Machine Learning",
+   "duration": 4297,
+   "date": "20211213",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "mlfound",
+    "physics"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jh1laqgAN8k",
+   "title": "Posterior Sampling with Denoising Oracles via Tilted Transport - Joan Bruna",
+   "channel": "IFML",
+   "duration": 3132,
+   "date": "20250505",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Txxi7RpjD70",
+   "title": "On Large Deviation Principles for Large Neural Networks - Joan Bruna",
+   "channel": "Institute for Advanced Study",
+   "duration": 1757,
+   "date": "20191016",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "zF2boWRsvMU",
+   "title": "Joan Bruna: \"On Sparse Linear Programming and (simple) neural networks\"",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 1577,
+   "date": "20210304",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "zeb2mHkBAA0",
+   "title": "Joan Bruna: \"Geometric Insights for Nonlinear TD Convergence\"",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 2388,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "KzYsl65kvbQ",
+   "title": "Joan Bruna | Applied Mathematics (APPM) Department Colloquium",
+   "channel": "Maziar Raissi",
+   "duration": 3740,
+   "date": "20210503",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "RHvEpA4G8Js",
+   "title": "2023 CCSP Workshop - Joan Bruna (NYU)",
+   "channel": "FODSI",
+   "duration": 2677,
+   "date": "20230922",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FOj_H-8g8SI",
+   "title": "1W-MINDS Sept 26 2024, Joan Bruna (NYU) Quantitative High-Dimensional Learning of Multi-Index Models",
+   "channel": "1W-MINDS",
+   "duration": 3814,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ZSIZSVRvd4Q",
+   "title": "Joan Bruna: \"On Computational Hardness with Graph Neural Networks\"",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 3331,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "WEraTUv0jJs",
+   "title": "Joan Bruna, NYU - On the role of data structure in establishing learning guarantees",
+   "channel": "HUJI CSE School",
+   "duration": 3365,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "nH_4wWs0uHs",
+   "title": "Loss Landscape of Neural Networks:  EPFL Virtual Symposium, Joan Bruna",
+   "channel": "Elke Holderbeke Hewitt",
+   "duration": 2487,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Zxky2vSxrcI",
+   "title": "Joan Bruna (NYU) -- Birth-Death Processes in Neural Network Optimization Dynamics",
+   "channel": "FODSI",
+   "duration": 2413,
+   "date": "20190222",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gpxX1RTIrFY",
+   "title": "ECE 804 - Dr. Joan Bruna Estrach - Signal Recovery from Scattering Convolutional Networks",
+   "channel": "NC State ECE",
+   "duration": 3487,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "1pMrMj5gnpc",
+   "title": "07 Joan Bruna Estrach",
+   "channel": "Harvard CMSA",
+   "duration": 3112,
+   "date": "20160913",
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "o5ENlzzOqS4",
+   "title": "Alberto Bietti (NYU) - Foundations of deep convolutional models through kernel methods",
+   "channel": "MaLGa - Machine Learning Genoa Center",
+   "duration": 4489,
+   "date": null,
+   "speaker": "Alberto Bietti",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ncAhx70jTIc",
+   "title": "Associative memories as a building block in Transformers",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 2317,
+   "date": null,
+   "speaker": "Alberto Bietti",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tn4C__Kxm18",
+   "title": "Invariance and Stability to Deformations of Deep Convolutional Representations",
+   "channel": "Microsoft Research",
+   "duration": 3120,
+   "date": "20190722",
+   "speaker": "Alberto Bietti",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "A4F6-32_n40",
+   "title": "Learning Single-Index Models with Shallow Neural Networks",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 1877,
+   "date": null,
+   "speaker": "Alberto Bietti",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "9JCTeORXsts",
+   "title": "Particle Methods for Optimization over Measures (Lecture 1) by Lénaïc Chizat",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 3385,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "kJUWODntOZ4",
+   "title": "Particle methods for optimization over measures (Lecture 2) by Lenaic Chizat",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 3171,
+   "date": "20230913",
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "-6BbWABoSWs",
+   "title": "Particle methods for optimization over measures (Lecture 3) by Lenaic Chizat",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 3550,
+   "date": "20230913",
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "GPR0QTAdZdE",
+   "title": "Lénaïc Chizat: Trajectory inference with Schrödinger bridges - lecture 1",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 3565,
+   "date": "20220801",
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "8z3VgnQPRrM",
+   "title": "Lénaïc Chizat: Trajectory inference with Schrödinger bridges - lecture 2",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 3695,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "71x1JKMU1WU",
+   "title": "Lénaïc Chizat: Trajectory inference with Schrödinger bridges - lecture 3",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 3156,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "vs7iDdeKY0s",
+   "title": "Lénaïc Chizat | The Hidden Width of Deep ResNets",
+   "channel": "Harvard CMSA",
+   "duration": 2815,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jV0TGfqfFKw",
+   "title": "Lenaïc Chizat - Analysis of Gradient Descent on Wide Two-Layer Neural Networks",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 2335,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "oz6fUUMUDWM",
+   "title": "Séminaire Français d'Optimisation : Lénaïc Chizat",
+   "channel": "Seminaire Optimisation",
+   "duration": 3017,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "VJrffTrjD4M",
+   "title": "« Dynamique de Langevin à champ moyen : convergence et applications », Prof. Lénaïc Chizat",
+   "channel": "Center for Intelligent Systems CIS EPFL",
+   "duration": 3659,
+   "date": "20220321",
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sYbC-jX-6xo",
+   "title": "Lenaic Chizat (EPFL-CIS): “A Tractable Barycenter for Probability Measures in Machine Learning”",
+   "channel": "Center for Intelligent Systems CIS EPFL",
+   "duration": 2015,
+   "date": "20231017",
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "fWKoYHo6wEM",
+   "title": "1W-Minds, Feb 27, 2025: Lenaïc Chizat, EPFL, Two Advances on Sinkhorn’s Algorithm...",
+   "channel": "1W-MINDS",
+   "duration": 3508,
+   "date": "20250227",
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AUSaSiKO7hU",
+   "title": "Intro to Deep Learning Theory",
+   "channel": "Andrew Saxe",
+   "duration": 3668,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "VQzp2gPOxEI",
+   "title": "Andrew Saxe: A theory of deep learning dynamics: Insights from the linear case",
+   "channel": "DeepMath",
+   "duration": 3584,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "C0PmJZR5rFE",
+   "title": "Training and generalization dynamics in simple deep networks",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 1988,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8gRkJ463Ouw",
+   "title": "Keynote- Neural Race Reduction Dynamics of feature learning in deep architectures (Prof Andrew Saxe)",
+   "channel": "Thinking About Thinking",
+   "duration": 1499,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "PQtIXTWkmK0",
+   "title": "Three-Day Symposium on Deep Learning & Neural Networks: Andrew M. Saxe",
+   "channel": "CMPlab",
+   "duration": 3194,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "DuynTHJ8y8Y",
+   "title": "Andrew Saxe - High-Dimensional Dynamics Of Generalization Errors [IndabaX South Africa 2019]",
+   "channel": "Deep Learning IndabaX",
+   "duration": 6654,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XbjHT_FC3-g",
+   "title": "Symposium: Brains, Minds and Machines - Andrew Saxe",
+   "channel": "Microsoft Research",
+   "duration": 2228,
+   "date": "20160622",
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "kmupDwKLgPQ",
+   "title": "Keynote Lecture: Andrew Saxe - CCN 2024",
+   "channel": "Cognitive Computational Neuroscience",
+   "duration": 4388,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "m88ZaeIb2uI",
+   "title": "Andrew Saxe - Strategically managing learning during perceptual decision making",
+   "channel": "Cosyne 2022 Learning Workshop",
+   "duration": 1231,
+   "date": null,
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "04E8r76TetQ",
+   "title": "Alex Damian | Understanding Optimization in Deep Learning with Central Flows",
+   "channel": "Harvard CMSA",
+   "duration": 3056,
+   "date": null,
+   "speaker": "Alex Damian",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "b6HGDXYXiaU",
+   "title": "The Gaussian world is not enough - how data shapes neural network representations",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 3419,
+   "date": null,
+   "speaker": "Sebastian Goldt",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "pXHEDw5VflQ",
+   "title": "Sebastian Goldt - Gaussian world is not enough: Analysing neural nets beyond Gaussian models of data",
+   "channel": "One world theoretical machine learning",
+   "duration": 3205,
+   "date": null,
+   "speaker": "Sebastian Goldt",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Mt7d--uioRM",
+   "title": "Giulio Biroli - Generative AI and Diffusion Models: a Statistical Physics Analysis",
+   "channel": "RoMaDS",
+   "duration": 3495,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "_BDexXDapH8",
+   "title": "Giulio Biroli - Loss Landscape of Neural Networks - EPFL Virtual Symposium",
+   "channel": "Gerstner Lab",
+   "duration": 2453,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "vYwC1UNuRgU",
+   "title": "The many facets of the rough high-dimensional landscape problem ▸ Blackboard Talk by Giulio Biroli",
+   "channel": "Kavli Institute for Theoretical Physics",
+   "duration": 3904,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "lPXo0N9CQ10",
+   "title": "Gotham City Physics X ML - Giulio Biroli (April 30, 2019)",
+   "channel": "Simons Foundation",
+   "duration": 2245,
+   "date": "20190614",
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "aBMIdlJfYRU",
+   "title": "Renormalization Group Theory and Machine Learning | AI & Physics | Giulio Biroli",
+   "channel": "AMLD Intelligence Summit",
+   "duration": 2519,
+   "date": "20220420",
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "physics",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "mz9YU-8NDOA",
+   "title": "Colloquium Nov 5, 2026 - Generative AI and Diffusion Models: A Statistical Physics Perspective",
+   "channel": "NYU Physics",
+   "duration": 4100,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "G7Cp1YNJFHo",
+   "title": "Giulio Biroli-Renormalisation group and machine learning: the Wavelet-Conditional RG-03-15-2023",
+   "channel": "Leinweber Institute for Theoretical Physics",
+   "duration": 4143,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "physics",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "UGYjuyvIgYE",
+   "title": "\"On the benefit of over-parametrization in artificial neural networks\" — Giulio Biroli (ENS Paris)",
+   "channel": "Math and Data Plus",
+   "duration": 3220,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "BSuJx_lJ4bA",
+   "title": "Giulio Biroli, Landscapes and Dynamics for High-dimensional Non-Convex Problems",
+   "channel": "aurelien lucchi",
+   "duration": 1900,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gwEi61gOXwU",
+   "title": "Gotham City Physics X ML - Giulio Biroli",
+   "channel": "Flatiron Institute",
+   "duration": 2245,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "oSUnILjIZJY",
+   "title": "Salam Distinguished Lectures Series 2020 - Marc Mézard – 1 of 3",
+   "channel": "International Centre for Theoretical Physics",
+   "duration": 5336,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "w0Gl81jeqHg",
+   "title": "Salam Distinguished Lectures Series 2020 - Marc Mézard – 2 of 3",
+   "channel": "International Centre for Theoretical Physics",
+   "duration": 5114,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "cqWYS3TXDUk",
+   "title": "Salam Distinguished Lectures Series 2020 - Marc Mézard – 3 of 3",
+   "channel": "International Centre for Theoretical Physics",
+   "duration": 4902,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "-5aTvOUNL_Q",
+   "title": "Plenary: Marc Mezard",
+   "channel": "MSML21",
+   "duration": 3540,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "VijnxRp56Wg",
+   "title": "How diffusion theory is used to produce fake data  - Marc Mézard - SIFS Colloquium",
+   "channel": "SIFS - Società Italiana di Fisica Statistica",
+   "duration": 4416,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "hoKphRCtbRQ",
+   "title": "Marc Mézard - Statistical inference: the impact of statistical physics concepts and methods",
+   "channel": "Chimera Channel",
+   "duration": 3115,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "x-DDFf6Lb0c",
+   "title": "GECCO2021 — Keynote — Marc Mézard — Statistical Physics and Statistical Inference",
+   "channel": "Association for Computing Machinery (ACM)",
+   "duration": 5036,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "isZm3vP0v2k",
+   "title": "Marc Mézard: Statistical physics of inference current trends",
+   "channel": "IPhT-TV",
+   "duration": 2935,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "PfGmSgunI44",
+   "title": "Matrix Factorization with Neural Networks | Marc Mézard, Bocconi University, Milano",
+   "channel": "The Theoretical Neuroscience Channel",
+   "duration": 2672,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "WK5wWe6iLiQ",
+   "title": "L’éclairage de la physique statistique sur quelques questions d’apprentissage machine by Marc Mézard",
+   "channel": "PRAIRIE-PSAI",
+   "duration": 4525,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "fpZrHvGmvB4",
+   "title": "Statistical Inference and Phase Transitions by Marc Mezard",
+   "channel": "Canal Academies",
+   "duration": 1956,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "fKfSbVrFl6k",
+   "title": "Marylou Gabrié \"Statistical mechanics of learning: the physicist’s view on learning theory\"",
+   "channel": "Centre for AMO Physics at University of Warsaw",
+   "duration": 7820,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ckwXCD86iYo",
+   "title": "General Seminar IPhT - Marylou Gabrié",
+   "channel": "IPhT-TV",
+   "duration": 4509,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sWZB7xJahgY",
+   "title": "Flatiron Wide Algorithms and Mathematics - Marylou Gabrié (October 20, 2020)",
+   "channel": "Simons Foundation",
+   "duration": 3766,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Vjek_uDJmwE",
+   "title": "Flatiron Wide Algorithms and Mathematics - Marylou Gabrié",
+   "channel": "Flatiron Institute",
+   "duration": 3766,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tcpCDPWazAk",
+   "title": "Marylou Gabrié, Opportunities and Challenges in Enhancing Sampling with Learned Transport Maps",
+   "channel": "aurelien lucchi",
+   "duration": 2435,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "185f1RP2FNM",
+   "title": "DAOISM2026 #37: \"Assisting sampling with generative models\" by Marylou Gabrie",
+   "channel": "Jérôme Pety",
+   "duration": 1863,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FlBnt4jw5RM",
+   "title": "Review: Generative models to assist sampling (Marylou Gabrié)",
+   "channel": "Institut d'astrophysique de Paris",
+   "duration": 3581,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Mh_eRAWJFMY",
+   "title": "Marylou Gabrie (LPENS)",
+   "channel": "Institut Jean Le Rond d'Alembert",
+   "duration": 3829,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "I2HXkfGRjVU",
+   "title": "Probabilistic sampling for physics: Transport-based Generative Models & Sampling,  Marylou Gabrié",
+   "channel": "Institut Pascal",
+   "duration": 3150,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "urYu8M_6W38",
+   "title": "Data Learning - Assisting Sampling with Learning: Adaptive Monte Carlo with Normalizing Flows",
+   "channel": "DataLearning",
+   "duration": 3637,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "NHehT-sR20A",
+   "title": "Pierfrancesco Urbani | Separation of timescales controls feature learning...",
+   "channel": "Harvard CMSA",
+   "duration": 4405,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Bqg70_WaPA8",
+   "title": "Pierfrancesco Urbani - Statistical Physics of Stochastic Gradient Descent [IPhT60]",
+   "channel": "IPhT-TV",
+   "duration": 1661,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6aA3Di_wW-g",
+   "title": "IAS Seminar #08/2026 Separation of timescales...in large neural networks – Pierfrancesco Urbani",
+   "channel": "AI4I & IAS – Institute for Advanced Study",
+   "duration": 3483,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "kRdHtRNSTsI",
+   "title": "Generalization and overfitting in two-layer neural networks",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3556,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "OsT6QWAK2ZI",
+   "title": "Pierfrancesco Urbani — Learning & Overfitting | Parisian Seminar on Mathematical Foundations for AI",
+   "channel": "institut-legendre",
+   "duration": 3320,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8MjYHai4Tsw",
+   "title": "ynamics of training and inference: from overparametrized two-layer networks to neural ODEs",
+   "channel": "NSF-Simons NITMB",
+   "duration": 2488,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "efwzSrT9t6o",
+   "title": "Pierfrancesco Urbani : Jamming and machine learning",
+   "channel": "IPhT-TV",
+   "duration": 2182,
+   "date": null,
+   "speaker": "Pierfrancesco Urbani",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "azuY7RXhHZA",
+   "title": "AJS - Lorenzo Bardone",
+   "channel": "SISSA SIAM Student Chapter",
+   "duration": 3350,
+   "date": null,
+   "speaker": "Lorenzo Bardone",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "WUZG6jG0uY0",
+   "title": "AJS Lorenzo Bardone - Beyond Gaussian models:",
+   "channel": "SISSA SIAM Student Chapter",
+   "duration": 2362,
+   "date": null,
+   "speaker": "Lorenzo Bardone",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "no2Ib5IRlDY",
+   "title": "Optimal denoising of rotationally invariant rectangular matrices",
+   "channel": "MSML22",
+   "duration": 1931,
+   "date": null,
+   "speaker": "Emanuele Troiani",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "25SW3YhK_zs",
+   "title": "Transfer Learning in Infinite Width Feature Learning Networks - Clarissa Lauditi-Young Seminars SIFS",
+   "channel": "SIFS - Società Italiana di Fisica Statistica",
+   "duration": 2079,
+   "date": null,
+   "speaker": "Clarissa Lauditi",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Bwvd3Qt3coY",
+   "title": "Prof. Francesca Mignacco | Optimal Learning Protocols Via Statistical Physics and Control Theory",
+   "channel": "Newton Gateway to Mathematics",
+   "duration": 2455,
+   "date": null,
+   "speaker": "Francesca Mignacco",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6_Nb52I6ly0",
+   "title": "Data Learning - Statistical physics of stochastic gradient descent",
+   "channel": "DataLearning",
+   "duration": 3543,
+   "date": null,
+   "speaker": "Francesca Mignacco",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "az-VGBxbP_4",
+   "title": "CLARIPHY Topical Meeting - Dynamical mean-field theory for SGD in non-linear neural networks",
+   "channel": "CLARIPHY",
+   "duration": 2421,
+   "date": null,
+   "speaker": "Francesca Mignacco",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Wn8Q4NZXpLU",
+   "title": "Statistical Physics Insights on Stochastic Gradient Descent | AI & Physics | Francesca Mignacco",
+   "channel": "AMLD Intelligence Summit",
+   "duration": 2379,
+   "date": null,
+   "speaker": "Francesca Mignacco",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "iOyvearDP9c",
+   "title": "ISIT 2015 Tutorial: Information Theory Meets Machine Learning (1/3)",
+   "channel": "IEEE Information Theory Society",
+   "duration": 3141,
+   "date": null,
+   "speaker": "Emmanuel Abbe & Andrea Montanari",
+   "topics": [
+    "highdim",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "et6irrSDdN0",
+   "title": "ISIT 2015 Tutorial: Information Theory Meets Machine Learning (2/3)",
+   "channel": "IEEE Information Theory Society",
+   "duration": 5131,
+   "date": null,
+   "speaker": "Emmanuel Abbe & Andrea Montanari",
+   "topics": [
+    "highdim",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "MSzPzkDnhZ8",
+   "title": "Emmanuel Abbé | Dynamic reasoning",
+   "channel": "Harvard CMSA",
+   "duration": 3623,
+   "date": null,
+   "speaker": "Emmanuel Abbe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "PeSFhplFkL4",
+   "title": "Learning Staircases",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3831,
+   "date": null,
+   "speaker": "Emmanuel Abbe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "s6gNj52z3mI",
+   "title": "Learning and Testing for Gradient Descent",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 1930,
+   "date": null,
+   "speaker": "Emmanuel Abbe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "kMIxM8C0Ruo",
+   "title": "Stochastic block models and probabilistic reductions - Emmanuel Abbe",
+   "channel": "Institute for Advanced Study",
+   "duration": 4123,
+   "date": null,
+   "speaker": "Emmanuel Abbe",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "idPNAvb6cNQ",
+   "title": "Luca Pesce | A spiked perspective on feature learning with gradient-based methods",
+   "channel": "Harvard CMSA",
+   "duration": 2825,
+   "date": null,
+   "speaker": "Luca Pesce",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "wY8hMCsUyMA",
+   "title": "Francesco Cagnetta: Deep Networks Learn to Parse Context-Free Languages from Local Statistics",
+   "channel": "Formal Languages and Neural Networks Seminar",
+   "duration": 2896,
+   "date": null,
+   "speaker": "Francesco Cagnetta",
+   "topics": [
+    "dltheory",
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "YT-ez2yAuMg",
+   "title": "The Large Deviations of the Whitening Process in Random Constraint Satisfaction Problems",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 2828,
+   "date": null,
+   "speaker": "Guilhem Semerjian",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "-9XP6duKZiQ",
+   "title": "Phase Retrieval In High Dimensions: Statistical And Computational Phase Transitions",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 2110,
+   "date": null,
+   "speaker": "Antoine Maillard",
+   "topics": [
+    "highdim",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Nu21mTCO9Ww",
+   "title": "Francis Bach: Denoising diffusion models without diffusions",
+   "channel": "Centre de recherches mathématiques - CRM",
+   "duration": 4335,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "TpQvW9Nd_WA",
+   "title": "Francis Bach: Optimization for machine learning",
+   "channel": "Centre International de Rencontres Mathématiques",
+   "duration": 3832,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "hdEaHyZrJHU",
+   "title": "Seminar@SystemX - Francis Bach (Inria – ENS Paris)",
+   "channel": "IRT SystemX",
+   "duration": 3871,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "skhwkAHVAP0",
+   "title": "Bourbaki - 18/06/2016 - 2/4 - Francis BACH",
+   "channel": "Institut Henri Poincaré",
+   "duration": 4274,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Op0iZLCsom8",
+   "title": "IDSS Distinguished Seminar Series, October 16, 2018 | Francis Bach",
+   "channel": "MIT Institute for Data, Systems, and Society",
+   "duration": 3349,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "xZa03KSSWlw",
+   "title": "Large Scale Machine Learning Over Networks by Francis Bach",
+   "channel": "PRAIRIE-PSAI",
+   "duration": 4058,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "lEVeg28Wyjw",
+   "title": "Keynote 1: Francis Bach (Mérieux Tue 11:30)",
+   "channel": "COLT",
+   "duration": 3952,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "_oYw7Ri1h8I",
+   "title": "Francis Bach (INRIA): Distributed Machine Learning over Networks",
+   "channel": "FODSI",
+   "duration": 3380,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XyUM99IpZao",
+   "title": "Talk by Francis Bach (Inria Paris, France)",
+   "channel": "POEMA ITN",
+   "duration": 2916,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "KDbrpxroKS8",
+   "title": "Data Science @ ESIEE Paris - Francis Bach",
+   "channel": "Laurent Najman",
+   "duration": 1927,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cl_CJVrVvVw",
+   "title": "Francis Bach (Inria) - Convex and non convex optimization for machine learning",
+   "channel": "Fondation Hadamard",
+   "duration": 2139,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "dUUGnKxNdkg",
+   "title": "Fronteras en Computación Matemática: Francis Bach (INRIA/ENS)",
+   "channel": "Posgrado en Ciencias de la Computacion de CIMAT",
+   "duration": 3673,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Mza6nZJQEvI",
+   "title": "NIPS 2016 Workshop on Nonconvex Optimization: Francis Bach (Submodularity: Discrete to Continuous)",
+   "channel": "Nonconvex Optimization",
+   "duration": 1649,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "9lc2qyjaT4E",
+   "title": "Probability and machine learning - Francis Bach (ENS Paris)",
+   "channel": "IRIF",
+   "duration": 2511,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "20akEp_Z9v0",
+   "title": "VMVW02 | Dr. Francis Bach | Breaking the Curse of Dimensionality with Convex Neural Networks",
+   "channel": "INI Seminar Room 1",
+   "duration": 2885,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "676mvkFCbcc",
+   "title": "Francis Bach: Gradient descent on infinitely wide neural networks: Global convergence and...",
+   "channel": "International Mathematical Union",
+   "duration": 2696,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "w1rkwkZK4RA",
+   "title": "STSW04 | Dr. Francis Bach | Statistical Optimality of Stochastic Gradient Descent on Hard Learning",
+   "channel": "INI Seminar Room 1",
+   "duration": 2750,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "scaling",
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "d7Lz7NQJSLY",
+   "title": "NIPS Randomized Algorithms - Francis Bach: Minimizing finite sums with stochastic average gradient",
+   "channel": "Alex Smola",
+   "duration": 1639,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8ZpIrXuF3No",
+   "title": "Francis Bach - The Quest for Adaptivity",
+   "channel": "TOPML Workshop",
+   "duration": 3487,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gx4KBFPSBBI",
+   "title": "Francis Bach - Machine learning and optimization for massive data",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 3750,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XOdYXJusoF8",
+   "title": "Francis Bach - Information theory through kernel methods",
+   "channel": "One world theoretical machine learning",
+   "duration": 3372,
+   "date": null,
+   "speaker": "Francis Bach",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "fQKNNyt9fW4",
+   "title": "Jean Barbier - Beyond the thermodynamic limit in high-dimensional inference",
+   "channel": "Chimera Channel",
+   "duration": 1818,
+   "date": null,
+   "speaker": "Jean Barbier",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "njiCAAKDH4w",
+   "title": "LSIT 2019, Day 1: Jean Barbier (EPFL)",
+   "channel": "London Symposium on Information Theory 2019",
+   "duration": 1536,
+   "date": null,
+   "speaker": "Jean Barbier",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "oai-NiBTtu8",
+   "title": "Bayesian limits in structured PCA, and how to reach them, J. Barbier (ICTP Trieste)",
+   "channel": "NCCR SwissMAP",
+   "duration": 2580,
+   "date": null,
+   "speaker": "Jean Barbier",
+   "topics": [
+    "highdim",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "vQsuF21tGQk",
+   "title": "Towards a theoretical foundation of neural networks - Jason Lee",
+   "channel": "Institute for Advanced Study",
+   "duration": 1480,
+   "date": null,
+   "speaker": "Jason D. Lee",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "k5exMgea13U",
+   "title": "CAIDA Talk - June 22, 2020 - Jason Lee",
+   "channel": "UBC CAIDA",
+   "duration": 3480,
+   "date": null,
+   "speaker": "Jason D. Lee",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "KV5zKqnuAn8",
+   "title": "MBZUAI AI Quorum - SlowDNN - Jason Lee",
+   "channel": "MBZUAI",
+   "duration": 2663,
+   "date": null,
+   "speaker": "Jason D. Lee",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "Ahh5-hEM82A",
+   "title": "TILOS Seminar: How Transformers Learn Causal Structure with Gradient Descent",
+   "channel": "TILOS AI",
+   "duration": 2855,
+   "date": null,
+   "speaker": "Jason D. Lee",
+   "topics": [
+    "dltheory",
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "VjKvVOHAkCo",
+   "title": "Jamie Simon: Theoretical principles for how neural networks learn and generalize",
+   "channel": "Imbue",
+   "duration": 3715,
+   "date": null,
+   "speaker": "Jamie Simon",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "gT07OoBOPNo",
+   "title": "There Will Be a Scientific Theory of Deep Learning",
+   "channel": "Imbue",
+   "duration": 5617,
+   "date": null,
+   "speaker": "Jamie Simon",
+   "topics": [
+    "dltheory"
    ],
    "level": "research"
   }

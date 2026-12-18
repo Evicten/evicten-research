@@ -6,6 +6,10 @@ idx={}
 for url,r in cache.items():
     for e in r['entries']:
         if e.get('id') and e['id'] not in idx: idx[e['id']]=dict(e, _pl=r.get('channel'))
+# videos found by find_talks.py (author searches), used when the cache does not have them
+if os.path.exists('candidates.json'):
+    for lst in json.load(open('candidates.json')).values():
+        for e in lst: idx.setdefault(e['id'], e)
 CH={'PLgKuh':'Simons Institute for the Theory of Computing','UCDFmF':'Physics of Learning'}
 for url,r in cache.items():
     for k,v in CH.items():

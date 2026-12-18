@@ -197,3 +197,107 @@ for vid,tp in [('tXohuNgYjFk',['mlfound']),('e1IM7fFNHcQ',['mlfound']),('hIODT78
   ('IkJbAjoaBZg',['unsup']),('UWE35Fb7Y_U',['dltheory']),('YAa1R8i0VEc',['highdim']),('z8WNC5DKdCU',['statphys']),('LgCzsxK8D9o',['dltheory']),
   ('9aAEJF2Quy0',['statphys']),('Llzqpunn5_8',['dltheory']),('DtPVKyn4dRg',['highdim']),('tklwq1tkgiM',['unsup'])]:
     add(vid,'',tp,R)
+
+# ==== Added 2026-12-18 (people followed on arXiv) ====
+# Guilhem Semerjian
+for vid,tp in [('qyoFsBE9b7g',['statphys']),('TVD2_bslGZI',['statphys']),('tXx56rifQ1w',['statphys','highdim']),('7UK1ARq0Uq0',['statphys']),('4TQOjqvI8KQ',['statphys','highdim'])]:
+    add(vid,'Guilhem Semerjian',tp,R)
+# Francis Bach
+ser('les-houches-2022-bach','Francis Bach — Les Houches 2022','mlfound','course',lec(['xyH7iZ7fs9o','armgQuJHuts','8OYTTqhDUSc','P8n31_xUOq0'],'Francis Bach',['mlfound','dltheory']),school='Les Houches 2022 — Statistical Physics and Machine Learning')
+course('hcm-bach','Francis Bach — Large-scale machine learning and convex optimization (Hausdorff Center)',None,'Francis Bach',['V7lBkV9-kgc','4C65WnxoWPg','naXDNOMNazo','KGx23IxC_Fk'],['mlfound'])
+course('cirm-bach','Francis Bach — Large-scale machine learning and convex optimization (CIRM)',None,'Francis Bach',['RPIfP00emcs','nM4lK9ORQx8'],['mlfound'])
+course('mlss-cadiz-bach','Francis Bach — Stochastic optimization (MLSS Cadiz)','Machine Learning Summer School, Cadiz','Francis Bach',['CMNOcjSB9j4','ZD_vgLQMqwE'],['mlfound'])
+course('mlss-2018-bach','Francis Bach — MLSS 2018 Madrid','Machine Learning Summer School 2018, Madrid','Francis Bach',['kMIQp8H2qI0','-pbw3t_AJL4','FLoaKxS9ee4'],['mlfound'])
+course('mlss-2020-bach','Francis Bach — Optimization (MLSS 2020)','Machine Learning Summer School 2020, Tübingen','Francis Bach',['0MeNygohD6c','hg2h53bU5ic'],['mlfound'])
+for vid,tp in [('OJEvpjiBfds',['scaling','mlfound']),('4qOG2Yl4_hc',['mlfound']),('gg9R9LgzVEE',['mlfound','dltheory']),('WVIjHWb0Ck0',['mlfound']),
+  ('AMyK9ZmDni4',['mlfound']),('xvAm3wmmO3g',['mlfound']),('19IXayufFv4',['mlfound'])]:
+    add(vid,'Francis Bach',tp,R)
+# Alex Damian
+add('WopNCEVk5BQ','Alex Damian',['dltheory'],R)
+def talks(spk, items, lv=R):
+    for vid, tp in items: add(vid, spk, tp, lv)
+talks('Surya Ganguli', [('SSzPOKtCMUM',['statphys']),('alDG5yaOETo',['scaling']),('J_7U4msD2bQ',['statphys']),('VFI5N7kNhW8',['statphys']),('rAwsJGy9VL8',['unsup','scaling']),
+  ('RRbgxs5JX04',['dltheory']),('iqUjMX4GklY',['statphys']),('10j_G2X45zA',['dltheory']),('FKi6sWK9Qo0',['dltheory']),('CSGONuMrj2s',['dltheory']),('3Kfei1_hAiY',['statphys']),
+  ('Qf_L9V3g8Mc',['dltheory']),('jLmK0l5SKm4',['statphys']),('HebR8QF1plk',['statphys']),('KmfbkR1bIDE',['statphys']),('ZGU3AcJbC3U',['highdim']),('UJ6FToAg7Ks',['dltheory']),
+  ('D_TyXVzD3hs',['statphys']),('zmr0B8D6vwk',['dltheory']),('MhZ_QjZKzHU',['dltheory']),('uEJjdCL6i_k',['highdim'])])
+talks('Yasaman Bahri', [('70BmdmI6OHs',['dltheory']),('EzjgQKB70po',['unsup','interp']),('xIo5er6jR9U',['dltheory']),('QShZGggNyEQ',['dltheory']),('tECNnHxJH_M',['dltheory']),
+  ('m76CBPdlCpc',['mlfound']),('gBFmS8qyuFQ',['dltheory']),('sn7z9Bdu8ik',['dltheory']),('WbHfM774bKc',['scaling']),('atgLeT2Z4xY',['dltheory'])])
+talks('Miranda Cheng', [('Ff_jllXzMfk',['physics','mlfound']),('cE1mR4rsMT0',['mlfound']),('k_J4CZsHw08',['physics','mlfound']),('C8b0q8EOpl8',['physics','mlfound'])])
+talks('Michael R. Douglas', [('-75IcM8Axf8',['mlfound']),('ryW9wfQ9hLo',['mlfound','physics']),('2QSVXzpn4fw',['mlfound']),('cy9jY031gZQ',['mlfound']),('dGHFAphB_6g',['physics']),('ZWFI3fArT1c',['physics'])])
+course('tasi-halverson-physics4ml','James Halverson — Physics for machine learning (TASI)','TASI','James Halverson',['to9Srqa_nes','7SH2cE9I7-8','n4Lgv48hgNw'],['statphys','physics'])
+talks('James Halverson', [('3t8DpMqHCik',['statphys']),('tOjx8mDp1nY',['mlfound']),('bGKJRBYj-MI',['statphys','physics']),('qseSPgHHFtQ',['mlfound']),('10Qh55EQ90s',['interp']),
+  ('-O9_BjREtmo',['physics']),('uj6w2Wfy3Yg',['dltheory']),('54ldO72hhnc',['physics']),('8GIibRPR-dM',['statphys','physics']),('SipMBhiThvk',['statphys','physics']),
+  ('dNoVjb07DAE',['dltheory']),('O39J0a2UYGE',['statphys'])])
+talks('Julia Kempe', [('SjmgN6FP0lw',['mlfound'])])
+course('icts-krzakala-info-to-learning','Florent Krzakala — From information theory to learning via statistical physics (ICTS)',None,'Florent Krzakala',['i0N6mn9L-GA','lV9EW5vklNc','8S6spV57P8U'],['statphys','highdim'])
+talks('Florent Krzakala', [('yMIpR__AhV4',['dltheory','highdim']),('k65KqtJsEVU',['statphys']),('rQeKsYFnXJE',['unsup']),('6pf4cQ5R1r8',['statphys']),('XFYdf0dhsaQ',['statphys']),
+  ('HyieQD-O9Tc',['statphys']),('dFCghDh2aQE',['statphys']),('eA2CodjYNRs',['statphys']),('_mucaD_tQPo',['statphys'])])
+talks('Brice Ménard', [('alhwyzOPDhA',['mlfound'])])
+talks('Cengiz Pehlevan', [('qsYx-6rZmoU',['statphys']),('6vBAk21TqH0',['statphys']),('rfFixOP1DM8',['scaling']),('AWBRognuelc',['statphys']),('4O9NirKL8gU',['dltheory']),
+  ('Bg-4KlFAF6o',['dltheory']),('rCCb9dBWGF8',['statphys']),('0WdXpSNramk',['scaling']),('Cv9Y1Hq5PU0',['dltheory']),('c7X74_i1eBc',['dltheory']),('n7GIqQqVjis',['statphys'])])
+talks('Irina Rish', [('S1VNfd-ojNE',['mlfound']),('5wwbOBFBMbs',['mlfound']),('nRN9aQ_k6do',['scaling']),('6pYksGXatKQ',['scaling']),('QzmYQjrGFmM',['mlfound']),
+  ('FdXkjFmQSiE',['mlfound']),('jct3NvqGOAU',['scaling']),('5Y9wYbhfYkM',['mlfound']),('XTt-hmHKrSA',['mlfound']),('UR0h9yv3qvg',['scaling'])])
+talks('Eva Silverstein', [('6jOeI-5QSfg',['mlfound']),('AT5sRjfjb1Q',['dltheory']),('dzSdM9RYVcg',['dltheory'])])
+talks('Matthieu Wyart', [('nmN0lwL6cMY',['scaling']),('RYQ-EepzuvU',['dltheory','unsup']),('o0JRMtNieXg',['dltheory','statphys'])])
+course('mit-simons-zdeborova','Lenka Zdeborová — Simons Lectures at MIT',None,'Lenka Zdeborová',['94XXGGNDeCc','lgfXgk92_HQ'],['statphys','highdim'])
+course('icts-zdeborova-csp','Lenka Zdeborová — A journey through the statistical physics of constraint satisfaction and inference (ICTS)',None,'Lenka Zdeborová',['nfB4Ucccws0','6M9A4Odz0Fs','Wwj8rO9FLKc'],['statphys','highdim'])
+talks('Lenka Zdeborová', [('ui_nFsQpShw',['statphys']),('IqeP-xzNue8',['statphys']),('ew3xTcEeht0',['statphys']),('0wANiD2umcQ',['statphys']),('B1VKyRrHz0w',['highdim']),
+  ('FA38XhGplfU',['statphys']),('cqYemUC51Yg',['dltheory']),('9GkxEEqEGhg',['statphys']),('PPlyN93dJno',['statphys']),('Dp18yN-fGjc',['statphys']),('TOiVKb_rnFI',['highdim']),
+  ('sKlleeD855U',['statphys']),('oWPq7s4r_ag',['statphys']),('tRKInNzZYOM',['statphys']),('LSkuh_3KPfw',['statphys']),('8xhza0jI7uo',['highdim']),('G6vORyQ02zY',['statphys']),
+  ('sY-xUYiH_AA',['dltheory']),('C1U2PodpnsI',['statphys']),('eI0_UjW0jk0',['mlfound']),('MnaLdyov6zg',['dltheory']),('Dz7_bqH-6Vs',['statphys'])])
+talks('Andrea Montanari', [('EQEONo7QSOQ',['dltheory']),('Z0tG-8OU4Iw',['highdim']),('gu8Kcuaz8oA',['dltheory']),('ZIaf4_sIoIU',['highdim']),('9KI7tRuS3Ss',['dltheory']),
+  ('HwHGsgJzO1g',['highdim','statphys']),('rrbhF2Q1BP8',['statphys']),('FiX-u9hkuo0',['dltheory']),('cO02mQicZ0A',['unsup']),('bOwMty9ugfw',['dltheory']),('XzfS92PW3D8',['highdim']),
+  ('cZlxYXhr5AQ',['highdim']),('xahHi0z-Lrk',['dltheory']),('eVzY8PA24Tc',['dltheory']),('S-1fhoUfQIE',['dltheory']),('ekglaIGjT-Y',['highdim']),('1q6moQLR53w',['dltheory']),
+  ('GRTlfSoWWGI',['highdim'])])
+talks('Blake Bordelon', [('YIXyKwU-Qig',['statphys','highdim']),('7tehWWs_mw0',['scaling'])])
+talks('Elliot Paquette', [('K7uv-W27VlE',['highdim']),('YmPe-GBu9Ts',['highdim']),('ymXxnbhKrkc',['highdim','scaling']),('THWNc72Jrj4',['highdim']),('ve6SADm9POo',['highdim']),
+  ('q1qd67AxQk8',['highdim']),('9mPDSS_XYpI',['highdim']),('AFxvKSLTRxE',['highdim'])])
+talks('Courtney Paquette', [('2xW3LM4gzas',['highdim','scaling']),('Jx6sth0-3QU',['scaling']),('5TT0CJ3Tz78',['scaling']),('koSvZkgBzyM',['highdim']),('sefbcirkxhY',['highdim']),
+  ('hGtnDHB5ezo',['mlfound']),('ixSFXMekd2M',['highdim']),('21m5ns7IHpY',['highdim']),('ruJfSH616_Q',['highdim'])])
+course('luxembourg-hanin','Boris Hanin — Lectures on deep learning (University of Luxembourg)',None,'Boris Hanin',['G5W_oOnKMgc','-Mq3_mhEaYw','bIigKIm9B2s','yj9dWhefDe0','WvqcQshIl0s'],['dltheory'])
+course('romads-hanin','Boris Hanin — Neural networks and Gaussian processes (RoMaDS)',None,'Boris Hanin',['k3hVE_rx0mE','qANuMTwvsx8','xQ6fpaDDD-g'],['dltheory'])
+talks('Boris Hanin', [('JrggzPASSDA',['unsup']),('QLz_Lu9pOnQ',['dltheory']),('XKEaicP5jiU',['dltheory']),('0PJJ29jYIsg',['dltheory']),('jCmnKzYSxcs',['dltheory']),
+  ('A1Xc3V6KkR8',['dltheory','physics']),('DRSvhtOAaXs',['dltheory']),('XuC2KHqH0Gk',['dltheory']),('ZjIc_mh8qRQ',['dltheory']),('EC9oVJTTtgQ',['dltheory']),
+  ('Ksgr1a9ofMY',['dltheory']),('8yT4Q21jMbQ',['dltheory']),('6gDibuhHt3k',['dltheory']),('bBuZXD2p-_g',['dltheory']),('cqk_JnH8GBw',['dltheory']),('L-zMXCjeqmY',['dltheory','scaling'])])
+course('cinvestav-loureiro','Bruno Loureiro — A physicist\'s view of neural networks (Cinvestav)',None,'Bruno Loureiro',['F4vm75MxK_4','JoYhm6vWmDE'],['statphys','dltheory'])
+talks('Bruno Loureiro', [('yknXuSzIzFI',['dltheory']),('LQLknU9ctE0',['statphys']),('AlGVI6YRRRY',['dltheory']),('bEtoWuGcZFs',['statphys'])])
+talks('Theodor Misiakiewicz', [('i81psWdnugk',['dltheory']),('qxGECQW4clU',['dltheory'])])
+course('ammi-2022-bruna','Joan Bruna — Geometric Deep Learning (AMMI 2022)','AMMI 2022 — Geometric Deep Learning','Joan Bruna',['plIJYzVKfdI','DpnA8NNUtyU','Mj7UoabhWYQ'],['dltheory','highdim'])
+talks('Joan Bruna', [('hGQOTJsSUuY',['dltheory','highdim']),('ZO3pD2ashIQ',['dltheory']),('L7K0SYYj0A0',['dltheory']),('od1yqfm0UD4',['dltheory']),('zuzO9JqeWN0',['mlfound']),
+  ('jirKF9CkO7g',['dltheory']),('pyS0Qf-o9Bk',['dltheory']),('oDgX10BLLEY',['unsup']),('_sNEYmS0BdI',['mlfound','physics']),('jh1laqgAN8k',['unsup']),('Txxi7RpjD70',['dltheory']),
+  ('zF2boWRsvMU',['dltheory']),('zeb2mHkBAA0',['dltheory']),('KzYsl65kvbQ',['dltheory']),('RHvEpA4G8Js',['dltheory']),('FOj_H-8g8SI',['highdim','dltheory']),('ZSIZSVRvd4Q',['dltheory']),
+  ('WEraTUv0jJs',['dltheory']),('nH_4wWs0uHs',['dltheory']),('Zxky2vSxrcI',['dltheory']),('gpxX1RTIrFY',['mlfound']),('1pMrMj5gnpc',['dltheory'])])
+talks('Alberto Bietti', [('o5ENlzzOqS4',['dltheory']),('ncAhx70jTIc',['interp']),('tn4C__Kxm18',['dltheory']),('A4F6-32_n40',['highdim','dltheory'])])
+course('icts-chizat-particle','Lénaïc Chizat — Particle methods for optimization over measures (ICTS)',None,'Lénaïc Chizat',['9JCTeORXsts','kJUWODntOZ4','-6BbWABoSWs'],['dltheory','mlfound'])
+course('cirm-chizat-schrodinger','Lénaïc Chizat — Trajectory inference with Schrödinger bridges (CIRM)',None,'Lénaïc Chizat',['GPR0QTAdZdE','8z3VgnQPRrM','71x1JKMU1WU'],['mlfound'])
+talks('Lénaïc Chizat', [('vs7iDdeKY0s',['dltheory']),('jV0TGfqfFKw',['dltheory']),('oz6fUUMUDWM',['dltheory']),('VJrffTrjD4M',['dltheory']),('sYbC-jX-6xo',['mlfound']),('fWKoYHo6wEM',['mlfound'])])
+talks('Andrew Saxe', [('AUSaSiKO7hU',['dltheory']),('VQzp2gPOxEI',['dltheory']),('C0PmJZR5rFE',['dltheory']),('8gRkJ463Ouw',['dltheory']),('PQtIXTWkmK0',['dltheory']),
+  ('DuynTHJ8y8Y',['dltheory','highdim']),('XbjHT_FC3-g',['dltheory']),('kmupDwKLgPQ',['dltheory']),('m88ZaeIb2uI',['dltheory'])])
+talks('Alex Damian', [('04E8r76TetQ',['dltheory'])])
+talks('Sebastian Goldt', [('b6HGDXYXiaU',['unsup','dltheory']),('pXHEDw5VflQ',['unsup','dltheory'])])
+talks('Giulio Biroli', [('Mt7d--uioRM',['unsup','statphys']),('_BDexXDapH8',['statphys']),('vYwC1UNuRgU',['statphys','highdim']),('lPXo0N9CQ10',['statphys']),('aBMIdlJfYRU',['physics','mlfound']),
+  ('mz9YU-8NDOA',['unsup','statphys']),('G7Cp1YNJFHo',['physics','mlfound']),('UGYjuyvIgYE',['dltheory']),('BSuJx_lJ4bA',['statphys','highdim']),('gwEi61gOXwU',['statphys'])])
+course('ictp-salam-2020-mezard','Marc Mézard — Salam Distinguished Lectures 2020 (ICTP)',None,'Marc Mézard',['oSUnILjIZJY','w0Gl81jeqHg','cqWYS3TXDUk'],['statphys'])
+talks('Marc Mézard', [('-5aTvOUNL_Q',['statphys']),('VijnxRp56Wg',['unsup','statphys']),('hoKphRCtbRQ',['statphys']),('x-DDFf6Lb0c',['statphys']),('isZm3vP0v2k',['statphys']),
+  ('PfGmSgunI44',['statphys']),('WK5wWe6iLiQ',['statphys']),('fpZrHvGmvB4',['statphys'])])
+talks('Marylou Gabrié', [('fKfSbVrFl6k',['statphys']),('ckwXCD86iYo',['unsup']),('sWZB7xJahgY',['unsup']),('Vjek_uDJmwE',['unsup']),('tcpCDPWazAk',['unsup']),
+  ('185f1RP2FNM',['unsup']),('FlBnt4jw5RM',['unsup']),('Mh_eRAWJFMY',['unsup']),('I2HXkfGRjVU',['unsup']),('urYu8M_6W38',['unsup'])])
+talks('Pierfrancesco Urbani', [('NHehT-sR20A',['dltheory','statphys']),('Bqg70_WaPA8',['statphys']),('6aA3Di_wW-g',['dltheory','statphys']),('kRdHtRNSTsI',['dltheory','statphys']),
+  ('OsT6QWAK2ZI',['dltheory']),('8MjYHai4Tsw',['dltheory']),('efwzSrT9t6o',['statphys'])])
+talks('Lorenzo Bardone', [('azuY7RXhHZA',['unsup']),('WUZG6jG0uY0',['unsup'])])
+talks('Emanuele Troiani', [('no2Ib5IRlDY',['highdim'])])
+talks('Clarissa Lauditi', [('25SW3YhK_zs',['dltheory'])])
+talks('Francesca Mignacco', [('Bwvd3Qt3coY',['statphys']),('6_Nb52I6ly0',['statphys']),('az-VGBxbP_4',['statphys']),('Wn8Q4NZXpLU',['statphys'])])
+course('isit-2015-abbe-montanari','Emmanuel Abbe & Andrea Montanari — Information theory meets machine learning (ISIT 2015 tutorial)','ISIT 2015','Emmanuel Abbe & Andrea Montanari',['iOyvearDP9c','et6irrSDdN0'],['highdim','statphys'])
+talks('Emmanuel Abbe', [('MSzPzkDnhZ8',['dltheory']),('PeSFhplFkL4',['dltheory']),('s6gNj52z3mI',['dltheory']),('kMIxM8C0Ruo',['highdim'])])
+talks('Luca Pesce', [('idPNAvb6cNQ',['dltheory','highdim'])])
+talks('Francesco Cagnetta', [('wY8hMCsUyMA',['dltheory','unsup'])])
+talks('Guilhem Semerjian', [('YT-ez2yAuMg',['statphys'])])
+talks('Antoine Maillard', [('-9XP6duKZiQ',['highdim','statphys'])])
+talks('Francis Bach', [('Nu21mTCO9Ww',['unsup']),('TpQvW9Nd_WA',['mlfound']),('hdEaHyZrJHU',['mlfound']),('skhwkAHVAP0',['mlfound']),('Op0iZLCsom8',['mlfound']),
+  ('xZa03KSSWlw',['mlfound']),('lEVeg28Wyjw',['mlfound']),('_oYw7Ri1h8I',['mlfound']),('XyUM99IpZao',['mlfound']),('KDbrpxroKS8',['mlfound']),('cl_CJVrVvVw',['mlfound','dltheory']),
+  ('dUUGnKxNdkg',['mlfound']),('Mza6nZJQEvI',['mlfound']),('9lc2qyjaT4E',['mlfound']),('20akEp_Z9v0',['dltheory']),('676mvkFCbcc',['dltheory']),('w1rkwkZK4RA',['scaling','mlfound']),
+  ('d7Lz7NQJSLY',['mlfound']),('8ZpIrXuF3No',['mlfound']),('gx4KBFPSBBI',['mlfound']),('XOdYXJusoF8',['mlfound'])])
+talks('Jean Barbier', [('fQKNNyt9fW4',['statphys','highdim']),('njiCAAKDH4w',['highdim']),('oai-NiBTtu8',['highdim','statphys'])])
+talks('Jason D. Lee', [('vQsuF21tGQk',['dltheory']),('k5exMgea13U',['dltheory']),('KV5zKqnuAn8',['dltheory']),('Ahh5-hEM82A',['dltheory','interp'])])
+talks('Jamie Simon', [('VjKvVOHAkCo',['dltheory','scaling']),('gT07OoBOPNo',['dltheory'])])
