@@ -1,57 +1,272 @@
 {
  "note": "Authors whose new arXiv papers appear on the arXiv tab. tools/arxiv_fetch.py reads this file every night. 'name' is searched on arXiv; 'match' (optional) lists the spellings that count as this person. Groups: simons = PI of the Simons Collaboration on the Physics of Learning and Neural Computation; scaling, features and unsup follow the research directions; close = people working close to my own research.",
- "groups": [
-  {"id": "simons", "name": "Simons Collaboration: Physics of Learning"},
-  {"id": "scaling", "name": "Scaling laws"},
-  {"id": "features", "name": "Feature learning"},
-  {"id": "unsup", "name": "Data structure & unsupervised learning"},
-  {"id": "close", "name": "Close to my work"}
- ],
  "authors": [
-  {"id": "ganguli", "name": "Surya Ganguli", "group": "simons", "note": "Director (Stanford)"},
-  {"id": "bahri", "name": "Yasaman Bahri", "group": "simons", "note": "Google DeepMind"},
-  {"id": "barkeshli", "name": "Maissam Barkeshli", "group": "simons", "note": "Maryland"},
-  {"id": "cheng", "name": "Miranda C. N. Cheng", "group": "simons", "note": "Academia Sinica / Amsterdam", "match": ["Miranda Cheng", "Miranda C. N. Cheng", "Miranda C.N. Cheng"]},
-  {"id": "douglas", "name": "Michael R. Douglas", "group": "simons", "note": "Harvard CMSA", "match": ["Michael R. Douglas", "Michael Douglas", "M. R. Douglas"]},
-  {"id": "halverson", "name": "James Halverson", "group": "simons", "note": "Northeastern"},
-  {"id": "kempe", "name": "Julia Kempe", "group": "simons", "note": "NYU / Meta"},
-  {"id": "krzakala", "name": "Florent Krzakala", "group": "simons", "note": "EPFL"},
-  {"id": "lecun", "name": "Yann LeCun", "group": "simons", "note": "NYU"},
-  {"id": "maloney", "name": "Alexander Maloney", "group": "simons", "note": "Syracuse"},
-  {"id": "menard", "name": "Brice Ménard", "group": "simons", "note": "Johns Hopkins"},
-  {"id": "pehlevan", "name": "Cengiz Pehlevan", "group": "simons", "note": "Harvard"},
-  {"id": "rish", "name": "Irina Rish", "group": "simons", "note": "Montréal / Mila"},
-  {"id": "rosenow", "name": "Bernd Rosenow", "group": "simons", "note": "Leipzig"},
-  {"id": "silverstein", "name": "Eva Silverstein", "group": "simons", "note": "Stanford"},
-  {"id": "wyart", "name": "Matthieu Wyart", "group": "simons", "note": "Johns Hopkins / EPFL"},
-  {"id": "zdeborova", "name": "Lenka Zdeborová", "group": "simons", "note": "EPFL"},
-  {"id": "montanari", "name": "Andrea Montanari", "group": "simons", "note": "Stanford (speaker at the 2026 annual meeting)"},
-  {"id": "bordelon", "name": "Blake Bordelon", "group": "scaling", "note": "Harvard"},
-  {"id": "epaquette", "name": "Elliot Paquette", "group": "scaling", "note": "McGill"},
-  {"id": "cpaquette", "name": "Courtney Paquette", "group": "scaling", "note": "McGill / Google"},
-  {"id": "jsimon", "name": "James B. Simon", "group": "scaling", "note": "Jamie Simon, Berkeley / Imbue", "match": ["James B. Simon", "James Simon", "Jamie Simon"]},
-  {"id": "hanin", "name": "Boris Hanin", "group": "scaling", "note": "Princeton"},
-  {"id": "loureiro", "name": "Bruno Loureiro", "group": "features", "note": "ENS Paris"},
-  {"id": "misiakiewicz", "name": "Theodor Misiakiewicz", "group": "features", "note": "Yale"},
-  {"id": "mei", "name": "Song Mei", "group": "features", "note": "Berkeley"},
-  {"id": "bruna", "name": "Joan Bruna", "group": "features", "note": "NYU"},
-  {"id": "bietti", "name": "Alberto Bietti", "group": "features", "note": "Flatiron"},
-  {"id": "jdlee", "name": "Jason D. Lee", "group": "features", "note": "Berkeley", "match": ["Jason D. Lee", "Jason D Lee"]},
-  {"id": "chizat", "name": "Lénaïc Chizat", "group": "features", "note": "EPFL"},
-  {"id": "saxe", "name": "Andrew Saxe", "group": "features", "note": "Gatsby / UCL", "match": ["Andrew Saxe", "Andrew M. Saxe", "Andrew M Saxe"]},
-  {"id": "damian", "name": "Alex Damian", "group": "features", "note": "Princeton", "match": ["Alex Damian", "Alexandru Damian"]},
-  {"id": "goldt", "name": "Sebastian Goldt", "group": "unsup", "note": "SISSA"},
-  {"id": "biroli", "name": "Giulio Biroli", "group": "unsup", "note": "ENS Paris"},
-  {"id": "mezard", "name": "Marc Mézard", "group": "unsup", "note": "Bocconi"},
-  {"id": "gabrie", "name": "Marylou Gabrié", "group": "unsup", "note": "École Polytechnique"},
-  {"id": "urbani", "name": "Pierfrancesco Urbani", "group": "unsup", "note": "IPhT Saclay"},
-  {"id": "bardone", "name": "Lorenzo Bardone", "group": "close", "note": "SISSA"},
-  {"id": "troiani", "name": "Emanuele Troiani", "group": "close", "note": "EPFL"},
-  {"id": "meterez", "name": "Alexandru Meterez", "group": "close", "note": "Alex Meterez, Harvard", "match": ["Alexandru Meterez", "Alex Meterez"]},
-  {"id": "lavie", "name": "Itay Lavie", "group": "close", "note": ""},
-  {"id": "lauditi", "name": "Clarissa Lauditi", "group": "close", "note": ""},
-  {"id": "mori", "name": "Francesco Mori", "group": "close", "note": ""},
-  {"id": "mignacco", "name": "Francesca Mignacco", "group": "close", "note": ""},
-  {"id": "abbe", "name": "Emmanuel Abbe", "group": "close", "note": "EPFL"}
+  {
+   "id": "ganguli",
+   "name": "Surya Ganguli",
+   "inst": "Stanford",
+   "note": "Director of the Simons Collaboration"
+  },
+  {
+   "id": "bahri",
+   "name": "Yasaman Bahri",
+   "inst": "Google DeepMind"
+  },
+  {
+   "id": "barkeshli",
+   "name": "Maissam Barkeshli",
+   "inst": "University of Maryland"
+  },
+  {
+   "id": "cheng",
+   "name": "Miranda C. N. Cheng",
+   "inst": "University of Amsterdam",
+   "note": "also Academia Sinica",
+   "match": [
+    "Miranda Cheng",
+    "Miranda C. N. Cheng",
+    "Miranda C.N. Cheng"
+   ]
+  },
+  {
+   "id": "douglas",
+   "name": "Michael R. Douglas",
+   "inst": "Harvard",
+   "note": "CMSA",
+   "match": [
+    "Michael R. Douglas",
+    "Michael Douglas",
+    "M. R. Douglas"
+   ]
+  },
+  {
+   "id": "halverson",
+   "name": "James Halverson",
+   "inst": "Northeastern"
+  },
+  {
+   "id": "kempe",
+   "name": "Julia Kempe",
+   "inst": "NYU",
+   "note": "also Meta"
+  },
+  {
+   "id": "krzakala",
+   "name": "Florent Krzakala",
+   "inst": "EPFL"
+  },
+  {
+   "id": "lecun",
+   "name": "Yann LeCun",
+   "inst": "NYU"
+  },
+  {
+   "id": "maloney",
+   "name": "Alexander Maloney",
+   "inst": "Syracuse"
+  },
+  {
+   "id": "menard",
+   "name": "Brice Ménard",
+   "inst": "Johns Hopkins"
+  },
+  {
+   "id": "pehlevan",
+   "name": "Cengiz Pehlevan",
+   "inst": "Harvard"
+  },
+  {
+   "id": "rish",
+   "name": "Irina Rish",
+   "inst": "Mila (Montréal)"
+  },
+  {
+   "id": "rosenow",
+   "name": "Bernd Rosenow",
+   "inst": "Leipzig"
+  },
+  {
+   "id": "silverstein",
+   "name": "Eva Silverstein",
+   "inst": "Stanford"
+  },
+  {
+   "id": "wyart",
+   "name": "Matthieu Wyart",
+   "inst": "Johns Hopkins"
+  },
+  {
+   "id": "zdeborova",
+   "name": "Lenka Zdeborová",
+   "inst": "EPFL"
+  },
+  {
+   "id": "montanari",
+   "name": "Andrea Montanari",
+   "inst": "Stanford"
+  },
+  {
+   "id": "bordelon",
+   "name": "Blake Bordelon",
+   "inst": "Harvard"
+  },
+  {
+   "id": "epaquette",
+   "name": "Elliot Paquette",
+   "inst": "McGill"
+  },
+  {
+   "id": "cpaquette",
+   "name": "Courtney Paquette",
+   "inst": "McGill",
+   "note": "also Google DeepMind"
+  },
+  {
+   "id": "jsimon",
+   "name": "James B. Simon",
+   "inst": "UC Berkeley",
+   "note": "Jamie Simon; also Imbue",
+   "match": [
+    "James B. Simon",
+    "James Simon",
+    "Jamie Simon"
+   ]
+  },
+  {
+   "id": "hanin",
+   "name": "Boris Hanin",
+   "inst": "Princeton"
+  },
+  {
+   "id": "loureiro",
+   "name": "Bruno Loureiro",
+   "inst": "ENS Paris"
+  },
+  {
+   "id": "misiakiewicz",
+   "name": "Theodor Misiakiewicz",
+   "inst": "Yale"
+  },
+  {
+   "id": "mei",
+   "name": "Song Mei",
+   "inst": "UC Berkeley"
+  },
+  {
+   "id": "bruna",
+   "name": "Joan Bruna",
+   "inst": "NYU"
+  },
+  {
+   "id": "bietti",
+   "name": "Alberto Bietti",
+   "inst": "Flatiron Institute"
+  },
+  {
+   "id": "jdlee",
+   "name": "Jason D. Lee",
+   "inst": "UC Berkeley",
+   "match": [
+    "Jason D. Lee",
+    "Jason D Lee"
+   ]
+  },
+  {
+   "id": "chizat",
+   "name": "Lénaïc Chizat",
+   "inst": "EPFL"
+  },
+  {
+   "id": "saxe",
+   "name": "Andrew Saxe",
+   "inst": "UCL",
+   "note": "Gatsby Unit",
+   "match": [
+    "Andrew Saxe",
+    "Andrew M. Saxe",
+    "Andrew M Saxe"
+   ]
+  },
+  {
+   "id": "damian",
+   "name": "Alex Damian",
+   "inst": "Harvard",
+   "note": "Kempner Institute",
+   "match": [
+    "Alex Damian",
+    "Alexandru Damian"
+   ]
+  },
+  {
+   "id": "goldt",
+   "name": "Sebastian Goldt",
+   "inst": "SISSA"
+  },
+  {
+   "id": "biroli",
+   "name": "Giulio Biroli",
+   "inst": "ENS Paris"
+  },
+  {
+   "id": "mezard",
+   "name": "Marc Mézard",
+   "inst": "Bocconi"
+  },
+  {
+   "id": "gabrie",
+   "name": "Marylou Gabrié",
+   "inst": "ENS Paris"
+  },
+  {
+   "id": "urbani",
+   "name": "Pierfrancesco Urbani",
+   "inst": "IPhT Saclay"
+  },
+  {
+   "id": "bardone",
+   "name": "Lorenzo Bardone",
+   "inst": "SISSA"
+  },
+  {
+   "id": "troiani",
+   "name": "Emanuele Troiani",
+   "inst": "EPFL"
+  },
+  {
+   "id": "meterez",
+   "name": "Alexandru Meterez",
+   "inst": "Harvard",
+   "note": "Alex Meterez",
+   "match": [
+    "Alexandru Meterez",
+    "Alex Meterez"
+   ]
+  },
+  {
+   "id": "lavie",
+   "name": "Itay Lavie",
+   "inst": "Harvard"
+  },
+  {
+   "id": "lauditi",
+   "name": "Clarissa Lauditi",
+   "inst": "Harvard"
+  },
+  {
+   "id": "mori",
+   "name": "Francesco Mori",
+   "inst": "Oxford"
+  },
+  {
+   "id": "mignacco",
+   "name": "Francesca Mignacco",
+   "inst": "Princeton",
+   "note": "joint with CUNY"
+  },
+  {
+   "id": "abbe",
+   "name": "Emmanuel Abbe",
+   "inst": "EPFL"
+  }
  ]
 }

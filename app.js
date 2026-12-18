@@ -339,13 +339,20 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-af]'
 function pageAuthors() {
   setTitle('arXiv authors');
   const n = id => ARX.papers.filter(p => p.by.includes(id)).length;
+  const row = (a, showInst) => `<div class="lib-row">
+      <div class="lib-main"><span class="item-title">${esc(a.name)}</span><div class="item-meta">${[showInst ? a.inst : '', a.note].filter(Boolean).map(esc).join(', ')}${showInst || a.note ? ' · ' : ''}${n(a.id)} recent ${n(a.id) === 1 ? 'paper' : 'papers'} · <a href="https://arxiv.org/a/${esc(slug(a.name.split(' ').pop()))}_${esc(a.name[0].toLowerCase())}_1" target="_blank" rel="noopener">arXiv page</a></div></div>
+      <button class="pill-sm ${followed(a) ? 'on' : ''}" data-mute="${a.id}">${followed(a) ? '✓ Following' : 'Follow'}</button></div>`;
+  const byName = (a, b) => a.name.split(' ').pop().localeCompare(b.name.split(' ').pop());
+  const on = AUTH.authors.filter(followed), off = AUTH.authors.filter(a => !followed(a)).sort(byName);
+  // institutions with the most followed people first
+  const insts = [...new Set(on.map(a => a.inst || 'Other'))].map(i => [i, on.filter(a => (a.inst || 'Other') === i).sort(byName)])
+    .sort((x, y) => y[1].length - x[1].length || x[0].localeCompare(y[0]));
   main().innerHTML = `<div class="page narrow">
     <a class="back" href="#/arxiv">← arXiv</a>
-    <div class="page-head"><div><h1>Authors</h1><div class="sub">Papers by these people are fetched every night. Turn someone off to hide their papers here (only for you).</div></div>
+    <div class="page-head"><div><h1>Authors</h1></div>
       ${GITHUB_REPO ? `<div class="watch-actions"><a class="pill-btn" style="display:inline-flex;align-items:center" target="_blank" rel="noopener" href="https://github.com/${GITHUB_REPO}/edit/main/data/authors.json">Add or remove authors ↗</a></div>` : ''}</div>
-    ${AUTH.groups.map(g => `<section class="lib-topic"><h2>${esc(g.name)}</h2>${AUTH.authors.filter(a => a.group === g.id).map(a => `<div class="lib-row">
-      <div class="lib-main"><span class="item-title">${esc(a.name)}</span><div class="item-meta">${esc(a.note || '')} · ${n(a.id)} recent ${n(a.id) === 1 ? 'paper' : 'papers'} · <a href="https://arxiv.org/a/${esc(slug(a.name.split(' ').pop()))}_${esc(a.name[0].toLowerCase())}_1" target="_blank" rel="noopener">arXiv page</a></div></div>
-      <button class="pill-sm ${followed(a) ? 'on' : ''}" data-mute="${a.id}">${followed(a) ? '✓ Following' : 'Follow'}</button></div>`).join('')}</section>`).join('')}
+    ${insts.map(([i, l]) => `<section class="lib-topic"><h2>${esc(i)}</h2>${l.map(a => row(a, false)).join('')}</section>`).join('')}
+    ${off.length ? `<section class="lib-topic"><h2>Not following</h2>${off.map(a => row(a, true)).join('')}</section>` : ''}
     <p class="quiet">To add someone, add a line to <code>data/authors.json</code> (or ask Claude), and the next nightly run picks them up.</p>
   </div>`;
 }
