@@ -1,0 +1,1336 @@
+{
+ "note": "The research directions that a new browser starts with, and suggested reading-list items. Each project and item is added to your personal lists once (the site remembers which), so you can delete them on the site and they won't come back. Add new suggestions here and they appear on the next visit.",
+ "projects": [
+  {
+   "id": "scaling",
+   "title": "Scaling laws",
+   "blurb": "How test loss scales with model size, data and compute, and where power laws come from.",
+   "sections": [
+    "How the optimizer sets the one-pass exponent",
+    "Learning dynamics that create power laws",
+    "Token statistics and power laws (background)",
+    "Cagnetta's derivation",
+    "Masked diffusion: data statistics and unmasking order"
+   ],
+   "items": [
+    {
+     "id": "arxiv:2405.15074",
+     "kind": "paper",
+     "section": "How the optimizer sets the one-pass exponent",
+     "title": "4+3 Phases of Compute-Optimal Neural Scaling Laws",
+     "authors": "Elliot Paquette, Courtney Paquette, Lechao Xiao, Jeffrey Pennington",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2405.15074",
+     "note": "One-pass SGD on power-law random features; phase diagram of which error term dominates. Closest analogue to the fitting error vs finite context split."
+    },
+    {
+     "id": "arxiv:2402.01092",
+     "kind": "paper",
+     "section": "How the optimizer sets the one-pass exponent",
+     "title": "A Dynamical Model of Neural Scaling Laws",
+     "authors": "Blake Bordelon, Alexander Atanasov, Cengiz Pehlevan",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2402.01092",
+     "note": "Time and data exponents in one solvable model, and where they separate."
+    },
+    {
+     "id": "arxiv:2406.08466",
+     "kind": "paper",
+     "section": "How the optimizer sets the one-pass exponent",
+     "title": "Scaling Laws in Linear Regression: Compute, Parameters, and Data",
+     "authors": "Licong Lin, Jingfeng Wu, Sham M. Kakade, Peter L. Bartlett et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2406.08466",
+     "note": "One-pass SGD in linear regression, with sharp rates for compute, parameters and data."
+    },
+    {
+     "id": "arxiv:2506.08415",
+     "kind": "paper",
+     "section": "How the optimizer sets the one-pass exponent",
+     "title": "Improved Scaling Laws in Linear Regression via Data Reuse",
+     "authors": "Licong Lin, Jingfeng Wu, Peter L. Bartlett",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2506.08415",
+     "note": "One pass vs multiple passes, directly: the TinyStories vs FineWeb difference."
+    },
+    {
+     "id": "arxiv:2505.19227",
+     "kind": "paper",
+     "section": "How the optimizer sets the one-pass exponent",
+     "title": "Scaling Laws for Gradient Descent and Sign Descent for Linear Bigram Models under Zipf’s Law",
+     "authors": "Frederik Künstner, Francis Bach",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.19227",
+     "note": "Next-token (bigram) prediction under Zipf; the exponent depends on the optimizer (Adam ≈ sign descent). A model of the first fitting-error term."
+    },
+    {
+     "id": "arxiv:2409.17858",
+     "kind": "paper",
+     "section": "Learning dynamics that create power laws",
+     "title": "How Feature Learning Can Improve Neural Scaling Laws",
+     "authors": "Blake Bordelon, Alexander Atanasov, Cengiz Pehlevan",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2409.17858",
+     "note": "Online training with source and capacity exponents; when feature learning changes the exponent."
+    },
+    {
+     "id": "arxiv:2504.19983",
+     "kind": "paper",
+     "section": "Learning dynamics that create power laws",
+     "title": "Emergence and scaling laws in SGD learning of shallow neural networks",
+     "authors": "Yunwei Ren, Eshaan Nichani, Denny C.-Y. Wu, Jason D. Lee",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2504.19983",
+     "note": "A smooth power law from many sharp emergences in online SGD."
+    },
+    {
+     "id": "arxiv:2410.09005",
+     "kind": "paper",
+     "section": "Learning dynamics that create power laws",
+     "title": "Analyzing Neural Scaling Laws in Two-Layer Networks with Power-Law Data Spectra",
+     "authors": "Roman Worschech, Bernd Rosenow",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2410.09005",
+     "note": "Online learning in two-layer networks with power-law data spectra (Rosenow, Simons PI)."
+    },
+    {
+     "id": "arxiv:2410.19637",
+     "kind": "paper",
+     "section": "Learning dynamics that create power laws",
+     "title": "A distributional simplicity bias in the learning dynamics of transformers",
+     "authors": "Riccardo Rende, Federica Gerace, Alessandro Laio, Sebastian Goldt",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2410.19637",
+     "note": "Transformers learn interactions of increasing order one after another: a dynamical version of the growing horizon."
+    },
+    {
+     "id": "arxiv:2303.13506",
+     "kind": "paper",
+     "section": "Token statistics and power laws (background)",
+     "title": "The Quantization Model of Neural Scaling",
+     "authors": "Eric J. Michaud, Ziming Liu, Uzay Girit, Max Tegmark",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2303.13506",
+     "note": "Quanta learned in order of frequency give a power law."
+    },
+    {
+     "id": "arxiv:2310.02984",
+     "kind": "paper",
+     "section": "Token statistics and power laws (background)",
+     "title": "Scaling Laws for Associative Memories",
+     "authors": "Vivien Cabannes, Elvis Dohmatob, Alberto Bietti",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2310.02984",
+     "note": "Zipf statistics plus an explicit optimization analysis for associative memories."
+    },
+    {
+     "id": "arxiv:2102.04074",
+     "kind": "paper",
+     "section": "Token statistics and power laws (background)",
+     "title": "Learning Curve Theory",
+     "authors": "Marcus Hütter",
+     "year": 2021,
+     "url": "https://arxiv.org/abs/2102.04074",
+     "note": "Short; the cleanest version of the Zipf → power law argument."
+    },
+    {
+     "id": "arxiv:2406.00048",
+     "kind": "paper",
+     "section": "Cagnetta's derivation",
+     "title": "Towards a theory of how the structure of language is acquired by deep neural networks",
+     "authors": "Francesco Cagnetta, Matthieu Wyart",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2406.00048",
+     "note": "Closest to the 2026 paper: correlations become detectable when |C(t)| exceeds P^(-1/2), giving the horizon t*(P). Read first."
+    },
+    {
+     "id": "arxiv:2602.07488",
+     "kind": "paper",
+     "section": "Cagnetta's derivation",
+     "title": "Deriving Neural Scaling Laws from the statistics of natural language",
+     "authors": "Francesco Cagnetta, Allan Raventós, Surya Ganguli, Matthieu Wyart",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.07488",
+     "note": "The paper itself: adds the conditional-entropy decay to get the exponent γ/2β."
+    },
+    {
+     "id": "arxiv:2505.07070",
+     "kind": "paper",
+     "section": "Cagnetta's derivation",
+     "title": "Scaling laws and representation learning in simple hierarchical languages: Transformers versus convolutional architectures",
+     "authors": "Francesco Cagnetta, Alessandro Favero, Antonio Sclocchi, Matthieu Wyart",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.07070",
+     "note": "The architecture changes the exponent: a case where the fitting part matters."
+    },
+    {
+     "id": "arxiv:2611.18089",
+     "kind": "paper",
+     "section": "Cagnetta's derivation",
+     "title": "Deep Latents, Long Memory: Latent persistence explains temporal correlations in transformer activations",
+     "authors": "Francesco Cagnetta, Santiago Acevedo",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2611.18089",
+     "note": "A possible origin of the slow correlation decay (β)."
+    },
+    {
+     "id": "arxiv:2307.02129",
+     "kind": "paper",
+     "section": "Cagnetta's derivation",
+     "title": "How Deep Neural Networks Learn Compositional Data: The Random Hierarchy Model",
+     "authors": "Francesco Cagnetta, Leonardo Petrini, Umberto Maria Tomasini, Alessandro Favero et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2307.02129",
+     "note": "The Random Hierarchy Model: sample complexity from correlation detection, fully solvable."
+    },
+    {
+     "id": "arxiv:2502.06768",
+     "kind": "paper",
+     "section": "Masked diffusion: data statistics and unmasking order",
+     "title": "Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions",
+     "authors": "Jaeyeon Kim, Kulin Shah, Vasilis Kontonis, Sham M. Kakade et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.06768",
+     "note": "Sitan Chen's group: MDMs train on hard any-order subproblems; adaptive unmasking order at inference."
+    },
+    {
+     "id": "arxiv:2502.12089",
+     "kind": "paper",
+     "section": "Masked diffusion: data statistics and unmasking order",
+     "title": "How compositional generalization and creativity improve as diffusion models are trained",
+     "authors": "Alessandro Favero, Antonio Sclocchi, Francesco Cagnetta, Pascal Frossard et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2502.12089",
+     "note": "Diffusion on hierarchical data: coherence scale grows with training data, same correlation-detection idea."
+    },
+    {
+     "id": "arxiv:2511.04647",
+     "kind": "paper",
+     "section": "Masked diffusion: data statistics and unmasking order",
+     "title": "Optimal Inference Schedules for Masked Diffusion Models",
+     "authors": "Sitan Chen, Kevin Cong, Jerry Zheng Li",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2511.04647",
+     "note": "Optimal inference schedules for MDMs (Sitan Chen): how many tokens to unmask per step."
+    },
+    {
+     "id": "arxiv:2505.21400",
+     "kind": "paper",
+     "section": "Masked diffusion: data statistics and unmasking order",
+     "title": "Breaking AR’s Sampling Bottleneck: Provable Acceleration via Diffusion Language Models",
+     "authors": "Gen Li, Changxiao Cai",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.21400",
+     "note": "Sampling error bounded by mutual information between tokens: links data statistics to how many tokens to unmask at once."
+    },
+    {
+     "id": "arxiv:2506.19037",
+     "kind": "paper",
+     "section": "Masked diffusion: data statistics and unmasking order",
+     "title": "Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models",
+     "authors": "Omer Luxembourg, Haim Henri Permuter, Eliya Nachmani",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2506.19037",
+     "note": "Unmask non-adjacent tokens together because dependence decays with distance: closest to using β at inference."
+    },
+    {
+     "id": "arxiv:2605.13026",
+     "kind": "paper",
+     "section": "Masked diffusion: data statistics and unmasking order",
+     "title": "Understanding and Accelerating the Training of Masked Diffusion Language Models",
+     "authors": "Chunsan Hong, Sanghyun Lee, Chieh-Hsin Lai, Satoshi Hayakawa et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2605.13026",
+     "note": "Predictive information concentrated in nearby tokens slows MDM training (cited in your report)."
+    }
+   ]
+  },
+  {
+   "id": "features",
+   "title": "Feature learning in two-layer neural networks",
+   "blurb": "When and how two-layer networks learn features beyond the kernel regime.",
+   "sections": [
+    "Phase retrieval",
+    "Single-index models",
+    "Multi-index models and neural network dynamics",
+    "Gradient methods on phase retrieval (suggested additions)",
+    "Symmetry and feature learning (TDLT project)"
+   ],
+   "items": [
+    {
+     "id": "arxiv:1708.05932",
+     "kind": "paper",
+     "section": "Phase retrieval",
+     "title": "Fundamental Limits of Weak Recovery with Applications to Phase Retrieval",
+     "authors": "Marco Mondelli, Andrea Montanari",
+     "year": 2018,
+     "url": "https://arxiv.org/abs/1708.05932"
+    },
+    {
+     "id": "arxiv:1708.03395",
+     "kind": "paper",
+     "section": "Phase retrieval",
+     "title": "Optimal Errors and Phase Transitions in High-Dimensional Generalized Linear Models",
+     "authors": "Jean Barbier, Florent Krzakala, Nicolas Macris, Léo Miolane, Lenka Zdeborová",
+     "year": 2019,
+     "url": "https://arxiv.org/abs/1708.03395"
+    },
+    {
+     "id": "arxiv:1702.06435",
+     "kind": "paper",
+     "section": "Phase retrieval",
+     "title": "Phase Transitions of Spectral Initialization for High-Dimensional Nonconvex Estimation",
+     "authors": "Yue M. Lu, Gen Li",
+     "year": 2019,
+     "url": "https://arxiv.org/abs/1702.06435"
+    },
+    {
+     "id": "arxiv:2006.05228",
+     "kind": "paper",
+     "section": "Phase retrieval",
+     "title": "Phase retrieval in high dimensions: Statistical and computational phase transitions",
+     "authors": "Antoine Maillard, Bruno Loureiro, Florent Krzakala, Lenka Zdeborová",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/2006.05228"
+    },
+    {
+     "id": "arxiv:2302.14112",
+     "kind": "paper",
+     "section": "Phase retrieval",
+     "title": "Injectivity of ReLU networks: Perspectives from statistical physics",
+     "authors": "Antoine Maillard, Afonso S. Bandeira, David Belius, Ivan Dokmanić et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2302.14112",
+     "note": "Recovering a signal from ReLU measurements: when the map is injective, with replica methods."
+    },
+    {
+     "id": "arxiv:2003.10409",
+     "kind": "paper",
+     "section": "Single-index models",
+     "title": "Online stochastic gradient descent on non-convex losses from high-dimensional inference",
+     "authors": "Gerard Ben Arous, Reza Gheissari, Aukosh Jagannath",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/2003.10409"
+    },
+    {
+     "id": "arxiv:2403.05529",
+     "kind": "paper",
+     "section": "Single-index models",
+     "title": "Computational-Statistical Gaps in Gaussian Single-Index Models",
+     "authors": "Alex Damian, Loucas Pillaud-Vivien, Jason D. Lee, Joan Bruna",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2403.05529"
+    },
+    {
+     "id": "arxiv:2506.09887",
+     "kind": "paper",
+     "section": "Single-index models",
+     "title": "Learning single-index models via harmonic decomposition",
+     "authors": "Nirmit Joshi, Hugo Koubbi, Theodor Misiakiewicz, Nathan Srebro",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2506.09887"
+    },
+    {
+     "id": "arxiv:1312.6120",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Exact solutions to the nonlinear dynamics of learning in deep linear neural networks",
+     "authors": "Andrew Saxe, James L. McClelland, Surya Ganguli",
+     "year": 2013,
+     "url": "https://arxiv.org/abs/1312.6120",
+     "note": "Saddle-to-saddle learning in deep linear networks: the classic exact solution."
+    },
+    {
+     "id": "arxiv:2506.05500",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "The Generative Leap: Sharp Sample Complexity for Efficiently Learning Gaussian Multi-Index Models",
+     "authors": "Alex Damian, Jason D. Lee, Joan Bruna",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2506.05500"
+    },
+    {
+     "id": "arxiv:2302.11055",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "SGD learning on neural networks: leap complexity and saddle-to-saddle dynamics",
+     "authors": "Emmanuel Abbe, Enric Boix-Adserà, Theodor Misiakiewicz",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2302.11055"
+    },
+    {
+     "id": "arxiv:2602.09959",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Statistical-Computational Trade-offs in Learning Multi-Index Models via Harmonic Analysis",
+     "authors": "Hugo Latourelle-Vigeant, Theodor Misiakiewicz",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.09959"
+    },
+    {
+     "id": "arxiv:2506.06489",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Alternating Gradient Flows: A Theory of Feature Learning in Two-layer Neural Networks",
+     "authors": "Daniel Kunin, Giovanni Luca Marchetti, Feng Chen, Dhruva Karkada et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2506.06489"
+    },
+    {
+     "id": "arxiv:2610.25652",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "A \"feature ODE\" describing the learning behavior of shallow MLPs on simple functions",
+     "authors": "Joseph Turnbull, Berkan Ottlik, Jamie Simon",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2610.25652"
+    },
+    {
+     "id": "arxiv:2606.28573",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Replica Symmetry Breaking and Algorithmic Thresholds in Empirical Risk Minimization under Multi-Index Model",
+     "authors": "Andrea Montanari, Kangjie Zhou",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2606.28573"
+    },
+    {
+     "id": "arxiv:2502.21269",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Dynamical Decoupling of Generalization and Overfitting in Large Two-Layer Networks",
+     "authors": "Andrea Montanari, Pierfrancesco Urbani",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.21269"
+    },
+    {
+     "id": "arxiv:2610.23779",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Mesoscopic learning dynamics of extensive-width neural networks",
+     "authors": "Shu Zhou, Jean Barbier, Sebastian Goldt",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2610.23779"
+    },
+    {
+     "id": "arxiv:1906.08632",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Dynamics of stochastic gradient descent for two-layer neural networks in the teacher-student setup",
+     "authors": "Sebastian Goldt, Madhu S. Advani, Andrew M. Saxe, Florent Krzakala et al.",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/1906.08632"
+    },
+    {
+     "id": "arxiv:2405.15480",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Fundamental computational limits of weak learnability in high-dimensional multi-index models",
+     "authors": "Emanuele Troiani, Yatin Dandi, Leonardo Defilippis, Lenka Zdeborová et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2405.15480"
+    },
+    {
+     "id": "arxiv:2502.00901",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "Fundamental limits of learning in sequence multi-index models and deep attention networks: High-dimensional asymptotics and sharp thresholds",
+     "authors": "Emanuele Troiani, Hugo Cui, Yatin Dandi, Florent Krzakala et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.00901"
+    },
+    {
+     "id": "arxiv:2505.17958",
+     "kind": "paper",
+     "section": "Multi-index models and neural network dynamics",
+     "title": "The Nuclear Route: Sharp Asymptotics of ERM in Overparameterized Quadratic Networks",
+     "authors": "Vittorio Erba, Emanuele Troiani, Lenka Zdeborová, Florent Krzakala",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.17958"
+    },
+    {
+     "id": "arxiv:2006.06997",
+     "kind": "paper",
+     "section": "Gradient methods on phase retrieval (suggested additions)",
+     "title": "Complex Dynamics in Simple Neural Networks: Understanding Gradient Flow in Phase Retrieval",
+     "authors": "Stefano Sarao Mannelli, Giulio Biroli, Chiara Cammarota, Florent Krząkała et al.",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/2006.06997",
+     "note": "Gradient flow on phase retrieval: the threshold sample ratio where GD succeeds, and why it is above the information-theoretic one."
+    },
+    {
+     "id": "arxiv:2103.04902",
+     "kind": "paper",
+     "section": "Gradient methods on phase retrieval (suggested additions)",
+     "title": "Stochasticity helps to navigate rough landscapes: comparing gradient-descent-based algorithms in the phase retrieval problem",
+     "authors": "Francesca Mignacco, Pierfrancesco Urbani, Lenka Zdeborová",
+     "year": 2021,
+     "url": "https://arxiv.org/abs/2103.04902",
+     "note": "GD vs SGD vs persistent-SGD on phase retrieval with DMFT: noise helps to avoid bad minima."
+    },
+    {
+     "id": "arxiv:1803.07726",
+     "kind": "paper",
+     "section": "Gradient methods on phase retrieval (suggested additions)",
+     "title": "Gradient descent with random initialization: fast global convergence for nonconvex phase retrieval",
+     "authors": "Yuxin Chen, Yuejie Chi, Jianqing Fan, Cong Ma",
+     "year": 2019,
+     "url": "https://arxiv.org/abs/1803.07726",
+     "note": "Vanilla GD from random initialization solves phase retrieval with near-optimal samples: the escape from the equator in two stages."
+    },
+    {
+     "id": "arxiv:2402.03220",
+     "kind": "paper",
+     "section": "Gradient methods on phase retrieval (suggested additions)",
+     "title": "The Benefits of Reusing Batches for Gradient Descent in Two-Layer Networks: Breaking the Curse of Information and Leap Exponents",
+     "authors": "Yatin Dandi, Emanuele Troiani, Luca Arnaboldi, Luca Pesce et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2402.03220",
+     "note": "Reusing batches lets GD beat the information exponent; for phase retrieval this is the path from n ≈ d log d to n ≈ d."
+    },
+    {
+     "id": "arxiv:2406.01581",
+     "kind": "paper",
+     "section": "Gradient methods on phase retrieval (suggested additions)",
+     "title": "Neural network learns low-dimensional polynomials with SGD near the information-theoretic limit",
+     "authors": "Jason D. Lee, Kazusato Oko, Taiji Suzuki, Denny C.-Y. Wu",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2406.01581",
+     "note": "SGD with reused data reaches the generative-exponent sample complexity."
+    },
+    {
+     "id": "arxiv:2311.03794",
+     "kind": "paper",
+     "section": "Gradient methods on phase retrieval (suggested additions)",
+     "title": "On the Impact of Overparameterization on the Training of a Shallow Neural Network in High Dimensions",
+     "authors": "Simon Martin, Francis Bach, Giulio Biroli",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2311.03794",
+     "note": "Gradient flow of an overparameterized network with quadratic activation on a phase-retrieval-like target."
+    },
+    {
+     "id": "arxiv:2102.13219",
+     "kind": "paper",
+     "section": "Symmetry and feature learning (TDLT project)",
+     "title": "Learning with invariances in random features and kernel models",
+     "authors": "Song Mei, Theodor Misiakiewicz, Andrea Montanari",
+     "year": 2021,
+     "url": "https://arxiv.org/abs/2102.13219",
+     "note": "Invariant kernels gain d^α samples; the baseline for your report."
+    },
+    {
+     "id": "arxiv:2610.08420",
+     "kind": "paper",
+     "section": "Symmetry and feature learning (TDLT project)",
+     "title": "Symmetry-Aware Feature Learning: A Polynomial Separation for Multi-Index Models",
+     "authors": "Jivan Waber, Vanessa Piccolo, Yatin Dandi, Florent Krząkała",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2610.08420",
+     "note": "Tied vs untied networks on cyclic multi-index targets."
+    },
+    {
+     "id": "arxiv:2610.30118",
+     "kind": "paper",
+     "section": "Symmetry and feature learning (TDLT project)",
+     "title": "The role of locality and weight sharing in convolutional neural networks",
+     "authors": "Francesco Mori, Melanie Weber",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2610.30118",
+     "note": "Weight sharing vs locally connected students with online SGD."
+    }
+   ]
+  },
+  {
+   "id": "unsup",
+   "title": "Data structure and feature learning in unsupervised learning",
+   "blurb": "How the structure of the data shapes what unsupervised and generative models learn.",
+   "sections": [
+    "Learning from higher-order statistics (Goldt)",
+    "Self-supervised and representation learning",
+    "Learning curves from data statistics (Jamie Simon)",
+    "Hierarchical data: the Random Hierarchy Model",
+    "Diffusion models: data structure, memorization and generalization",
+    "Suggested additions"
+   ],
+   "items": [
+    {
+     "id": "arxiv:1909.11500",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "Modeling the Influence of Data Structure on Learning in Neural Networks: The Hidden Manifold Model",
+     "authors": "Sebastian Goldt, Marc Mézard, Florent Krząkała, Lenka Zdeborová",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/1909.11500"
+    },
+    {
+     "id": "arxiv:2006.14709",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "The Gaussian equivalence of generative models for learning with shallow neural networks",
+     "authors": "Sebastian Goldt, Bruno Loureiro, Galen Reeves, Florent Krząkała et al.",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/2006.14709"
+    },
+    {
+     "id": "arxiv:2202.00565",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "Data-driven emergence of convolutional structure in neural networks",
+     "authors": "Alessandro Ingrosso, Sebastian Goldt",
+     "year": 2022,
+     "url": "https://arxiv.org/abs/2202.00565"
+    },
+    {
+     "id": "arxiv:2211.11567",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "Neural networks trained with SGD learn distributions of increasing complexity",
+     "authors": "Maria Refinetti, Alessandro Ingrosso, Sebastian Goldt",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2211.11567",
+     "note": "Networks learn the low-order statistics of the inputs first, then the higher-order ones."
+    },
+    {
+     "id": "arxiv:2312.14922",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "Learning from higher-order statistics, efficiently: hypothesis tests, random features, and neural networks",
+     "authors": "Eszter Székely, Lorenzo Bardone, Federica Gerace, Sebastian Goldt",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2312.14922"
+    },
+    {
+     "id": "arxiv:2404.08602",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "Sliding down the stairs: how correlated latent variables accelerate learning with neural networks",
+     "authors": "Lorenzo Bardone, Sebastian Goldt",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2404.08602"
+    },
+    {
+     "id": "arxiv:2503.23896",
+     "kind": "paper",
+     "section": "Learning from higher-order statistics (Goldt)",
+     "title": "Feature learning from non-Gaussian inputs: the case of Independent Component Analysis in high dimensions",
+     "authors": "Fabiola Ricci, Lorenzo Bardone, Sebastian Goldt",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2503.23896"
+    },
+    {
+     "id": "arxiv:2201.02115",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "The dynamics of representation learning in shallow, non-linear autoencoders",
+     "authors": "Maria Refinetti, Sebastian Goldt",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2201.02115"
+    },
+    {
+     "id": "arxiv:2303.15438",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "On the Stepwise Nature of Self-Supervised Learning",
+     "authors": "James B. Simon, Maksis Knutins, Liu Ziyin, Daniel Geisz et al.",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2303.15438",
+     "note": "Jamie Simon: self-supervised learning picks up eigendirections one at a time."
+    },
+    {
+     "id": "arxiv:2502.09863",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "Closed-Form Training Dynamics Reveal Learned Features and Linear Structure in Word2Vec-like Models",
+     "authors": "Dhruva Karkada, James B. Simon, Yasaman Bahri, Michael Robert DeWeese",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.09863",
+     "note": "Jamie Simon: word2vec-like models solved in closed form."
+    },
+    {
+     "id": "arxiv:2304.07235",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "Mapping of attention mechanisms to a generalized Potts model",
+     "authors": "Riccardo Rende, Federica Gerace, Alessandro Laio, Sebastian Goldt",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2304.07235",
+     "note": "Masked language modelling with factored attention, mapped to a Potts model."
+    },
+    {
+     "id": "arxiv:2410.19637",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "A distributional simplicity bias in the learning dynamics of transformers",
+     "authors": "Riccardo Rende, Federica Gerace, Alessandro Laio, Sebastian Goldt",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2410.19637"
+    },
+    {
+     "id": "arxiv:2602.15029",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "Symmetry in language statistics shapes the geometry of model representations",
+     "authors": "Dhruva Karkada, Daniel J. Korchinski, Andres Nava, Matthieu Wyart et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.15029"
+    },
+    {
+     "id": "arxiv:2605.23821",
+     "kind": "paper",
+     "section": "Self-supervised and representation learning",
+     "title": "Hierarchical Concept Geometry in Language Models Emerges from Word Co-occurrence",
+     "authors": "Andres Nava, Matthieu Wyart",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2605.23821"
+    },
+    {
+     "id": "arxiv:2307.02129",
+     "kind": "paper",
+     "section": "Hierarchical data: the Random Hierarchy Model",
+     "title": "How Deep Neural Networks Learn Compositional Data: The Random Hierarchy Model",
+     "authors": "Francesco Cagnetta, Leonardo Petrini, Umberto Maria Tomasini, Alessandro Favero et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2307.02129",
+     "note": "The original RHM paper (also in the Scaling laws list)."
+    },
+    {
+     "id": "arxiv:2404.10727",
+     "kind": "paper",
+     "section": "Hierarchical data: the Random Hierarchy Model",
+     "title": "How Deep Networks Learn Sparse and Hierarchical Data: the Sparse Random Hierarchy Model",
+     "authors": "Umberto Tomasini, Matthieu Wyart",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2404.10727"
+    },
+    {
+     "id": "arxiv:2602.06065",
+     "kind": "paper",
+     "section": "Hierarchical data: the Random Hierarchy Model",
+     "title": "Deep networks learn to parse uniform-depth context-free languages from local statistics",
+     "authors": "Jack T. Parley, Francesco Cagnetta, Matthieu Wyart",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.06065"
+    },
+    {
+     "id": "arxiv:2606.28103",
+     "kind": "paper",
+     "section": "Hierarchical data: the Random Hierarchy Model",
+     "title": "Phase structure of the Random Language Model",
+     "authors": "Alessio Giorlandino, Eric DeGiuli, Sebastian Goldt",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2606.28103",
+     "note": "Goldt: a different generative model of language."
+    },
+    {
+     "id": "arxiv:2402.16991",
+     "kind": "paper",
+     "section": "Diffusion models: data structure, memorization and generalization",
+     "title": "A phase transition in diffusion models reveals the hierarchical nature of data",
+     "authors": "Antonio Sclocchi, Alessandro Favero, Matthieu Wyart",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2402.16991"
+    },
+    {
+     "id": "arxiv:2410.13770",
+     "kind": "paper",
+     "section": "Diffusion models: data structure, memorization and generalization",
+     "title": "Probing the latent hierarchical structure of data via diffusion models",
+     "authors": "Antonio Sclocchi, Alessandro Favero, Noam Itzhak Levi, Matthieu Wyart",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2410.13770"
+    },
+    {
+     "id": "arxiv:2505.16959",
+     "kind": "paper",
+     "section": "Diffusion models: data structure, memorization and generalization",
+     "title": "Bigger Isn't Always Memorizing: Early Stopping Overparameterized Diffusion Models",
+     "authors": "Alessandro Favero, Antonio Sclocchi, Matthieu Wyart",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2505.16959"
+    },
+    {
+     "id": "arxiv:2603.12901",
+     "kind": "paper",
+     "section": "Diffusion models: data structure, memorization and generalization",
+     "title": "A theory of learning data statistics in diffusion models, from easy to hard",
+     "authors": "Lorenzo Bardone, Claudia Merger, Sebastian Goldt",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2603.12901"
+    },
+    {
+     "id": "arxiv:2605.21402",
+     "kind": "paper",
+     "section": "Diffusion models: data structure, memorization and generalization",
+     "title": "Memorisation, convergence and generalisation in generative models",
+     "authors": "Antoine Maillard, Sebastian Goldt",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2605.21402"
+    },
+    {
+     "id": "arxiv:2606.14390",
+     "kind": "paper",
+     "section": "Diffusion models: data structure, memorization and generalization",
+     "title": "Local Coverage Governs Memorization in Diffusion Models",
+     "authors": "Claudia Merger, Sebastian Goldt",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2606.14390"
+    },
+    {
+     "id": "arxiv:2402.18491",
+     "kind": "paper",
+     "section": "Suggested additions",
+     "title": "Dynamical regimes of diffusion models",
+     "authors": "Giulio Biroli, Tony Bonnaire, Valentin De Bortoli, Marc Mézard",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2402.18491",
+     "note": "Biroli and Mézard: the speciation and collapse times of diffusion, from the data's statistics."
+    },
+    {
+     "id": "arxiv:2310.02557",
+     "kind": "paper",
+     "section": "Suggested additions",
+     "title": "Generalization in diffusion models arises from geometry-adaptive harmonic representations",
+     "authors": "Zahra Kadkhodaie, Florentin Guth, Eero P. Simoncelli, Stéphane Mallat",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2310.02557",
+     "note": "What a trained denoiser actually learns: adaptive harmonic bases."
+    },
+    {
+     "id": "arxiv:2412.20292",
+     "kind": "paper",
+     "section": "Suggested additions",
+     "title": "An analytic theory of creativity in convolutional diffusion models",
+     "authors": "Mason Kamb, Surya Ganguli",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2412.20292",
+     "note": "Locality and equivariance explain how convolutional diffusion models create new images."
+    },
+    {
+     "id": "arxiv:2310.03575",
+     "kind": "paper",
+     "section": "Suggested additions",
+     "title": "Analysis of learning a flow-based generative model from limited sample complexity",
+     "authors": "Hugo Cui, Florent Krząkała, Eric Vanden‐Eijnden, Lenka Zdeborová",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2310.03575",
+     "note": "An exactly solvable flow-based generative model trained on Gaussian mixtures."
+    },
+    {
+     "id": "arxiv:2408.15138",
+     "kind": "paper",
+     "section": "Suggested additions",
+     "title": "How transformers learn structured data: insights from hierarchical filtering",
+     "authors": "Jérôme Garnier-Brun, Marc Mézard, Emanuele Moscato, Luca Saglietti",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2408.15138",
+     "note": "Hierarchical data like the RHM, studied with transformers and belief propagation."
+    },
+    {
+     "id": "arxiv:2404.18444",
+     "kind": "paper",
+     "section": "Suggested additions",
+     "title": "U-Nets as Belief Propagation: Efficient Classification, Denoising, and Diffusion in Generative Hierarchical Models",
+     "authors": "Song Mei",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2404.18444",
+     "note": "Song Mei: U-Nets can implement belief propagation on tree-structured data."
+    },
+    {
+     "id": "arxiv:2110.03922",
+     "kind": "paper",
+     "section": "Learning curves from data statistics (Jamie Simon)",
+     "title": "The Eigenlearning Framework: A Conservation Law Perspective on Kernel Regression and Wide Neural Networks",
+     "authors": "James B. Simon, Madeline Dickens, Dhruva Karkada, Michael R. DeWeese",
+     "year": 2021,
+     "url": "https://arxiv.org/abs/2110.03922"
+    },
+    {
+     "id": "arxiv:2510.14878",
+     "kind": "paper",
+     "section": "Learning curves from data statistics (Jamie Simon)",
+     "title": "Predicting kernel regression learning curves from only raw data statistics",
+     "authors": "Dhruva Karkada, Joseph Turnbull, Yuxi Liu, James B. Simon",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2510.14878"
+    }
+   ]
+  },
+  {
+   "id": "interp",
+   "title": "Interpretability and refusal",
+   "blurb": "How refusal works inside a model, why safety training is easy to remove, and how to make open-weight models resist harmful fine-tuning.",
+   "sections": [
+    "How refusal works and why it is fragile",
+    "Defenses against harmful fine-tuning",
+    "Attacks and evaluations of safeguards",
+    "Data filtering, safety pretraining and attribution",
+    "Unlearning",
+    "Crucial additions (suggested)"
+   ],
+   "items": [
+    {
+     "id": "arxiv:2602.02132",
+     "kind": "paper",
+     "section": "How refusal works and why it is fragile",
+     "title": "There Is More to Refusal in Large Language Models than a Single Direction",
+     "authors": "Faaiz Joad, Majd Hawasly, Sabri Boughorbel, Nadir Durrani et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.02132"
+    },
+    {
+     "id": "arxiv:2502.17420",
+     "kind": "paper",
+     "section": "How refusal works and why it is fragile",
+     "title": "The Geometry of Refusal in Large Language Models: Concept Cones and Representational Independence",
+     "authors": "Tom Wollschläger, Jannes Elstner, Simon Geisler, Vincent Cohen-Addad et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.17420"
+    },
+    {
+     "id": "arxiv:2604.09544",
+     "kind": "paper",
+     "section": "How refusal works and why it is fragile",
+     "title": "Large Language Models Generate Harmful Responses Using a Distinct Mechanism, Shared Across Harm Types",
+     "authors": "Hadas Orgad, Boyi Wei, Kaden Zheng, Martin P. Wattenberg et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2604.09544"
+    },
+    {
+     "id": "arxiv:2406.05946",
+     "kind": "paper",
+     "section": "How refusal works and why it is fragile",
+     "title": "Safety Alignment Should Be Made More Than Just a Few Tokens Deep",
+     "authors": "Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2406.05946"
+    },
+    {
+     "id": "arxiv:2408.00761",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Tamper-Resistant Safeguards for Open-Weight LLMs",
+     "authors": "Rishub Tamirisa, Bhrugu Bharathi, Long Phan, Andy Zhou et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2408.00761",
+     "note": "TAR: the reference tamper-resistance method."
+    },
+    {
+     "id": "arxiv:2405.14577",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Representation Noising: A Defence Mechanism Against Harmful Finetuning",
+     "authors": "Domenic Rosati, Jan Wehner, Kai Williams, Łukasz Bartoszcze et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2405.14577"
+    },
+    {
+     "id": "arxiv:2402.01109",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Vaccine: Perturbation-aware Alignment for Large Language Models against Harmful Fine-tuning Attack",
+     "authors": "Tiansheng Huang, Sihao Hu, Ling Liu",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2402.01109"
+    },
+    {
+     "id": "arxiv:2410.09760",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Targeted Vaccine: Safety Alignment for Large Language Models Against Harmful Fine-Tuning via Layer-Wise Perturbation",
+     "authors": "Guozhi Liu, Weiwei Lin, Qi Mu, Tiansheng Huang et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2410.09760"
+    },
+    {
+     "id": "arxiv:2409.01586",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Booster: Tackling Harmful Fine-tuning for Large Language Models via Attenuating Harmful Perturbation",
+     "authors": "Tiansheng Huang, Sihao Hu, Fatih İlhan, Selim Furkan Tekin et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2409.01586"
+    },
+    {
+     "id": "arxiv:2603.00498",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Antibody: Strengthening Defense Against Harmful Fine-Tuning for Large Language Models via Attenuating Harmful Gradient Influence",
+     "authors": "Quoc Minh Nguyen, Trung Le, Jing Wu, Anh Tuan Bui et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2603.00498"
+    },
+    {
+     "id": "arxiv:2505.16559",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "CTRAP: Embedding Collapse Trap to Safeguard Large Language Models from Harmful Fine-Tuning",
+     "authors": "Biao Yi, Tiansheng Huang, Baolei Zhang, Tong Li et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2505.16559"
+    },
+    {
+     "id": "arxiv:2509.08000",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "AntiDote: Bi-level Adversarial Training for Tamper-Resistant LLMs",
+     "authors": "Debdeep Sanyal, Manodeep Ray, Murari Mandal",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2509.08000"
+    },
+    {
+     "id": "arxiv:2211.14946",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Self-Destructing Models: Increasing the Costs of Harmful Dual Uses of Foundation Models",
+     "authors": "Peter Henderson, Eric Mitchell, Christopher D. Manning, Dan Jurafsky et al.",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2211.14946"
+    },
+    {
+     "id": "arxiv:2505.12186",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Self-Destructive Language Model",
+     "authors": "Yuhui Wang, Rongyi Zhu, Ting Wang",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2505.12186"
+    },
+    {
+     "id": "arxiv:2506.15606",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "LoX: Low-Rank Extrapolation Robustifies LLM Safety Against Fine-tuning",
+     "authors": "Gabriel Perin, Runjin Chen, Xuxi Chen, Nina S. T. Hirata et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2506.15606"
+    },
+    {
+     "id": "arxiv:2406.04313",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Improving Alignment and Robustness with Circuit Breakers",
+     "authors": "Andy Zou, Long Phan, Justin Wang, Derek Duenas et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2406.04313"
+    },
+    {
+     "id": "arxiv:2409.20089",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Robust LLM safeguarding via refusal feature adversarial training",
+     "authors": "Lei Yu, Virginie Do, Karen Hambardzumyan, Nicola Cancedda",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2409.20089"
+    },
+    {
+     "id": "arxiv:2509.15202",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilistically Ablating Refusal Direction",
+     "authors": "Yuanbo Xie, Yingjie Zhang, Tianyun Liu, Duohe Ma et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2509.15202"
+    },
+    {
+     "id": "arxiv:2611.06553",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Addition by Subtraction: Toward Mitigating Fragile Safety Alignment in Large Language Models",
+     "authors": "Hamid Dashtbani, Alexandra Dmitrienko",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2611.06553"
+    },
+    {
+     "id": "arxiv:2602.16977",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "Fail-Closed Alignment for Large Language Models",
+     "authors": "Zachary Coalson, Sanghyun Hong",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.16977"
+    },
+    {
+     "id": "arxiv:2505.16947",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "MixAT: Combining Continuous and Discrete Adversarial Training for LLMs",
+     "authors": "Csaba Dékány, Stefan Balauca, Dimitar I. Dimitrov, Robin Staab et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.16947"
+    },
+    {
+     "id": "arxiv:2505.14667",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "SAFEPATH: Preventing Harmful Reasoning in Chain-of-Thought via Early Alignment",
+     "authors": "Wonje Jeung, Sangyeon Yoon, Minsuk Kahng, Albert No",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.14667"
+    },
+    {
+     "id": "acl:2025.coling-main.687",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "On Weaponization-Resistant Large Language Models with Prospect Theoretic Alignment",
+     "authors": "Zehua Cheng, Manying Zhang, Jiahao Sun, Wei Dai",
+     "year": 2025,
+     "url": "https://aclanthology.org/2025.coling-main.687/"
+    },
+    {
+     "id": "arxiv:2405.09673",
+     "kind": "paper",
+     "section": "Defenses against harmful fine-tuning",
+     "title": "LoRA Learns Less and Forgets Less",
+     "authors": "Dan Biderman, Jacob Portes, Jose Javier Gonzalez Ortiz, Mansheej Paul et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2405.09673",
+     "note": "Background: how LoRA fine-tuning changes (and forgets) less than full fine-tuning."
+    },
+    {
+     "id": "arxiv:2412.07097",
+     "kind": "paper",
+     "section": "Attacks and evaluations of safeguards",
+     "title": "On Evaluating the Durability of Safeguards for Open-Weight LLMs",
+     "authors": "Xiangyu Qi, Boyi Wei, Nicholas Carlini, Yangsibo Huang et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2412.07097"
+    },
+    {
+     "id": "arxiv:2605.26526",
+     "kind": "paper",
+     "section": "Attacks and evaluations of safeguards",
+     "title": "Open-Weight LLM Fine-Tuning Defenses are Susceptible to Simple Attacks",
+     "authors": "Kevin Kuo, Virginia Smith, Chhavi Yadav",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2605.26526"
+    },
+    {
+     "id": "arxiv:2602.18868",
+     "kind": "paper",
+     "section": "Attacks and evaluations of safeguards",
+     "title": "Limits of Convergence-Rate Control for Open-Weight Safety",
+     "authors": "Domenic Rosati, Xijie Zeng, Hong Huang, Sebastian Dionicio et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.18868"
+    },
+    {
+     "id": "arxiv:2508.03153",
+     "kind": "paper",
+     "section": "Attacks and evaluations of safeguards",
+     "title": "Estimating Worst-Case Frontier Risks of Open-Weight LLMs",
+     "authors": "Eric Wallace, Olivia Watkins, Miles Wang, Kai Chen et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2508.03153"
+    },
+    {
+     "id": "arxiv:1802.00420",
+     "kind": "paper",
+     "section": "Attacks and evaluations of safeguards",
+     "title": "Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples",
+     "authors": "Anish Athalye, Nicholas Carlini, David Wagner",
+     "year": 2018,
+     "url": "https://arxiv.org/abs/1802.00420",
+     "note": "The classic lesson from adversarial examples: defenses that only hide gradients get broken."
+    },
+    {
+     "id": "ssrn:5705186",
+     "kind": "paper",
+     "section": "Attacks and evaluations of safeguards",
+     "title": "Open Technical Problems in Open-Weight AI Model Risk Management",
+     "authors": "Stephen Casper, Kyle O'Brien, Shayne Longpre, Elizabeth Seger et al.",
+     "year": 2025,
+     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5705186"
+    },
+    {
+     "id": "arxiv:2508.06601",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs",
+     "authors": "Kyle H. O’Brien, Stephen Casper, Quentin G. Anthony, Tomek Korbak et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2508.06601",
+     "note": "Project page: deepignorance.ai"
+    },
+    {
+     "id": "arxiv:2504.16980",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Safety Pretraining: Toward the Next Generation of Safe AI",
+     "authors": "Pratyush Maini, Sachin Goyal, Dylan Sam, Alexander Robey et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2504.16980"
+    },
+    {
+     "id": "arxiv:2505.04741",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "When Bad Data Leads to Good Models",
+     "authors": "Kenneth Li, Yida Chen, Fernanda Bertini Viégas, Martin P. Wattenberg",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2505.04741"
+    },
+    {
+     "id": "arxiv:2601.21571",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Shaping capabilities with token-level data filtering",
+     "authors": "Neil Rathi, Alec Radford",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2601.21571"
+    },
+    {
+     "id": "arxiv:2512.05648",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Beyond Data Filtering: Knowledge Localization for Capability Removal in LLMs",
+     "authors": "Igor Shilov, Alex Cloud, Aryo Pradipta Gema, Jacob Goldman-Wetzler et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2512.05648"
+    },
+    {
+     "id": "arxiv:2602.09987",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Infusion: Shaping Model Behavior by Editing Training Data via Influence Functions",
+     "authors": "J Rosser, Robert Kirk, Edward Grefenstette, Jakob Foerster et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2602.09987"
+    },
+    {
+     "id": "arxiv:2604.08423",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Synthetic Data for any Differentiable Target",
+     "authors": "Tristan Thrush, Sung Min Park, Herman Brunborg, Luke Bailey et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2604.08423"
+    },
+    {
+     "id": "arxiv:2609.25518",
+     "kind": "paper",
+     "section": "Data filtering, safety pretraining and attribution",
+     "title": "Matryoshka attribution: Learning to attribute language model outputs to representations and weights",
+     "authors": "Aryaman Arora, Kirill Acharya, Nathan Hu, Yanzhe Zhang et al.",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2609.25518"
+    },
+    {
+     "id": "arxiv:2502.05374",
+     "kind": "paper",
+     "section": "Unlearning",
+     "title": "Towards LLM Unlearning Resilient to Relearning Attacks: A Sharpness-Aware Minimization Perspective and Beyond",
+     "authors": "Chongyu Fan, Jinghan Jia, Yihua Zhang, Anil Ramakrishna et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.05374"
+    },
+    {
+     "id": "arxiv:2506.06278",
+     "kind": "paper",
+     "section": "Unlearning",
+     "title": "Distillation Robustifies Unlearning",
+     "authors": "Bruce W. Lee, Addie Foote, Alex Infanger, Leni Shor et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2506.06278"
+    },
+    {
+     "id": "arxiv:1911.04933",
+     "kind": "paper",
+     "section": "Unlearning",
+     "title": "Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks",
+     "authors": "Aditya Golatkar, Alessandro Achille, Stefano Soatto",
+     "year": 2020,
+     "url": "https://arxiv.org/abs/1911.04933"
+    },
+    {
+     "id": "arxiv:2508.20773",
+     "kind": "paper",
+     "section": "Unlearning",
+     "title": "Unleashing Uncertainty: Efficient Machine Unlearning for Generative AI",
+     "authors": "Christoforos N. Spartalis, Theodoros Semertzidis, Petros Daras, Efstratios Gavves",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2508.20773"
+    },
+    {
+     "id": "neurips:2025-19e783",
+     "kind": "paper",
+     "section": "Unlearning",
+     "title": "Towards Resilient Safety-driven Unlearning for Diffusion Models against Downstream Fine-tuning",
+     "authors": "Boheng Li, Renjie Gu, Junjie Wang, Leyi Qi et al.",
+     "year": 2025,
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/19e783bab4baa3719db38160b79d3820-Abstract-Conference.html",
+     "note": "Diffusion models."
+    },
+    {
+     "id": "arxiv:2507.13598",
+     "kind": "paper",
+     "section": "Unlearning",
+     "title": "GIFT: Gradient-aware Immunization of diffusion models against malicious Fine-Tuning with safe concepts retention",
+     "authors": "Amro Abdalla, Ismail Shaheen, Dan DeGenaro, Rupayan Mallick et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2507.13598",
+     "note": "Diffusion models."
+    },
+    {
+     "id": "arxiv:2406.11717",
+     "kind": "paper",
+     "section": "Crucial additions (suggested)",
+     "title": "Refusal in Language Models Is Mediated by a Single Direction",
+     "authors": "Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2406.11717",
+     "note": "The refusal-direction paper: the starting point for the mechanistic side of this project."
+    },
+    {
+     "id": "arxiv:2310.03693",
+     "kind": "paper",
+     "section": "Crucial additions (suggested)",
+     "title": "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!",
+     "authors": "Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin‐Yu Chen et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2310.03693",
+     "note": "A few fine-tuning steps remove safety alignment: the attack that all the defenses above respond to."
+    },
+    {
+     "id": "arxiv:2402.05162",
+     "kind": "paper",
+     "section": "Crucial additions (suggested)",
+     "title": "Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications",
+     "authors": "Boyi Wei, Kaixuan Huang, Yangsibo Huang, Tinghao Xie et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2402.05162",
+     "note": "Safety-critical weights are sparse and low-rank: why safety is easy to remove."
+    },
+    {
+     "id": "arxiv:2403.03218",
+     "kind": "paper",
+     "section": "Crucial additions (suggested)",
+     "title": "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning",
+     "authors": "Nathaniel Li, Alexander Pan, Anjali Gopal, Summer Yue et al.",
+     "year": 2024,
+     "url": "https://arxiv.org/abs/2403.03218",
+     "note": "WMDP benchmark and the RMU unlearning method, used as the baseline in most tamper-resistance papers."
+    },
+    {
+     "id": "arxiv:2502.05209",
+     "kind": "paper",
+     "section": "Crucial additions (suggested)",
+     "title": "Model Tampering Attacks Enable More Rigorous Evaluations of LLM Capabilities",
+     "authors": "Zora Che, Stephen Casper, Robert Kirk, Anirudh Satheesh et al.",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2502.05209",
+     "note": "Tampering attacks as an evaluation tool for what a model can still do."
+    },
+    {
+     "id": "arxiv:2310.01405",
+     "kind": "paper",
+     "section": "Crucial additions (suggested)",
+     "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+     "authors": "Andy Zou, Long Phan, Sarah Chen, James Campbell et al.",
+     "year": 2023,
+     "url": "https://arxiv.org/abs/2310.01405",
+     "note": "Representation engineering: reading and steering concepts such as harmfulness with directions."
+    }
+   ]
+  }
+ ]
+}

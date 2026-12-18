@@ -1,0 +1,111 @@
+G='grad'; R='research'; I='intro'
+def lec(ids,spk,tp,lv=G): return [(i,spk,tp,lv) for i in ids]
+# 1 Les Houches 2022
+ser('les-houches-2022','Les Houches 2022 — Statistical Physics and Machine Learning','statphys','school',
+  lec(['lwePEWAjSaQ','yt9-Leh8twQ','lRS2wiyGIlg'],'Yasaman Bahri',['dltheory','scaling'])
+ +lec(['mEdUi8gu3vE','o4tDhCJTu0M'],'Boris Hanin',['dltheory','scaling'])
+ +lec(['yIyLQ_UmxsY','uKHQzGXYq7w','tWKhN9CDLN8','nYVT5onfJvk','6kJ-QLcuINQ'],'Giulio Biroli',['statphys','highdim'])
+ +lec(['j5emVzI0xxg','rBkZiD8Esqg','g7hE0xL6ap4','0wJND-FmwJ4','6zQ1gFIgd18'],'Julia Kempe',['scaling','dltheory'])
+ +lec(['_IqJCWsSo6M','P2podqIHR98','FDIW3eAr-U0','Grhz8RXYfxw'],'Yann LeCun',['unsup','mlfound'])
+ +lec(['cEnYF4X_QGQ','Fh-dGAqGzMQ','66D_XkfnDiE','yX3gtU4z-FM','urLYt1GRcfE','GqR1sQZfroI'],'Rémi Monasson',['statphys','physics'])
+ +lec(['QPSMMWR-Kmk','qeHnAYVn9ro','vVLWKNRX0P0','7kBbydTjFkQ','fWIqCm9veRc'],'Andrea Montanari',['dltheory','highdim'])
+ +lec(['sJswk8JhdOk','UQJczW57u-U','h6l9QbDfVDg','jmu4kqCxaOY','Oe7bPcC4uiI','I8lfF0kSEQg'],'Haim Sompolinsky',['statphys'])
+ +lec(['tMxdeEb5O2Q','z2g1vhFQO6k','rtSB8SStcN8','iQbKxFBrGBM','6BRH4BvhEdA','rpm2NIwriL8'],'Nathan Srebro',['mlfound','dltheory'])
+ +lec(['pHLPgLz7y88','KUWYL_nFqe4','ptTnFeDxkc0','vQSr4srbQ3E'],'Eric Vanden-Eijnden',['unsup','dltheory'])
+ +lec(['UDBH3OJaor8'],'Matthieu Wyart',['dltheory']))
+# 2 Physics of Learning survey lectures
+pol=[('A9V_VEkgkGE','Cengiz Pehlevan',['statphys','scaling']),('O3pQR4XH7UQ','Matthieu Wyart',['statphys','dltheory']),('x3DrcQs3Lk8','Julia Kempe',['statphys','scaling']),
+ ('ua9wjI3805c','James Halverson',['statphys','physics']),('U0287BnDQGg','Bernd Rosenow',['statphys','dltheory']),('A2IWWceVbpk','Miranda Cheng',['statphys','physics']),
+ ('nZaE_leqF6Y','Eva Silverstein',['statphys','dltheory']),('oPIqhsjwzSs','Surya Ganguli',['statphys']),('hcRN2Xo5O4I','Yuhai Tu',['statphys','dltheory']),
+ ('0HC0ptZoMn4','Michael Douglas',['statphys','mlfound']),('Rx04_kAX0CA','Florent Krzakala',['statphys','dltheory']),('mZ_DpkL95os','Maissam Barkeshli',['statphys','dltheory']),
+ ('6SbbTxcYqyI','Julia Kempe',['statphys','scaling']),('Oz9rGYZRXxs','Lenka Zdeborová',['statphys','dltheory'])]
+ser('physics-of-learning-survey','Physics of Learning — Survey Lectures (Simons Collaboration)','statphys','course',[(a,b,c,G) for a,b,c in pol])
+# 3 Simons collaboration meeting 2026
+mt=[('Qp_lTq2zC2Y','Surya Ganguli',['statphys'],'20260924'),('w2thrO5Xkug','Cengiz Pehlevan',['scaling','statphys'],'20260924'),
+ ('2JBPy2NdIXw','Andrea Montanari',['dltheory','highdim'],'20260924'),('1mjxmQbrQos','Yasaman Bahri',['dltheory','statphys'],'20260924'),
+ ('HI7c6cT_BO0','Eva Silverstein',['dltheory','statphys'],'20260924'),('pI1VzLYuxlM','Andrew Saxe',['dltheory'],'20260925'),
+ ('6rNv0YSqOos','Michael Douglas',['mlfound','statphys'],'20260925'),('J2Sje7qVQw4','Matthieu Wyart',['unsup','statphys'],'20260925')]
+ser('simons-physics-of-learning-2026','Simons Collaboration on the Physics of Learning — Annual Meeting 2026','statphys','conference',[(a,b,c,R,d) for a,b,c,d in mt])
+# 4 APS 2025 summer school
+ser('aps-2025-summer-school','Applied Probability Society Summer School 2025 — Theory of Neural Networks','dltheory','school',
+  lec(['jPEE8h_Sy1U','ah4ehCyUTOo','0biIjmxJmvc','Pdaog70Wik8','lHtrKQXDgy8'],'Bruno Loureiro',['dltheory','statphys'])
+ +lec(['OjyPVFX-fAY','rLFNU9c1hr4','Tp8XV_u1vxw'],'Matus Telgarsky',['dltheory'])
+ +lec(['DTqK6YoOJAM','gdf--j2oPyg','jsrbe0xYlzk'],'Vladimir Koltchinskii',['highdim','mlfound']))
+# 5 ICTP spring college 2026
+ser('ictp-2026-statphys-ml','ICTP Spring College 2026 — A Statistical Physics Perspective on the Theory of Machine Learning','statphys','course',
+  lec(['RXzWXf5PzEE','HGGkMr-LVZc','ng3udztmv0U','5-1EBobEjj4','qaKKkGmqCZ0','UfpV8kmTU5I','HQ0KrRHPRJk','pDsi7ZJwdqY','tsopdw8429I'],'Mauro Pastore',['statphys']))
+# 6 Simons DLT summer school 2022
+dl=[('pb9LQV3fytE','Spencer Frei',['mlfound','dltheory'],'20220801'),('PqentqYpUXk','Spencer Frei',['mlfound','dltheory'],'20220802'),
+ ('bSJZQVNiLP0','Matus Telgarsky',['dltheory'],'20220802'),('NeTUt5TJOiY','Nathan Srebro',['dltheory'],'20220802'),
+ ('8mO1CFfpbRE','Nathan Srebro',['dltheory'],'20220803'),('cg9s7jpWgck','Neil Mallinar & Jamie Simon',['scaling','dltheory'],'20220803'),
+ ('D1goNoWi_3U','Ahmed El Alaoui',['statphys','highdim'],'20220803'),('as2RSNAUPzU','Ahmed El Alaoui',['statphys','highdim'],'20220804'),
+ ('E63sQnG1dz0','Ahmed El Alaoui',['statphys','highdim'],'20220804'),('DD0RBODEE78','Song Mei',['scaling','dltheory'],'20220805'),
+ ('33m_TabqhGw','Subhabrata Sen',['highdim'],'20220805'),('Jpu3kQv39L4','Ethan Dyer',['scaling'],'20220805')]
+ser('simons-dlt-summer-school-2022','Simons Institute 2022 — Deep Learning Theory Workshop and Summer School','dltheory','school',[(a,b,c,G,d) for a,b,c,d in dl])
+# 7 Hanin UChicago
+ser('hanin-math-of-deep-learning','Boris Hanin — Mathematics of Deep Learning (UChicago lectures)','dltheory','course',
+  lec(['4SVWo5kspR8','nz5I9Nze6CM','2rSi7iYuhRU','PlQs3IdWBmg','4mtlk_HnwV8'],'Boris Hanin',['dltheory']))
+# 8 Krzakala Beg Rohu
+ser('krzakala-beg-rohu-2017','Florent Krzakala — Compressed Sensing, Neural Networks, Machine Learning (Beg Rohu 2017)','statphys','school',
+  lec(['ervdNlDoXzY','TMUY84fDjXY','RAhWMXTNLI4','bVINYdSnm1E'],'Florent Krzakala',['statphys','highdim']))
+# 9 IHES Biroli
+ser('ihes-biroli-diffusion','Giulio Biroli — Generative AI and Diffusion Models: a Statistical Physics Analysis (IHES)','unsup','course',
+  lec(['9b26lbsIt8c','2yXN6uIaXB4','3UDPi0UQ90E'],'Giulio Biroli',['unsup','statphys']))
+# 10 IHES Ben Arous
+ser('ihes-ben-arous-rmt','Gérard Ben Arous — Random Matrices and Dynamics of Optimization in Very High Dimensions (IHES)','highdim','course',
+  lec(['nzr5C0W0nnc','9dayqi1-dhE','FeQAPrae13A','irJ_GK_yXqg'],'Gérard Ben Arous',['highdim','dltheory']))
+# 11 Neel Nanda
+ser('neel-nanda-walkthroughs','Neel Nanda — Mechanistic Interpretability Walkthroughs','interp','course',
+  lec(['bOYE6E8JrtU','dsjUDacBw8o'],'Neel Nanda',['interp','mlfound'],I)
+ +lec(['KV5gbOmHbjU','dCkQQYwPxdM','R3nbXgMnVqQ','gzwj0jWbvbo','b9xfYBKIaX4','ob4vuiqG2Go','o0FppeD_xXQ','IQEDEZYJS8E','kkfLHmujzO8','Tgq7E4YcPKQ','XZX_CFfVgIc','_KoUcwCoID4'],'Neel Nanda',['interp']))
+# 12 Goodfire Stanford
+ser('stanford-mech-interp-goodfire','Stanford guest lectures on mechanistic interpretability (Goodfire)','interp','course',
+  [('78Xa8VkH7-g','Atticus Geiger',['interp'],G),('Cx3JlXDwMaU','Jack Merullo',['interp'],G),('q-yo6TPRPVk','Ekdeep Singh Lubana',['interp'],G)])
+
+# ---- single talks
+S=[
+# statphys / feature learning
+('TLHYwbrhGJc','Lenka Zdeborová',['statphys'],I),('hECIITnOGho','Lenka Zdeborová',['dltheory','statphys'],R),
+('uUUeTYzMu0Q','Florent Krzakala',['statphys','dltheory'],R),('SevHEAo2MHg','Florent Krzakala',['dltheory','highdim'],R),
+('hJUroPhcMRg','Florent Krzakala',['dltheory'],R),('-7ehdGhHM7g','Florent Krzakala',['statphys','dltheory'],R),
+('R_Tl5GheXWg','Bruno Loureiro',['dltheory'],R),('sgZ1P1wu14I','Denny Wu',['dltheory'],R),('ABJwRIDQkkM','Denny Wu',['dltheory'],R),
+('nKoeBwgMLpQ','Denny Wu',['dltheory','scaling'],R),('cE-Q5jPRRik','Lénaïc Chizat',['dltheory'],R),
+('eMFqg-B0oPE','Andrea Montanari',['dltheory'],R),('bjRqmlI_SFs','Andrea Montanari',['dltheory','highdim'],R),
+('NgRWunFqitI','Emmanuel Abbe',['dltheory'],R),('07PXcIr79VA','Emmanuel Abbe',['dltheory'],R),
+('MYyBMsBwEy4','Joan Bruna',['dltheory'],R),('CjtXrWJj16c','Joan Bruna',['dltheory','mlfound'],G),
+('26Iqd_Pv94U','Song Mei',['dltheory'],R),('XpU3mDKJOak','Greg Yang',['dltheory','scaling'],R),
+('YzR2gZrsdJc','Dan Roberts',['dltheory','statphys'],G),('JR2Ox3BZ1rc','Jamie Simon',['dltheory'],G),
+('-QF_jX8L0nw','Surya Ganguli',['statphys','dltheory'],G),('opMnuRnfaX0','Surya Ganguli',['statphys','dltheory'],G),
+('qXEuY6qLISE','Surya Ganguli',['mlfound','statphys'],G),('u8Vm1n_LAZU','Marylou Gabrié',['statphys'],R),
+# scaling
+('sNfkZFVm_xs','Jared Kaplan',['scaling'],I),('Suhp3OLASSo','Jared Kaplan',['scaling'],G),('MUvFuZpxLU8','Yasaman Bahri',['scaling'],R),
+('8kax6scOskM','Cengiz Pehlevan',['scaling'],R),('PC-eaqv5EnI','Cengiz Pehlevan',['scaling'],G),
+('WcWFFiPRslM','Blake Bordelon',['scaling','dltheory'],R),('0998FJhPdj8','Blake Bordelon',['scaling','dltheory'],R),('XZyFwz5_vro','Blake Bordelon',['dltheory','statphys'],R),
+('XC0M1CA51xU','Elliot Paquette',['scaling','highdim'],R),('D9x3DT16mGg','Julia Kempe',['scaling'],R),
+('FQk2YSgYLmU','Sasha Rush',['scaling'],G),('6Q-ESEmDf4Q',None,['scaling'],I),
+# unsup / data structure
+('x1Zu14DYcdE','Sebastian Goldt',['unsup','dltheory'],G),('ZSwFnMzy00Y','Sebastian Goldt',['unsup','dltheory'],R),('roL-YAKcKmQ','Sebastian Goldt',['unsup','dltheory'],R),
+('lmm3rCFyzm8','Giulio Biroli',['unsup','statphys'],R),('yLYUgC-RsVo','Marc Mézard',['unsup','statphys'],R),
+('lbdol4hEydw','Marylou Gabrié',['unsup'],R),('lzYwzIkO89Q','Dmitry Krotov',['unsup'],R),('a6TGURU_wLE','Qing Qu',['unsup'],R),
+('yUmDRxV0krg','Yann LeCun',['unsup'],G),('m17B-cXcZFI','Yann LeCun',['unsup'],G),('TIOZX4MqJO4','Surya Ganguli',['unsup'],R),
+('AKMuA_TVz3A','Ilya Sutskever',['unsup','mlfound'],G),
+# interp
+('2Rdp9GvcYOE','Chris Olah',['interp'],G),('vRQs7qfIDaU','Josh Batson',['interp'],G),('sQar5NNGbw4',None,['interp'],G),
+('fN5x8X48Hic','Andy Arditi',['interp'],R),('tILPh-DBZQA','Andy Arditi',['interp'],R),
+('JcvM3ey-eEI',None,['interp','dltheory'],R),('uA19kr95zG8','Victor Veitch',['interp'],R),('nbuCGBhf_Og',None,['interp'],R),
+('1_xH2mUFpZw',None,['interp','unsup'],R),('37CUO4WGiQ4','David Bau',['interp'],I),('eVlGeHA2Cnw','Joshua Engels',['interp'],R),
+('M7nxLfKC9pY','David Chanin',['interp'],G),('n6Dcl6Uf73s','Neel Nanda',['interp'],I),('yG3TxLPO_Uc','Neel Nanda',['interp'],G),
+('nRrt7AczYV4','Max Tegmark',['interp'],R),('lfwT79Hgytc',None,['interp'],I),
+# mlfound
+('uIsej_SIIQU','Ankur Moitra',['mlfound'],G),('9L3i4rqcGG8','Daniel Hsu',['mlfound'],I),
+# highdim
+('19437CA7sCg','Cynthia Rush',['highdim'],G),('5tdFGcdYUDI','Cynthia Rush',['highdim'],G),
+('K39u-TDwN4E','Michael W. Mahoney',['highdim'],G),('pK7nXj0ObXo','Jeffrey Pennington',['highdim','dltheory'],R),
+('LDewS5arvXA','Zhenyu Liao',['highdim'],R),('qjsareg0Evs','Romain Couillet',['highdim'],R),
+# physics
+('-J5lPwhGt6Y','Giorgio Parisi',['physics'],I),('bi8dOrME5yo','Marc Mézard',['physics'],G),('NAGttyeGVGY','Marc Mézard',['physics','statphys'],G),
+('ZsOtmbQTKW4','Marc Mézard',['physics','statphys'],G),('qk9iQIL4olM','Marc Mézard',['physics','statphys'],G),
+('8zt9TYvYLxg','Marc Mézard',['physics','statphys'],G),('6XYi00BuCng','Andrea Montanari',['physics','highdim'],R),
+('j70NgYLjapM','James Halverson',['physics','dltheory'],G),('Bm0W6LfzQhs','James Halverson',['physics'],R),
+]
+for it in S: add(*it)

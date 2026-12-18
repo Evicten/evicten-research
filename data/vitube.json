@@ -1,0 +1,2981 @@
+{
+ "generated": "2026-12-17",
+ "topics": [
+  {
+   "id": "statphys",
+   "name": "Statistical physics of learning"
+  },
+  {
+   "id": "highdim",
+   "name": "High-dimensional probability & random matrices"
+  },
+  {
+   "id": "dltheory",
+   "name": "Deep learning theory"
+  },
+  {
+   "id": "scaling",
+   "name": "Scaling laws & kernels"
+  },
+  {
+   "id": "unsup",
+   "name": "Unsupervised & generative models"
+  },
+  {
+   "id": "interp",
+   "name": "Interpretability & alignment"
+  },
+  {
+   "id": "mlfound",
+   "name": "Machine learning foundations"
+  },
+  {
+   "id": "physics",
+   "name": "Physics background"
+  }
+ ],
+ "series": [
+  {
+   "id": "les-houches-2022",
+   "title": "Les Houches 2022 — Statistical Physics and Machine Learning",
+   "topic": "statphys",
+   "kind": "school",
+   "videos": [
+    "lwePEWAjSaQ",
+    "yt9-Leh8twQ",
+    "lRS2wiyGIlg",
+    "mEdUi8gu3vE",
+    "o4tDhCJTu0M",
+    "yIyLQ_UmxsY",
+    "uKHQzGXYq7w",
+    "tWKhN9CDLN8",
+    "nYVT5onfJvk",
+    "6kJ-QLcuINQ",
+    "j5emVzI0xxg",
+    "rBkZiD8Esqg",
+    "g7hE0xL6ap4",
+    "0wJND-FmwJ4",
+    "6zQ1gFIgd18",
+    "_IqJCWsSo6M",
+    "P2podqIHR98",
+    "FDIW3eAr-U0",
+    "Grhz8RXYfxw",
+    "cEnYF4X_QGQ",
+    "Fh-dGAqGzMQ",
+    "66D_XkfnDiE",
+    "yX3gtU4z-FM",
+    "urLYt1GRcfE",
+    "GqR1sQZfroI",
+    "QPSMMWR-Kmk",
+    "qeHnAYVn9ro",
+    "vVLWKNRX0P0",
+    "7kBbydTjFkQ",
+    "fWIqCm9veRc",
+    "sJswk8JhdOk",
+    "UQJczW57u-U",
+    "h6l9QbDfVDg",
+    "jmu4kqCxaOY",
+    "Oe7bPcC4uiI",
+    "I8lfF0kSEQg",
+    "tMxdeEb5O2Q",
+    "z2g1vhFQO6k",
+    "rtSB8SStcN8",
+    "iQbKxFBrGBM",
+    "6BRH4BvhEdA",
+    "rpm2NIwriL8",
+    "pHLPgLz7y88",
+    "KUWYL_nFqe4",
+    "ptTnFeDxkc0",
+    "vQSr4srbQ3E",
+    "UDBH3OJaor8"
+   ]
+  },
+  {
+   "id": "physics-of-learning-survey",
+   "title": "Physics of Learning — Survey Lectures (Simons Collaboration)",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "A9V_VEkgkGE",
+    "O3pQR4XH7UQ",
+    "x3DrcQs3Lk8",
+    "ua9wjI3805c",
+    "U0287BnDQGg",
+    "A2IWWceVbpk",
+    "nZaE_leqF6Y",
+    "oPIqhsjwzSs",
+    "hcRN2Xo5O4I",
+    "0HC0ptZoMn4",
+    "Rx04_kAX0CA",
+    "mZ_DpkL95os",
+    "6SbbTxcYqyI",
+    "Oz9rGYZRXxs"
+   ]
+  },
+  {
+   "id": "simons-physics-of-learning-2026",
+   "title": "Simons Collaboration on the Physics of Learning — Annual Meeting 2026",
+   "topic": "statphys",
+   "kind": "conference",
+   "videos": [
+    "Qp_lTq2zC2Y",
+    "w2thrO5Xkug",
+    "2JBPy2NdIXw",
+    "1mjxmQbrQos",
+    "HI7c6cT_BO0",
+    "pI1VzLYuxlM",
+    "6rNv0YSqOos",
+    "J2Sje7qVQw4"
+   ]
+  },
+  {
+   "id": "aps-2025-summer-school",
+   "title": "Applied Probability Society Summer School 2025 — Theory of Neural Networks",
+   "topic": "dltheory",
+   "kind": "school",
+   "videos": [
+    "jPEE8h_Sy1U",
+    "ah4ehCyUTOo",
+    "0biIjmxJmvc",
+    "Pdaog70Wik8",
+    "lHtrKQXDgy8",
+    "OjyPVFX-fAY",
+    "rLFNU9c1hr4",
+    "Tp8XV_u1vxw",
+    "DTqK6YoOJAM",
+    "gdf--j2oPyg",
+    "jsrbe0xYlzk"
+   ]
+  },
+  {
+   "id": "ictp-2026-statphys-ml",
+   "title": "ICTP Spring College 2026 — A Statistical Physics Perspective on the Theory of Machine Learning",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
+    "RXzWXf5PzEE",
+    "HGGkMr-LVZc",
+    "ng3udztmv0U",
+    "5-1EBobEjj4",
+    "qaKKkGmqCZ0",
+    "UfpV8kmTU5I",
+    "HQ0KrRHPRJk",
+    "pDsi7ZJwdqY",
+    "tsopdw8429I"
+   ]
+  },
+  {
+   "id": "simons-dlt-summer-school-2022",
+   "title": "Simons Institute 2022 — Deep Learning Theory Workshop and Summer School",
+   "topic": "dltheory",
+   "kind": "school",
+   "videos": [
+    "pb9LQV3fytE",
+    "PqentqYpUXk",
+    "bSJZQVNiLP0",
+    "NeTUt5TJOiY",
+    "8mO1CFfpbRE",
+    "cg9s7jpWgck",
+    "D1goNoWi_3U",
+    "as2RSNAUPzU",
+    "E63sQnG1dz0",
+    "DD0RBODEE78",
+    "33m_TabqhGw",
+    "Jpu3kQv39L4"
+   ]
+  },
+  {
+   "id": "hanin-math-of-deep-learning",
+   "title": "Boris Hanin — Mathematics of Deep Learning (UChicago lectures)",
+   "topic": "dltheory",
+   "kind": "course",
+   "videos": [
+    "4SVWo5kspR8",
+    "nz5I9Nze6CM",
+    "2rSi7iYuhRU",
+    "PlQs3IdWBmg",
+    "4mtlk_HnwV8"
+   ]
+  },
+  {
+   "id": "krzakala-beg-rohu-2017",
+   "title": "Florent Krzakala — Compressed Sensing, Neural Networks, Machine Learning (Beg Rohu 2017)",
+   "topic": "statphys",
+   "kind": "school",
+   "videos": [
+    "ervdNlDoXzY",
+    "TMUY84fDjXY",
+    "RAhWMXTNLI4",
+    "bVINYdSnm1E"
+   ]
+  },
+  {
+   "id": "ihes-biroli-diffusion",
+   "title": "Giulio Biroli — Generative AI and Diffusion Models: a Statistical Physics Analysis (IHES)",
+   "topic": "unsup",
+   "kind": "course",
+   "videos": [
+    "9b26lbsIt8c",
+    "2yXN6uIaXB4",
+    "3UDPi0UQ90E"
+   ]
+  },
+  {
+   "id": "ihes-ben-arous-rmt",
+   "title": "Gérard Ben Arous — Random Matrices and Dynamics of Optimization in Very High Dimensions (IHES)",
+   "topic": "highdim",
+   "kind": "course",
+   "videos": [
+    "nzr5C0W0nnc",
+    "9dayqi1-dhE",
+    "FeQAPrae13A",
+    "irJ_GK_yXqg"
+   ]
+  },
+  {
+   "id": "neel-nanda-walkthroughs",
+   "title": "Neel Nanda — Mechanistic Interpretability Walkthroughs",
+   "topic": "interp",
+   "kind": "course",
+   "videos": [
+    "bOYE6E8JrtU",
+    "dsjUDacBw8o",
+    "KV5gbOmHbjU",
+    "dCkQQYwPxdM",
+    "R3nbXgMnVqQ",
+    "gzwj0jWbvbo",
+    "b9xfYBKIaX4",
+    "ob4vuiqG2Go",
+    "o0FppeD_xXQ",
+    "IQEDEZYJS8E",
+    "kkfLHmujzO8",
+    "Tgq7E4YcPKQ",
+    "XZX_CFfVgIc",
+    "_KoUcwCoID4"
+   ]
+  },
+  {
+   "id": "stanford-mech-interp-goodfire",
+   "title": "Stanford guest lectures on mechanistic interpretability (Goodfire)",
+   "topic": "interp",
+   "kind": "course",
+   "videos": [
+    "78Xa8VkH7-g",
+    "Cx3JlXDwMaU",
+    "q-yo6TPRPVk"
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "lwePEWAjSaQ",
+   "title": "Yasaman Bahri - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5900,
+   "date": null,
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "yt9-Leh8twQ",
+   "title": "Yasaman Bahri - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5928,
+   "date": null,
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "lRS2wiyGIlg",
+   "title": "Yasaman Bahri - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 5234,
+   "date": null,
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "mEdUi8gu3vE",
+   "title": "Boris Hanin - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5021,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "o4tDhCJTu0M",
+   "title": "Boris Hanin - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 4995,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "yIyLQ_UmxsY",
+   "title": "Giulio Biroli - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5440,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "uKHQzGXYq7w",
+   "title": "Giulio Biroli - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5159,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "tWKhN9CDLN8",
+   "title": "Giulio Biroli - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 5572,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nYVT5onfJvk",
+   "title": "Giulio Biroli - Lecture 4",
+   "channel": "LesHouches2022",
+   "duration": 4906,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6kJ-QLcuINQ",
+   "title": "Giulio Biroli - Lecture 5",
+   "channel": "LesHouches2022",
+   "duration": 4285,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "j5emVzI0xxg",
+   "title": "Julia Kempe - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5438,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "rBkZiD8Esqg",
+   "title": "Julia Kempe - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5226,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "g7hE0xL6ap4",
+   "title": "Julia Kempe - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 5263,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "0wJND-FmwJ4",
+   "title": "Julia Kempe - Lecture 4 (part 1)",
+   "channel": "LesHouches2022",
+   "duration": 2721,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6zQ1gFIgd18",
+   "title": "Julia Kempe - Lecture 4 (part 2)",
+   "channel": "LesHouches2022",
+   "duration": 2387,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "_IqJCWsSo6M",
+   "title": "Yann LeCun - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5409,
+   "date": null,
+   "speaker": "Yann LeCun",
+   "topics": [
+    "unsup",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "P2podqIHR98",
+   "title": "Yann LeCun - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5443,
+   "date": null,
+   "speaker": "Yann LeCun",
+   "topics": [
+    "unsup",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "FDIW3eAr-U0",
+   "title": "Yann LeCun - Lecture 3 (part 1)",
+   "channel": "LesHouches2022",
+   "duration": 2376,
+   "date": null,
+   "speaker": "Yann LeCun",
+   "topics": [
+    "unsup",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Grhz8RXYfxw",
+   "title": "Yann LeCun - Lecture 3 (part 2)",
+   "channel": "LesHouches2022",
+   "duration": 3477,
+   "date": null,
+   "speaker": "Yann LeCun",
+   "topics": [
+    "unsup",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "cEnYF4X_QGQ",
+   "title": "Rémi Monasson - Lecture 1 (part 1)",
+   "channel": "LesHouches2022",
+   "duration": 2569,
+   "date": null,
+   "speaker": "Rémi Monasson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Fh-dGAqGzMQ",
+   "title": "Rémi Monasson - Lecture 1 (part 2)",
+   "channel": "LesHouches2022",
+   "duration": 2219,
+   "date": null,
+   "speaker": "Rémi Monasson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "66D_XkfnDiE",
+   "title": "Rémi Monasson - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5445,
+   "date": null,
+   "speaker": "Rémi Monasson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "yX3gtU4z-FM",
+   "title": "Rémi Monasson - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 5555,
+   "date": null,
+   "speaker": "Rémi Monasson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "urLYt1GRcfE",
+   "title": "Rémi Monasson - Lecture 4",
+   "channel": "LesHouches2022",
+   "duration": 5280,
+   "date": null,
+   "speaker": "Rémi Monasson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "GqR1sQZfroI",
+   "title": "Rémi Monasson - Lecture 5",
+   "channel": "LesHouches2022",
+   "duration": 5710,
+   "date": null,
+   "speaker": "Rémi Monasson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "QPSMMWR-Kmk",
+   "title": "Andrea Montanari - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 5132,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "qeHnAYVn9ro",
+   "title": "Andrea Montanari - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5265,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "vVLWKNRX0P0",
+   "title": "Andrea Montanari - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 5913,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "7kBbydTjFkQ",
+   "title": "Andrea Montanari - Lecture 4",
+   "channel": "LesHouches2022",
+   "duration": 5274,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "fWIqCm9veRc",
+   "title": "Andrea Montanari - Lecture 5",
+   "channel": "LesHouches2022",
+   "duration": 5310,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "sJswk8JhdOk",
+   "title": "Haim Sompolinsky - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 6254,
+   "date": null,
+   "speaker": "Haim Sompolinsky",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "UQJczW57u-U",
+   "title": "Haim Sompolinsky - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5730,
+   "date": null,
+   "speaker": "Haim Sompolinsky",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "h6l9QbDfVDg",
+   "title": "Haim Sompolinsky - Lecture 3 (part 1)",
+   "channel": "LesHouches2022",
+   "duration": 3222,
+   "date": null,
+   "speaker": "Haim Sompolinsky",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "jmu4kqCxaOY",
+   "title": "Haim Sompolinsky - Lecture 3 (part 2)",
+   "channel": "LesHouches2022",
+   "duration": 2223,
+   "date": null,
+   "speaker": "Haim Sompolinsky",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Oe7bPcC4uiI",
+   "title": "Haim Sompolinsky - Lecture 4",
+   "channel": "LesHouches2022",
+   "duration": 5490,
+   "date": null,
+   "speaker": "Haim Sompolinsky",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "I8lfF0kSEQg",
+   "title": "Haim Sompolinsky - Lecture 5",
+   "channel": "LesHouches2022",
+   "duration": 5545,
+   "date": null,
+   "speaker": "Haim Sompolinsky",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "tMxdeEb5O2Q",
+   "title": "Nati Srebro - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 6027,
+   "date": null,
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "z2g1vhFQO6k",
+   "title": "Nati Srebro - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5552,
+   "date": null,
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "rtSB8SStcN8",
+   "title": "Nati Srebro - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 6079,
+   "date": null,
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "iQbKxFBrGBM",
+   "title": "Nati Srebro - Lecture 4",
+   "channel": "LesHouches2022",
+   "duration": 5946,
+   "date": null,
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6BRH4BvhEdA",
+   "title": "Nati Srebro - Lecture 5",
+   "channel": "LesHouches2022",
+   "duration": 5223,
+   "date": null,
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "rpm2NIwriL8",
+   "title": "Nati Srebro - Lecture 5bis",
+   "channel": "LesHouches2022",
+   "duration": 5533,
+   "date": null,
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "pHLPgLz7y88",
+   "title": "Eric Vanden-Eijnden - Lecture 1",
+   "channel": "LesHouches2022",
+   "duration": 6076,
+   "date": null,
+   "speaker": "Eric Vanden-Eijnden",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "KUWYL_nFqe4",
+   "title": "Eric Vanden-Eijnden - Lecture 1bis",
+   "channel": "LesHouches2022",
+   "duration": 4530,
+   "date": null,
+   "speaker": "Eric Vanden-Eijnden",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ptTnFeDxkc0",
+   "title": "Eric Vanden-Eijnden - Lecture 2",
+   "channel": "LesHouches2022",
+   "duration": 5484,
+   "date": null,
+   "speaker": "Eric Vanden-Eijnden",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "vQSr4srbQ3E",
+   "title": "Eric Vanden-Eijnden - Lecture 3",
+   "channel": "LesHouches2022",
+   "duration": 5519,
+   "date": null,
+   "speaker": "Eric Vanden-Eijnden",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "UDBH3OJaor8",
+   "title": "Matthieu Wyart",
+   "channel": "LesHouches2022",
+   "duration": 4509,
+   "date": null,
+   "speaker": "Matthieu Wyart",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "A9V_VEkgkGE",
+   "title": "Survey Lecture 1: Cengiz Pehlevan",
+   "channel": "Physics of Learning",
+   "duration": 2910,
+   "date": null,
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "statphys",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "O3pQR4XH7UQ",
+   "title": "Survey Lecture 2: Matthieu Wyart",
+   "channel": "Physics of Learning",
+   "duration": 3272,
+   "date": null,
+   "speaker": "Matthieu Wyart",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "x3DrcQs3Lk8",
+   "title": "Survey Lecture 3: Julia Kempe",
+   "channel": "Physics of Learning",
+   "duration": 3341,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "statphys",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ua9wjI3805c",
+   "title": "Survey Lecture 4: Jim Halverson",
+   "channel": "Physics of Learning",
+   "duration": 3561,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "U0287BnDQGg",
+   "title": "Survey Lecture 5: Bernd Rosenow",
+   "channel": "Physics of Learning",
+   "duration": 3687,
+   "date": null,
+   "speaker": "Bernd Rosenow",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "A2IWWceVbpk",
+   "title": "Survey Lecture 6: Miranda Cheng",
+   "channel": "Physics of Learning",
+   "duration": 3612,
+   "date": null,
+   "speaker": "Miranda Cheng",
+   "topics": [
+    "statphys",
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nZaE_leqF6Y",
+   "title": "Survey Lecture 7: Eva Silverstein",
+   "channel": "Physics of Learning",
+   "duration": 4213,
+   "date": null,
+   "speaker": "Eva Silverstein",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "oPIqhsjwzSs",
+   "title": "Survey Lecture 8: Surya Ganguli",
+   "channel": "Physics of Learning",
+   "duration": 4220,
+   "date": null,
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "hcRN2Xo5O4I",
+   "title": "Survey Lecture 9: Yuhai Tu",
+   "channel": "Physics of Learning",
+   "duration": 4103,
+   "date": null,
+   "speaker": "Yuhai Tu",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "0HC0ptZoMn4",
+   "title": "Survey Lecture 10: Michael Douglas",
+   "channel": "Physics of Learning",
+   "duration": 3861,
+   "date": null,
+   "speaker": "Michael Douglas",
+   "topics": [
+    "statphys",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Rx04_kAX0CA",
+   "title": "Survey Lecture 11: Florent Krzakala",
+   "channel": "Physics of Learning",
+   "duration": 3946,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "mZ_DpkL95os",
+   "title": "Survey Lecture 12: Maissam Barkeshli",
+   "channel": "Physics of Learning",
+   "duration": 3813,
+   "date": null,
+   "speaker": "Maissam Barkeshli",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6SbbTxcYqyI",
+   "title": "Survey Lecture 13: Julia Kempe",
+   "channel": "Physics of Learning",
+   "duration": 3432,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "statphys",
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Oz9rGYZRXxs",
+   "title": "Survey Lecture 14: Lenka Zdeborová",
+   "channel": "Physics of Learning",
+   "duration": 4140,
+   "date": null,
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Qp_lTq2zC2Y",
+   "title": "Surya Ganguli: Overview of the Physics of Learning Collaboration (September 24, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 3289,
+   "date": "20260924",
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "w2thrO5Xkug",
+   "title": "Cengiz Pehlevan: Toward a Science of Efficient AI Training (September 24, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 3299,
+   "date": "20260924",
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "scaling",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "2JBPy2NdIXw",
+   "title": "Andrea Montanari: The Phase Diagram of 2-Layer Neural Networks (September 24, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 3545,
+   "date": "20260924",
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "1mjxmQbrQos",
+   "title": "Yasaman Bahri: Representations in Neural Computation (September 24, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 4104,
+   "date": "20260924",
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "HI7c6cT_BO0",
+   "title": "Eva Silverstein:Learning Dynamics, Representations and Symmetry Breaking (September 24, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 2891,
+   "date": "20260924",
+   "speaker": "Eva Silverstein",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "pI1VzLYuxlM",
+   "title": "Andrew Saxe: Understanding Multistage Training and Strategy Emergence (September 25, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 3463,
+   "date": "20260925",
+   "speaker": "Andrew Saxe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "6rNv0YSqOos",
+   "title": "Michael Douglas: Reasoning: From Open Models to Solvable Models (September 25, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 2776,
+   "date": "20260925",
+   "speaker": "Michael Douglas",
+   "topics": [
+    "mlfound",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "J2Sje7qVQw4",
+   "title": "Matthieu Wyart: How Much Data Is Required to Learn the Structure of Language? (September 25, 2026)",
+   "channel": "Simons Foundation",
+   "duration": 3106,
+   "date": "20260925",
+   "speaker": "Matthieu Wyart",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "jPEE8h_Sy1U",
+   "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 1",
+   "channel": "Applied Probability Society",
+   "duration": 5885,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ah4ehCyUTOo",
+   "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 2",
+   "channel": "Applied Probability Society",
+   "duration": 5816,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "0biIjmxJmvc",
+   "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 3",
+   "channel": "Applied Probability Society",
+   "duration": 5425,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Pdaog70Wik8",
+   "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 4",
+   "channel": "Applied Probability Society",
+   "duration": 5364,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "lHtrKQXDgy8",
+   "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 5",
+   "channel": "Applied Probability Society",
+   "duration": 5415,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "OjyPVFX-fAY",
+   "title": "[APS 2025 Summer School] Matus Telgarski - Lecture 1",
+   "channel": "Applied Probability Society",
+   "duration": 5181,
+   "date": null,
+   "speaker": "Matus Telgarsky",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "rLFNU9c1hr4",
+   "title": "[APS 2025 Summer School] Matus Telgarski - Lecture 2",
+   "channel": "Applied Probability Society",
+   "duration": 5388,
+   "date": null,
+   "speaker": "Matus Telgarsky",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Tp8XV_u1vxw",
+   "title": "[APS 2025 Summer School] Matus Telgarski - Lecture 3",
+   "channel": "Applied Probability Society",
+   "duration": 5265,
+   "date": null,
+   "speaker": "Matus Telgarsky",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "DTqK6YoOJAM",
+   "title": "[APS 2025 Summer School] Vladimir Koltchinskii - Lecture 1",
+   "channel": "Applied Probability Society",
+   "duration": 5218,
+   "date": null,
+   "speaker": "Vladimir Koltchinskii",
+   "topics": [
+    "highdim",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "gdf--j2oPyg",
+   "title": "[APS 2025 Summer School] Vladimir Koltchinskii - Lecture 2",
+   "channel": "Applied Probability Society",
+   "duration": 5519,
+   "date": null,
+   "speaker": "Vladimir Koltchinskii",
+   "topics": [
+    "highdim",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "jsrbe0xYlzk",
+   "title": "[APS 2025 Summer School] Vladimir Koltchinskii - Lecture 3",
+   "channel": "Applied Probability Society",
+   "duration": 5758,
+   "date": null,
+   "speaker": "Vladimir Koltchinskii",
+   "topics": [
+    "highdim",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "RXzWXf5PzEE",
+   "title": "A statistical physics perspective on the theory of machine learning - session 1",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5045,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "HGGkMr-LVZc",
+   "title": "A statistical physics perspective on the theory of machine learning - session 2",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5746,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ng3udztmv0U",
+   "title": "A statistical physics perspective on the theory of machine learning - session 3",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5223,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "5-1EBobEjj4",
+   "title": "A statistical physics perspective on the theory of machine learning - session 4",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5389,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "qaKKkGmqCZ0",
+   "title": "A statistical physics perspective on the theory of machine learning - session 5",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5476,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "UfpV8kmTU5I",
+   "title": "A statistical physics perspective on the theory of machine learning - session 6",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5424,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "HQ0KrRHPRJk",
+   "title": "A statistical physics perspective on the theory of machine learning - session 7",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5552,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "pDsi7ZJwdqY",
+   "title": "A statistical physics perspective on the theory of machine learning - session 8",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5427,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "tsopdw8429I",
+   "title": "A statistical physics perspective on the theory of machine learning - session 9",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 5250,
+   "date": null,
+   "speaker": "Mauro Pastore",
+   "topics": [
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "pb9LQV3fytE",
+   "title": "Tutorial: Statistical Learning Theory and Neural Networks I",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3565,
+   "date": "20220801",
+   "speaker": "Spencer Frei",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "PqentqYpUXk",
+   "title": "Tutorial: Statistical Learning Theory and Neural Networks II",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3740,
+   "date": "20220802",
+   "speaker": "Spencer Frei",
+   "topics": [
+    "mlfound",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "bSJZQVNiLP0",
+   "title": "Feature Selection with Gradient Descent on Two-layer Networks in Low-rotation Regimes",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3465,
+   "date": "20220802",
+   "speaker": "Matus Telgarsky",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "NeTUt5TJOiY",
+   "title": "Tutorial: Implicit Bias I",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4840,
+   "date": "20220802",
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "8mO1CFfpbRE",
+   "title": "Tutorial: Implicit Bias II",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 5790,
+   "date": "20220803",
+   "speaker": "Nathan Srebro",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "cg9s7jpWgck",
+   "title": "Benign, Tempered, or Catastrophic: A Taxonomy of Overfitting",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3465,
+   "date": "20220803",
+   "speaker": "Neil Mallinar & Jamie Simon",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "D1goNoWi_3U",
+   "title": "Tutorial: Methods from Statistical Physics I",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3521,
+   "date": "20220803",
+   "speaker": "Ahmed El Alaoui",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "as2RSNAUPzU",
+   "title": "Tutorial: Methods from Statistical Physics II",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3977,
+   "date": "20220804",
+   "speaker": "Ahmed El Alaoui",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "E63sQnG1dz0",
+   "title": "Tutorial: Methods from Statistical Physics III",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4051,
+   "date": "20220804",
+   "speaker": "Ahmed El Alaoui",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "DD0RBODEE78",
+   "title": "A Theoretical Framework of Convolutional Kernels on Image Datasets",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3606,
+   "date": "20220805",
+   "speaker": "Song Mei",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "33m_TabqhGw",
+   "title": "Universality of Approximate Message Passing on Semi-random Matrices",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3465,
+   "date": "20220805",
+   "speaker": "Subhabrata Sen",
+   "topics": [
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Jpu3kQv39L4",
+   "title": "When is Scale Enough?",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4345,
+   "date": "20220805",
+   "speaker": "Ethan Dyer",
+   "topics": [
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "4SVWo5kspR8",
+   "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) -  Lecture 1",
+   "channel": "University of Chicago Department of Mathematics",
+   "duration": 4132,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nz5I9Nze6CM",
+   "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 2",
+   "channel": "University of Chicago Department of Mathematics",
+   "duration": 3383,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "2rSi7iYuhRU",
+   "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 3",
+   "channel": "University of Chicago Department of Mathematics",
+   "duration": 3450,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "PlQs3IdWBmg",
+   "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 4",
+   "channel": "University of Chicago Department of Mathematics",
+   "duration": 4255,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "4mtlk_HnwV8",
+   "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 5",
+   "channel": "University of Chicago Department of Mathematics",
+   "duration": 3676,
+   "date": null,
+   "speaker": "Boris Hanin",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ervdNlDoXzY",
+   "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning I July 10",
+   "channel": "BSS Physics School",
+   "duration": 5727,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "TMUY84fDjXY",
+   "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning II July 11",
+   "channel": "BSS Physics School",
+   "duration": 5404,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "RAhWMXTNLI4",
+   "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning III July 13",
+   "channel": "BSS Physics School",
+   "duration": 5786,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "bVINYdSnm1E",
+   "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning IV July 14",
+   "channel": "BSS Physics School",
+   "duration": 5580,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "9b26lbsIt8c",
+   "title": "Giulio Biroli - 1/3 Generative AI and Diffusion Models: a Statistical Physics Analysis",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 5935,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "2yXN6uIaXB4",
+   "title": "Giulio Biroli - 2/3 Generative AI and Diffusion Models: a Statistical Physics Analysis",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 5430,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "3UDPi0UQ90E",
+   "title": "Giulio Biroli - 3/3 Generative AI and Diffusion Models: a Statistical Physics Analysis",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 5340,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nzr5C0W0nnc",
+   "title": "Gérard Ben Arous - 1/4 Random Matrices and Dynamics of Optimization in Very High Dimensions",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 7383,
+   "date": null,
+   "speaker": "Gérard Ben Arous",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "9dayqi1-dhE",
+   "title": "Gérard Ben Arous - 2/4 Random Matrices and Dynamics of Optimization in Very High Dimensions",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 7507,
+   "date": null,
+   "speaker": "Gérard Ben Arous",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "FeQAPrae13A",
+   "title": "Gérard Ben Arous - 3/4 Random Matrices and Dynamics of Optimization in Very High Dimensions",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 6696,
+   "date": null,
+   "speaker": "Gérard Ben Arous",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "irJ_GK_yXqg",
+   "title": "Gérard Ben Arous - 4/4 Random Matrices and Dynamics of Optimization in Very High Dimensions (4/4)",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 5662,
+   "date": null,
+   "speaker": "Gérard Ben Arous",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "bOYE6E8JrtU",
+   "title": "What is a Transformer? (Transformer Walkthrough Part 1/2)",
+   "channel": "Neel Nanda",
+   "duration": 3781,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp",
+    "mlfound"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "dsjUDacBw8o",
+   "title": "Implementing GPT-2 From Scratch (Transformer Walkthrough Part 2/2)",
+   "channel": "Neel Nanda",
+   "duration": 4765,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp",
+    "mlfound"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "KV5gbOmHbjU",
+   "title": "A Walkthrough of A Mathematical Framework for Transformer Circuits",
+   "channel": "Neel Nanda",
+   "duration": 10214,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "dCkQQYwPxdM",
+   "title": "A Walkthrough of In-Context Learning and Induction Heads Part 1 of 2 (w/ Charles Frye)",
+   "channel": "Neel Nanda",
+   "duration": 3832,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "R3nbXgMnVqQ",
+   "title": "A Walkthrough of Toy Models of Superposition w/ Jess Smith",
+   "channel": "Neel Nanda",
+   "duration": 8975,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "gzwj0jWbvbo",
+   "title": "A Walkthrough of Interpretability in the Wild Part 1/2: Overview (w/ authors Kevin, Arthur, Alex)",
+   "channel": "Neel Nanda",
+   "duration": 3440,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "b9xfYBKIaX4",
+   "title": "A Walkthrough of Interpretability in the Wild Part 2/2: Deep Dive (w/ authors Kevin, Arthur & Alex)",
+   "channel": "Neel Nanda",
+   "duration": 6365,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ob4vuiqG2Go",
+   "title": "A Walkthrough of Reverse-Engineering Modular Addition: Model Training (Part 1/3)",
+   "channel": "Neel Nanda",
+   "duration": 2078,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "o0FppeD_xXQ",
+   "title": "A Walkthrough of Reverse-Engineering Modular Addition: The Fourier Multiplication Algorithm Part 2/3",
+   "channel": "Neel Nanda",
+   "duration": 4437,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "IQEDEZYJS8E",
+   "title": "A Walkthrough of Reverse-Engineering Modular Addition: Why does it grok? (Part 3/3)",
+   "channel": "Neel Nanda",
+   "duration": 3832,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "kkfLHmujzO8",
+   "title": "The Story of Mech Interp",
+   "channel": "Neel Nanda",
+   "duration": 7566,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Tgq7E4YcPKQ",
+   "title": "What Happened With Sparse Autoencoders?",
+   "channel": "Neel Nanda",
+   "duration": 10156,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "XZX_CFfVgIc",
+   "title": "What Matters Right Now In Mechanistic Interpretability?",
+   "channel": "Neel Nanda",
+   "duration": 3562,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "_KoUcwCoID4",
+   "title": "4 Philosophies of Interpretability",
+   "channel": "Neel Nanda",
+   "duration": 5430,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "78Xa8VkH7-g",
+   "title": "Causal Mechanistic Interpretability (Stanford lecture 1) - Atticus Geiger",
+   "channel": "Goodfire",
+   "duration": 4512,
+   "date": null,
+   "speaker": "Atticus Geiger",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Cx3JlXDwMaU",
+   "title": "Computational Motifs (Stanford lecture 2) - Jack Merullo",
+   "channel": "Goodfire",
+   "duration": 4777,
+   "date": null,
+   "speaker": "Jack Merullo",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "q-yo6TPRPVk",
+   "title": "In-Context Learning & \"Model Systems\" Interpretability (Stanford lecture 3) - Ekdeep Singh Lubana",
+   "channel": "Goodfire",
+   "duration": 4707,
+   "date": null,
+   "speaker": "Ekdeep Singh Lubana",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "TLHYwbrhGJc",
+   "title": "Lenka Zdeborová - Statistical Physics of Machine Learning (May 1, 2024)",
+   "channel": "Simons Foundation",
+   "duration": 3848,
+   "date": null,
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "statphys"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "hECIITnOGho",
+   "title": "Generalization in Attention-Based Models with Lenka Zdeborová",
+   "channel": "Kempner Institute at Harvard University",
+   "duration": 4173,
+   "date": null,
+   "speaker": "Lenka Zdeborová",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "uUUeTYzMu0Q",
+   "title": "Florent Krzakala | Some exactly solvable models for machine learning via Statistical physics",
+   "channel": "Harvard CMSA",
+   "duration": 3946,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "SevHEAo2MHg",
+   "title": "Florent Krzakala | Are Gaussian data all you need for machine learning theory?",
+   "channel": "Harvard CMSA",
+   "duration": 2906,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "hJUroPhcMRg",
+   "title": "Can neural networks learns simple fonctions - F. Krzakala",
+   "channel": "IES CARGESE",
+   "duration": 3513,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "-7ehdGhHM7g",
+   "title": "Florent Krzakala - Generalization in Machine Learning: Insights from Simple Models",
+   "channel": "TOPML Workshop",
+   "duration": 3699,
+   "date": null,
+   "speaker": "Florent Krzakala",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "R_Tl5GheXWg",
+   "title": "\"Learning features with two-layer neural networks, one step at a time\" - Bruno Loureiro, Colloquium",
+   "channel": "TTIC",
+   "duration": 3606,
+   "date": null,
+   "speaker": "Bruno Loureiro",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sgZ1P1wu14I",
+   "title": "Denny Wu - High-dimensional asymptotics of feature learning in the early phase of NN training",
+   "channel": "One world theoretical machine learning",
+   "duration": 3605,
+   "date": null,
+   "speaker": "Denny Wu",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "ABJwRIDQkkM",
+   "title": "Denny Wu - Two Variants of Learning Single-index Models with SGD",
+   "channel": "DIMACS CCICADA",
+   "duration": 2720,
+   "date": null,
+   "speaker": "Denny Wu",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "nKoeBwgMLpQ",
+   "title": "EPFL AI Center \"Learning shallow neural networks in high dimensions:SGD & scaling laws\"-Dr. Denny Wu",
+   "channel": "EPFL AI Center",
+   "duration": 3288,
+   "date": null,
+   "speaker": "Denny Wu",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "cE-Q5jPRRik",
+   "title": "Lénaïc Chizat - Analysis of Gradient Descent on Wide Two-Layer ReLU Neural Networks",
+   "channel": "One world theoretical machine learning",
+   "duration": 4049,
+   "date": null,
+   "speaker": "Lénaïc Chizat",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "eMFqg-B0oPE",
+   "title": "Andrea Montanari (Stanford) -- Mean Field Descriptions of Two Layers Neural Network",
+   "channel": "FODSI",
+   "duration": 3939,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "bjRqmlI_SFs",
+   "title": "Andrea Montanari | Self-induced regularization from linear regression to neural networks",
+   "channel": "Harvard CMSA",
+   "duration": 3972,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "dltheory",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "NgRWunFqitI",
+   "title": "Emmanuel Abbe (EPFL) -- When deep learning does not learn",
+   "channel": "FODSI",
+   "duration": 3616,
+   "date": null,
+   "speaker": "Emmanuel Abbe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "07PXcIr79VA",
+   "title": "MDLW01 | Prof. Emmanuel Abbe | Fundamental Limits of Gradient-Based Learning on Neural Networks",
+   "channel": "INI Seminar Room 1",
+   "duration": 2355,
+   "date": null,
+   "speaker": "Emmanuel Abbe",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "MYyBMsBwEy4",
+   "title": "Joan Bruna: On the Optimization Landscape of Neural Networks",
+   "channel": "DeepMath",
+   "duration": 2881,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "CjtXrWJj16c",
+   "title": "Mathematical aspects of neural network approximation and learning by Joan Bruna",
+   "channel": "PRAIRIE-PSAI",
+   "duration": 4266,
+   "date": null,
+   "speaker": "Joan Bruna",
+   "topics": [
+    "dltheory",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "26Iqd_Pv94U",
+   "title": "Song Mei: Revisiting neural network approximation theory in the age of generative AI",
+   "channel": "ASA Statistical Learning and Data Science",
+   "duration": 3397,
+   "date": null,
+   "speaker": "Song Mei",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XpU3mDKJOak",
+   "title": "Greg Yang - \"Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer\"",
+   "channel": "AutoML Seminars",
+   "duration": 4372,
+   "date": null,
+   "speaker": "Greg Yang",
+   "topics": [
+    "dltheory",
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "YzR2gZrsdJc",
+   "title": "The Principles of Deep Learning Theory - Dan Roberts",
+   "channel": "Institute for Advanced Study",
+   "duration": 4818,
+   "date": null,
+   "speaker": "Dan Roberts",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "JR2Ox3BZ1rc",
+   "title": "Jamie Simon — Introducing Learning Mechanics",
+   "channel": "Principles of Intelligence",
+   "duration": 3340,
+   "date": null,
+   "speaker": "Jamie Simon",
+   "topics": [
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "-QF_jX8L0nw",
+   "title": "Statistical mechanics of deep learning - Surya Ganguli",
+   "channel": "Institute for Advanced Study",
+   "duration": 1795,
+   "date": null,
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "opMnuRnfaX0",
+   "title": "Seminar 9: Surya Ganguli - Statistical Physics of Deep Learning",
+   "channel": "MIT OpenCourseWare",
+   "duration": 3822,
+   "date": null,
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "statphys",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "qXEuY6qLISE",
+   "title": "On large language models and transformers: perspectives from physics, neuroscience, and theory",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 5561,
+   "date": null,
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "mlfound",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "u8Vm1n_LAZU",
+   "title": "Marilou Gabrié - Replica entropy and mutual information in deep neural networks",
+   "channel": "Chimera Channel",
+   "duration": 1881,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "sNfkZFVm_xs",
+   "title": "Neural Scaling Laws and GPT-3 - Jared Kaplan",
+   "channel": "Initiative for the Theoretical Sciences",
+   "duration": 4521,
+   "date": null,
+   "speaker": "Jared Kaplan",
+   "topics": [
+    "scaling"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "Suhp3OLASSo",
+   "title": "Jared Kaplan | Scaling Laws and Their Implications for Coding AI",
+   "channel": "Harvard CMSA",
+   "duration": 4240,
+   "date": null,
+   "speaker": "Jared Kaplan",
+   "topics": [
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "MUvFuZpxLU8",
+   "title": "Understanding the Origins and Taxonomy of Neural Scaling Laws",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3924,
+   "date": null,
+   "speaker": "Yasaman Bahri",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "8kax6scOskM",
+   "title": "Cengiz Pehlevan: Toward a Theory of Neural Scaling Laws",
+   "channel": "KUIS AI",
+   "duration": 3539,
+   "date": null,
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "PC-eaqv5EnI",
+   "title": "Cengiz Pehlevan — Scaling Neural Networks  Laws and Limits",
+   "channel": "Principles of Intelligence",
+   "duration": 3184,
+   "date": null,
+   "speaker": "Cengiz Pehlevan",
+   "topics": [
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "WcWFFiPRslM",
+   "title": "Blake Bordelon - Infinite limits and scaling laws of neural networks - IPAM at UCLA",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 3570,
+   "date": null,
+   "speaker": "Blake Bordelon",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "0998FJhPdj8",
+   "title": "Blake Bordelon | Infinite Limits and Scaling Laws for Deep Neural Networks",
+   "channel": "Harvard CMSA",
+   "duration": 3938,
+   "date": null,
+   "speaker": "Blake Bordelon",
+   "topics": [
+    "scaling",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XZyFwz5_vro",
+   "title": "Mean Field Approaches to Learning Dynamics in Deep Networks | Blake Bordelon, Harvard University",
+   "channel": "The Theoretical Neuroscience Channel",
+   "duration": 2478,
+   "date": null,
+   "speaker": "Blake Bordelon",
+   "topics": [
+    "dltheory",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "XC0M1CA51xU",
+   "title": "Elliot Paquette - Random matrix theory for high dimensional optim,  and application to scaling laws",
+   "channel": "MTL MLOpt",
+   "duration": 3451,
+   "date": null,
+   "speaker": "Elliot Paquette",
+   "topics": [
+    "scaling",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "D9x3DT16mGg",
+   "title": "Julia Kempe - Synthetic Data – Friend or Foe in the Age of Scaling?",
+   "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "duration": 3362,
+   "date": null,
+   "speaker": "Julia Kempe",
+   "topics": [
+    "scaling"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "FQk2YSgYLmU",
+   "title": "Scaling Data-Constrained Language Models",
+   "channel": "Sasha Rush",
+   "duration": 1527,
+   "date": null,
+   "speaker": "Sasha Rush",
+   "topics": [
+    "scaling"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6Q-ESEmDf4Q",
+   "title": "Stanford CS336 Language Modeling from Scratch | Spring 2025 | Lecture 9: Scaling laws 1",
+   "channel": "Stanford Online",
+   "duration": 3918,
+   "date": null,
+   "speaker": null,
+   "topics": [
+    "scaling"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "x1Zu14DYcdE",
+   "title": "The impact of data structure on learning in two-layer neural networks (Lecture 1)",
+   "channel": "ICTP Quantitative Life Sciences",
+   "duration": 3852,
+   "date": null,
+   "speaker": "Sebastian Goldt",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ZSwFnMzy00Y",
+   "title": "1WMinds: Nov 10, Sebastian Goldt, On the importance of higher-order input statistics for learning...",
+   "channel": "1W-MINDS",
+   "duration": 3681,
+   "date": null,
+   "speaker": "Sebastian Goldt",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "roL-YAKcKmQ",
+   "title": "Sebastian Goldt: Learning higher-order data correlations with neural networks, efficiently",
+   "channel": "KUIS AI",
+   "duration": 3190,
+   "date": null,
+   "speaker": "Sebastian Goldt",
+   "topics": [
+    "unsup",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "lmm3rCFyzm8",
+   "title": "Giulio Biroli - Why Diffusion Models Don't Memorize",
+   "channel": "One world theoretical machine learning",
+   "duration": 3400,
+   "date": null,
+   "speaker": "Giulio Biroli",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "yLYUgC-RsVo",
+   "title": "Marc Mézard: \"Machine learning with neural networks: the importance of data structure\"",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 2901,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "unsup",
+    "statphys"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "lbdol4hEydw",
+   "title": "Assisting simpling of physical systems with generative model - Marylou Gabrié",
+   "channel": "IES CARGESE",
+   "duration": 2775,
+   "date": null,
+   "speaker": "Marylou Gabrié",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "lzYwzIkO89Q",
+   "title": "Dmitry Krotov - Generative AI models through the lens of Dense Associative Memory - IPAM at UCLA",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 4215,
+   "date": null,
+   "speaker": "Dmitry Krotov",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "a6TGURU_wLE",
+   "title": "Qing Qu - Understanding Generalization of Deep Generative Models based on Low-dimensional Structures",
+   "channel": "One world theoretical machine learning",
+   "duration": 3798,
+   "date": null,
+   "speaker": "Qing Qu",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "yUmDRxV0krg",
+   "title": "Yann LeCun | Self-Supervised Learning, JEPA, World Models, and the future of AI",
+   "channel": "Harvard CMSA",
+   "duration": 4117,
+   "date": null,
+   "speaker": "Yann LeCun",
+   "topics": [
+    "unsup"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "m17B-cXcZFI",
+   "title": "Energy-based Approaches to Representation Learning - Yann LeCun",
+   "channel": "Institute for Advanced Study",
+   "duration": 2394,
+   "date": null,
+   "speaker": "Yann LeCun",
+   "topics": [
+    "unsup"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "TIOZX4MqJO4",
+   "title": "Surya Ganguli: Learning deep generative models by reversing diffusion",
+   "channel": "Dustin Tran",
+   "duration": 1475,
+   "date": null,
+   "speaker": "Surya Ganguli",
+   "topics": [
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "AKMuA_TVz3A",
+   "title": "An Observation on Generalization",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3441,
+   "date": null,
+   "speaker": "Ilya Sutskever",
+   "topics": [
+    "unsup",
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "2Rdp9GvcYOE",
+   "title": "Why Superposition Decides The Future Of Interpretability | Chris Olah (Anthropic)",
+   "channel": "FAR․AI",
+   "duration": 2459,
+   "date": null,
+   "speaker": "Chris Olah",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "vRQs7qfIDaU",
+   "title": "Stanford CS25: V5 I On the Biology of a Large Language Model, Josh Batson of Anthropic",
+   "channel": "Stanford Online",
+   "duration": 4352,
+   "date": null,
+   "speaker": "Josh Batson",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "sQar5NNGbw4",
+   "title": "Scaling interpretability",
+   "channel": "Anthropic",
+   "duration": 3198,
+   "date": null,
+   "speaker": null,
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "fN5x8X48Hic",
+   "title": "Machine Learning Security Seminar Series - Andy Arditi (Northeastern)",
+   "channel": "MLSec",
+   "duration": 3766,
+   "date": null,
+   "speaker": "Andy Arditi",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "tILPh-DBZQA",
+   "title": "Refusal in LLMs Is Mediated by a Single Direction | Andy Arditi",
+   "channel": "neuralkian",
+   "duration": 1697,
+   "date": null,
+   "speaker": "Andy Arditi",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "JcvM3ey-eEI",
+   "title": "Feature learning, alignment and the linear representation hypothesis for steering & monitoring LLMs",
+   "channel": "Fields Institute",
+   "duration": 4123,
+   "date": null,
+   "speaker": null,
+   "topics": [
+    "interp",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "uA19kr95zG8",
+   "title": "Victor Veitch: Linear Structure of (Causal) Concepts in Generative AI",
+   "channel": "Online Causal Inference Seminar",
+   "duration": 3842,
+   "date": null,
+   "speaker": "Victor Veitch",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "nbuCGBhf_Og",
+   "title": "Linear representations of concepts in modern AI models",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 2196,
+   "date": null,
+   "speaker": null,
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "1_xH2mUFpZw",
+   "title": "The Platonic Representation Hypothesis",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 2667,
+   "date": null,
+   "speaker": null,
+   "topics": [
+    "interp",
+    "unsup"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "37CUO4WGiQ4",
+   "title": "Introduction to Mechanistic Interpretability with David Bau",
+   "channel": "NDIF Team",
+   "duration": 4780,
+   "date": null,
+   "speaker": "David Bau",
+   "topics": [
+    "interp"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "eVlGeHA2Cnw",
+   "title": "Sparse Autoencoders: Progress & Limitations with Joshua Engels",
+   "channel": "NDIF Team",
+   "duration": 3827,
+   "date": null,
+   "speaker": "Joshua Engels",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "M7nxLfKC9pY",
+   "title": "Decoding Neural Networks with Sparse Autoencoders | David Chanin, FAI CDT",
+   "channel": "UCL Centre for Artificial Intelligence",
+   "duration": 4145,
+   "date": null,
+   "speaker": "David Chanin",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "n6Dcl6Uf73s",
+   "title": "A Whirlwind Tour of Mechanistic Interpretability - Neel Nanda",
+   "channel": "metauni",
+   "duration": 6278,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "yG3TxLPO_Uc",
+   "title": "Neel Nanda: Mechanistic Intepretability (HAAISS 2024)",
+   "channel": "Alignment of Complex Systems",
+   "duration": 4682,
+   "date": null,
+   "speaker": "Neel Nanda",
+   "topics": [
+    "interp"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "nRrt7AczYV4",
+   "title": "Max Tegmark - Neural network interpretability: symmetry, geometry and formal verification",
+   "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+   "duration": 3118,
+   "date": null,
+   "speaker": "Max Tegmark",
+   "topics": [
+    "interp"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "lfwT79Hgytc",
+   "title": "ARENA Lecture, Week 1 Day 2: Introduction to Mechanistic Interpretability",
+   "channel": "ARENA – AI Safety Education",
+   "duration": 2273,
+   "date": null,
+   "speaker": null,
+   "topics": [
+    "interp"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "uIsej_SIIQU",
+   "title": "How Do Transformers Work?",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4541,
+   "date": null,
+   "speaker": "Ankur Moitra",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "9L3i4rqcGG8",
+   "title": "Introduction to Transformers",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4224,
+   "date": null,
+   "speaker": "Daniel Hsu",
+   "topics": [
+    "mlfound"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "19437CA7sCg",
+   "title": "Approximate Message Passing Algorithms",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 4011,
+   "date": null,
+   "speaker": "Cynthia Rush",
+   "topics": [
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "5tdFGcdYUDI",
+   "title": "Approximate Message Passing Algorithms (continued)",
+   "channel": "Simons Institute for the Theory of Computing",
+   "duration": 3651,
+   "date": null,
+   "speaker": "Cynthia Rush",
+   "topics": [
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "K39u-TDwN4E",
+   "title": "Michael W. Mahoney - \"Random Matrix Theory and Modern Machine Learning\"",
+   "channel": "UW–Madison SILO Seminar",
+   "duration": 3582,
+   "date": null,
+   "speaker": "Michael W. Mahoney",
+   "topics": [
+    "highdim"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "pK7nXj0ObXo",
+   "title": "Jeffrey Pennington | Triple Descent and a Fine-Grained Bias-Variance Decomposition",
+   "channel": "Harvard CMSA",
+   "duration": 4242,
+   "date": null,
+   "speaker": "Jeffrey Pennington",
+   "topics": [
+    "highdim",
+    "dltheory"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "LDewS5arvXA",
+   "title": "Zhenyu Liao - A Random Matrix Approach to Neural Networks",
+   "channel": "RoMaDS",
+   "duration": 2965,
+   "date": null,
+   "speaker": "Zhenyu Liao",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "qjsareg0Evs",
+   "title": "Random Matrix Advances in Machine Learning - Couillet - Workshop 3 - CEB T1 2019",
+   "channel": "Institut Henri Poincaré",
+   "duration": 2758,
+   "date": null,
+   "speaker": "Romain Couillet",
+   "topics": [
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "-J5lPwhGt6Y",
+   "title": "Nobel Prize lecture: Giorgio Parisi, Nobel Prize in physics 2021",
+   "channel": "Nobel Prize",
+   "duration": 1714,
+   "date": null,
+   "speaker": "Giorgio Parisi",
+   "topics": [
+    "physics"
+   ],
+   "level": "intro"
+  },
+  {
+   "id": "bi8dOrME5yo",
+   "title": "Marc Mézard -  The spin glass cornucopia revisited (Prix des Trois Physiciens 2022)",
+   "channel": "Département de Physique de l'ENS",
+   "duration": 3049,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "physics"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "NAGttyeGVGY",
+   "title": "Marc Mézard - From replicas to cavity to algorithms to replicas",
+   "channel": "Chimera Channel",
+   "duration": 2100,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "physics",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "ZsOtmbQTKW4",
+   "title": "Application of statistical physic to computer science - Part 1 - M. Mezard",
+   "channel": "IES CARGESE",
+   "duration": 5414,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "physics",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "qk9iQIL4olM",
+   "title": "Application of statistical physic to computer science - Part 3 - M. Mezard",
+   "channel": "IES CARGESE",
+   "duration": 5535,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "physics",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "8zt9TYvYLxg",
+   "title": "Statistical Physics and Statistical Inference by Marc Mezard",
+   "channel": "International Centre for Theoretical Sciences",
+   "duration": 3959,
+   "date": null,
+   "speaker": "Marc Mézard",
+   "topics": [
+    "physics",
+    "statphys"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "6XYi00BuCng",
+   "title": "Andrea Montanari - Variational inference and the complexity of the Sherrington-Kirkpatrick model",
+   "channel": "Chimera Channel",
+   "duration": 2442,
+   "date": null,
+   "speaker": "Andrea Montanari",
+   "topics": [
+    "physics",
+    "highdim"
+   ],
+   "level": "research"
+  },
+  {
+   "id": "j70NgYLjapM",
+   "title": "Jim Halverson: Neural Networks for Field Theory",
+   "channel": "Physics4AI",
+   "duration": 5822,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "physics",
+    "dltheory"
+   ],
+   "level": "grad"
+  },
+  {
+   "id": "Bm0W6LfzQhs",
+   "title": "Jim Halverson (Northeastern): \"Neural Networks and Quantum Field Theory",
+   "channel": "UBC String Theory",
+   "duration": 4176,
+   "date": null,
+   "speaker": "James Halverson",
+   "topics": [
+    "physics"
+   ],
+   "level": "research"
+  }
+ ]
+}
