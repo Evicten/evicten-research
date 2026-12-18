@@ -13,7 +13,7 @@ def one(vid):
             return vid, y.extract_info('https://www.youtube.com/watch?v=' + vid, download=False, process=False).get('upload_date')
     except Exception as e:
         print('fail', vid, str(e)[:80], file=sys.stderr); return vid, None
-with ThreadPoolExecutor(6) as ex:
+with ThreadPoolExecutor(2) as ex:
     for i, (vid, d) in enumerate(ex.map(one, todo)):
         if d: dates[vid] = d
         if i % 20 == 0: json.dump(dates, open('dates.json', 'w'), indent=0, sort_keys=True); print(i, len(todo), flush=True)

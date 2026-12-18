@@ -7114,7 +7114,7 @@
    "title": "James Halverson Lecture 1 Physics4ML",
    "channel": "TASI videos",
    "duration": 4746,
-   "date": null,
+   "date": "20240610",
    "speaker": "James Halverson",
    "topics": [
     "statphys",
@@ -7127,7 +7127,7 @@
    "title": "James Halverson Lecture 2 Physics4ML",
    "channel": "TASI videos",
    "duration": 4746,
-   "date": null,
+   "date": "20240611",
    "speaker": "James Halverson",
    "topics": [
     "statphys",
@@ -7140,7 +7140,7 @@
    "title": "James Halverson Lecture 3 Physics4ML",
    "channel": "TASI videos",
    "duration": 4746,
-   "date": null,
+   "date": "20240612",
    "speaker": "James Halverson",
    "topics": [
     "statphys",
@@ -7263,7 +7263,7 @@
    "title": "SOL2024- Neural Networks and Conformal Field Theory by Jim Halverson",
    "channel": "IST Strings",
    "duration": 2901,
-   "date": null,
+   "date": "20241031",
    "speaker": "James Halverson",
    "topics": [
     "statphys",
@@ -7664,7 +7664,7 @@
    "title": "Neural Backpropagation Workshop 2019 - Irina Rish",
    "channel": "Mila - Institut québécois d'IA",
    "duration": 2934,
-   "date": null,
+   "date": "20200806",
    "speaker": "Irina Rish",
    "topics": [
     "mlfound"
@@ -8575,7 +8575,7 @@
    "title": "Boris Hanin's lectures on Deep Learning. Lecture 1: Introduction to neural networks",
    "channel": "University of Luxembourg",
    "duration": 6219,
-   "date": null,
+   "date": "20240725",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -8840,7 +8840,7 @@
    "title": "Day 2 Talk 2: Neural Networks at Finite Width and Large Depth (Boris Hanin, Princeton U.)",
    "channel": "SLowDNN Workshop",
    "duration": 4381,
-   "date": null,
+   "date": "20201128",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -8878,7 +8878,7 @@
    "title": "SemDep: A Physicist´s View of Neural Networks, Bruno Loureiro, CNRS/ENS  PrAIrie, France. Filminas.",
    "channel": "Cinvestav Computación",
    "duration": 3901,
-   "date": null,
+   "date": "20261104",
    "speaker": "Bruno Loureiro",
    "topics": [
     "statphys",
@@ -8915,7 +8915,7 @@
    "title": "Bruno Loureiro, Dimension-free limits of stochastic gradient descent for two-layers neural networks",
    "channel": "aurelien lucchi",
    "duration": 2751,
-   "date": null,
+   "date": "20230623",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory"
@@ -8927,7 +8927,7 @@
    "title": "Seminários do PPGF: A Física Estatística do Machine Learning - Dr. Bruno Loureiro (CNRS)",
    "channel": "Colóquios e Seminários UDESC",
    "duration": 4597,
-   "date": null,
+   "date": "20260703",
    "speaker": "Bruno Loureiro",
    "topics": [
     "statphys"
@@ -8951,7 +8951,7 @@
    "title": "From overparametrized neural networks to harmonic regression",
    "channel": "Norbert Wiener Center",
    "duration": 3305,
-   "date": null,
+   "date": "20221202",
    "speaker": "Theodor Misiakiewicz",
    "topics": [
     "dltheory"
@@ -8963,7 +8963,7 @@
    "title": "AMMI 2022 Course \"Geometric Deep Learning\" - Lecture 2 (Learning in High Dimensions) - Joan Bruna",
    "channel": "Michael Bronstein",
    "duration": 4780,
-   "date": null,
+   "date": "20220727",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory",
@@ -8989,7 +8989,7 @@
    "title": "AMMI 2022 Course \"Geometric Deep Learning\" - Lecture 7 (Grids) - Joan Bruna",
    "channel": "Michael Bronstein",
    "duration": 3921,
-   "date": null,
+   "date": "20220727",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory",
@@ -9015,7 +9015,7 @@
    "title": "MDLW01 | Joan Bruna | On the Sample Complexity of Learning Under Invariance and Geometric Stability",
    "channel": "INI Seminar Room 1",
    "duration": 1812,
-   "date": null,
+   "date": "20251215",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory"
@@ -9148,7 +9148,7 @@
    "title": "Joan Bruna: \"Geometric Insights for Nonlinear TD Convergence\"",
    "channel": "Institute for Pure & Applied Mathematics (IPAM)",
    "duration": 2388,
-   "date": null,
+   "date": "20191112",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory"
@@ -9184,7 +9184,7 @@
    "title": "1W-MINDS Sept 26 2024, Joan Bruna (NYU) Quantitative High-Dimensional Learning of Multi-Index Models",
    "channel": "1W-MINDS",
    "duration": 3814,
-   "date": null,
+   "date": "20240927",
    "speaker": "Joan Bruna",
    "topics": [
     "highdim",
@@ -9197,7 +9197,7 @@
    "title": "Joan Bruna: \"On Computational Hardness with Graph Neural Networks\"",
    "channel": "Institute for Pure & Applied Mathematics (IPAM)",
    "duration": 3331,
-   "date": null,
+   "date": "20180216",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory"
@@ -9209,7 +9209,7 @@
    "title": "Joan Bruna, NYU - On the role of data structure in establishing learning guarantees",
    "channel": "HUJI CSE School",
    "duration": 3365,
-   "date": null,
+   "date": "20211027",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory"
@@ -9221,7 +9221,7 @@
    "title": "Loss Landscape of Neural Networks:  EPFL Virtual Symposium, Joan Bruna",
    "channel": "Elke Holderbeke Hewitt",
    "duration": 2487,
-   "date": null,
+   "date": "20220222",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory"
@@ -9245,7 +9245,7 @@
    "title": "ECE 804 - Dr. Joan Bruna Estrach - Signal Recovery from Scattering Convolutional Networks",
    "channel": "NC State ECE",
    "duration": 3487,
-   "date": null,
+   "date": "20160111",
    "speaker": "Joan Bruna",
    "topics": [
     "mlfound"
@@ -9269,7 +9269,7 @@
    "title": "Alberto Bietti (NYU) - Foundations of deep convolutional models through kernel methods",
    "channel": "MaLGa - Machine Learning Genoa Center",
    "duration": 4489,
-   "date": null,
+   "date": "20210217",
    "speaker": "Alberto Bietti",
    "topics": [
     "dltheory"
@@ -9281,7 +9281,7 @@
    "title": "Associative memories as a building block in Transformers",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 2317,
-   "date": null,
+   "date": "20241015",
    "speaker": "Alberto Bietti",
    "topics": [
     "interp"
@@ -9305,7 +9305,7 @@
    "title": "Learning Single-Index Models with Shallow Neural Networks",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 1877,
-   "date": null,
+   "date": "20220630",
    "speaker": "Alberto Bietti",
    "topics": [
     "highdim",
@@ -9318,7 +9318,7 @@
    "title": "Particle Methods for Optimization over Measures (Lecture 1) by Lénaïc Chizat",
    "channel": "International Centre for Theoretical Sciences",
    "duration": 3385,
-   "date": null,
+   "date": "20230912",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "dltheory",
@@ -9369,7 +9369,7 @@
    "title": "Lénaïc Chizat: Trajectory inference with Schrödinger bridges - lecture 2",
    "channel": "Centre International de Rencontres Mathématiques",
    "duration": 3695,
-   "date": null,
+   "date": "20220801",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "mlfound"
@@ -9381,7 +9381,7 @@
    "title": "Lénaïc Chizat: Trajectory inference with Schrödinger bridges - lecture 3",
    "channel": "Centre International de Rencontres Mathématiques",
    "duration": 3156,
-   "date": null,
+   "date": "20220801",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "mlfound"
@@ -9393,7 +9393,7 @@
    "title": "Lénaïc Chizat | The Hidden Width of Deep ResNets",
    "channel": "Harvard CMSA",
    "duration": 2815,
-   "date": null,
+   "date": "20251014",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "dltheory"
@@ -9405,7 +9405,7 @@
    "title": "Lenaïc Chizat - Analysis of Gradient Descent on Wide Two-Layer Neural Networks",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 2335,
-   "date": null,
+   "date": "20210218",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "dltheory"
@@ -9417,7 +9417,7 @@
    "title": "Séminaire Français d'Optimisation : Lénaïc Chizat",
    "channel": "Seminaire Optimisation",
    "duration": 3017,
-   "date": null,
+   "date": "20201119",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "dltheory"
@@ -9465,7 +9465,7 @@
    "title": "Intro to Deep Learning Theory",
    "channel": "Andrew Saxe",
    "duration": 3668,
-   "date": null,
+   "date": "20210703",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9477,7 +9477,7 @@
    "title": "Andrew Saxe: A theory of deep learning dynamics: Insights from the linear case",
    "channel": "DeepMath",
    "duration": 3584,
-   "date": null,
+   "date": "20180406",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9489,7 +9489,7 @@
    "title": "Training and generalization dynamics in simple deep networks",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 1988,
-   "date": null,
+   "date": "20191001",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9501,7 +9501,7 @@
    "title": "Keynote- Neural Race Reduction Dynamics of feature learning in deep architectures (Prof Andrew Saxe)",
    "channel": "Thinking About Thinking",
    "duration": 1499,
-   "date": null,
+   "date": "20260303",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9513,7 +9513,7 @@
    "title": "Three-Day Symposium on Deep Learning & Neural Networks: Andrew M. Saxe",
    "channel": "CMPlab",
    "duration": 3194,
-   "date": null,
+   "date": "20211120",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9525,7 +9525,7 @@
    "title": "Andrew Saxe - High-Dimensional Dynamics Of Generalization Errors [IndabaX South Africa 2019]",
    "channel": "Deep Learning IndabaX",
    "duration": 6654,
-   "date": null,
+   "date": "20190527",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory",
@@ -9550,7 +9550,7 @@
    "title": "Keynote Lecture: Andrew Saxe - CCN 2024",
    "channel": "Cognitive Computational Neuroscience",
    "duration": 4388,
-   "date": null,
+   "date": "20240810",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9562,7 +9562,7 @@
    "title": "Andrew Saxe - Strategically managing learning during perceptual decision making",
    "channel": "Cosyne 2022 Learning Workshop",
    "duration": 1231,
-   "date": null,
+   "date": "20220510",
    "speaker": "Andrew Saxe",
    "topics": [
     "dltheory"
@@ -9574,7 +9574,7 @@
    "title": "Alex Damian | Understanding Optimization in Deep Learning with Central Flows",
    "channel": "Harvard CMSA",
    "duration": 3056,
-   "date": null,
+   "date": "20251008",
    "speaker": "Alex Damian",
    "topics": [
     "dltheory"
@@ -9586,7 +9586,7 @@
    "title": "The Gaussian world is not enough - how data shapes neural network representations",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 3419,
-   "date": null,
+   "date": "20230706",
    "speaker": "Sebastian Goldt",
    "topics": [
     "unsup",
@@ -9599,7 +9599,7 @@
    "title": "Sebastian Goldt - Gaussian world is not enough: Analysing neural nets beyond Gaussian models of data",
    "channel": "One world theoretical machine learning",
    "duration": 3205,
-   "date": null,
+   "date": "20231229",
    "speaker": "Sebastian Goldt",
    "topics": [
     "unsup",
@@ -9612,7 +9612,7 @@
    "title": "Giulio Biroli - Generative AI and Diffusion Models: a Statistical Physics Analysis",
    "channel": "RoMaDS",
    "duration": 3495,
-   "date": null,
+   "date": "20231003",
    "speaker": "Giulio Biroli",
    "topics": [
     "unsup",
@@ -9625,7 +9625,7 @@
    "title": "Giulio Biroli - Loss Landscape of Neural Networks - EPFL Virtual Symposium",
    "channel": "Gerstner Lab",
    "duration": 2453,
-   "date": null,
+   "date": "20220223",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys"
@@ -9637,7 +9637,7 @@
    "title": "The many facets of the rough high-dimensional landscape problem ▸ Blackboard Talk by Giulio Biroli",
    "channel": "Kavli Institute for Theoretical Physics",
    "duration": 3904,
-   "date": null,
+   "date": "20200512",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -9675,7 +9675,7 @@
    "title": "Colloquium Nov 5, 2026 - Generative AI and Diffusion Models: A Statistical Physics Perspective",
    "channel": "NYU Physics",
    "duration": 4100,
-   "date": null,
+   "date": "20261111",
    "speaker": "Giulio Biroli",
    "topics": [
     "unsup",
@@ -9688,7 +9688,7 @@
    "title": "Giulio Biroli-Renormalisation group and machine learning: the Wavelet-Conditional RG-03-15-2023",
    "channel": "Leinweber Institute for Theoretical Physics",
    "duration": 4143,
-   "date": null,
+   "date": "20230324",
    "speaker": "Giulio Biroli",
    "topics": [
     "physics",
@@ -9701,7 +9701,7 @@
    "title": "\"On the benefit of over-parametrization in artificial neural networks\" — Giulio Biroli (ENS Paris)",
    "channel": "Math and Data Plus",
    "duration": 3220,
-   "date": null,
+   "date": "20201103",
    "speaker": "Giulio Biroli",
    "topics": [
     "dltheory"
@@ -9713,7 +9713,7 @@
    "title": "Giulio Biroli, Landscapes and Dynamics for High-dimensional Non-Convex Problems",
    "channel": "aurelien lucchi",
    "duration": 1900,
-   "date": null,
+   "date": "20230623",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -9726,7 +9726,7 @@
    "title": "Gotham City Physics X ML - Giulio Biroli",
    "channel": "Flatiron Institute",
    "duration": 2245,
-   "date": null,
+   "date": "20241125",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys"
@@ -9738,7 +9738,7 @@
    "title": "Salam Distinguished Lectures Series 2020 - Marc Mézard – 1 of 3",
    "channel": "International Centre for Theoretical Physics",
    "duration": 5336,
-   "date": null,
+   "date": "20200127",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9750,7 +9750,7 @@
    "title": "Salam Distinguished Lectures Series 2020 - Marc Mézard – 2 of 3",
    "channel": "International Centre for Theoretical Physics",
    "duration": 5114,
-   "date": null,
+   "date": "20200128",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9762,7 +9762,7 @@
    "title": "Salam Distinguished Lectures Series 2020 - Marc Mézard – 3 of 3",
    "channel": "International Centre for Theoretical Physics",
    "duration": 4902,
-   "date": null,
+   "date": "20200129",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9774,7 +9774,7 @@
    "title": "Plenary: Marc Mezard",
    "channel": "MSML21",
    "duration": 3540,
-   "date": null,
+   "date": "20210828",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9786,7 +9786,7 @@
    "title": "How diffusion theory is used to produce fake data  - Marc Mézard - SIFS Colloquium",
    "channel": "SIFS - Società Italiana di Fisica Statistica",
    "duration": 4416,
-   "date": null,
+   "date": "20260213",
    "speaker": "Marc Mézard",
    "topics": [
     "unsup",
@@ -9799,7 +9799,7 @@
    "title": "Marc Mézard - Statistical inference: the impact of statistical physics concepts and methods",
    "channel": "Chimera Channel",
    "duration": 3115,
-   "date": null,
+   "date": "20180924",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9811,7 +9811,7 @@
    "title": "GECCO2021 — Keynote — Marc Mézard — Statistical Physics and Statistical Inference",
    "channel": "Association for Computing Machinery (ACM)",
    "duration": 5036,
-   "date": null,
+   "date": "20210715",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9823,7 +9823,7 @@
    "title": "Marc Mézard: Statistical physics of inference current trends",
    "channel": "IPhT-TV",
    "duration": 2935,
-   "date": null,
+   "date": "20180613",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9835,7 +9835,7 @@
    "title": "Matrix Factorization with Neural Networks | Marc Mézard, Bocconi University, Milano",
    "channel": "The Theoretical Neuroscience Channel",
    "duration": 2672,
-   "date": null,
+   "date": "20240103",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9847,7 +9847,7 @@
    "title": "L’éclairage de la physique statistique sur quelques questions d’apprentissage machine by Marc Mézard",
    "channel": "PRAIRIE-PSAI",
    "duration": 4525,
-   "date": null,
+   "date": "20200615",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9859,7 +9859,7 @@
    "title": "Statistical Inference and Phase Transitions by Marc Mezard",
    "channel": "Canal Academies",
    "duration": 1956,
-   "date": null,
+   "date": "20190619",
    "speaker": "Marc Mézard",
    "topics": [
     "statphys"
@@ -9871,7 +9871,7 @@
    "title": "Marylou Gabrié \"Statistical mechanics of learning: the physicist’s view on learning theory\"",
    "channel": "Centre for AMO Physics at University of Warsaw",
    "duration": 7820,
-   "date": null,
+   "date": "20210831",
    "speaker": "Marylou Gabrié",
    "topics": [
     "statphys"
@@ -9883,7 +9883,7 @@
    "title": "General Seminar IPhT - Marylou Gabrié",
    "channel": "IPhT-TV",
    "duration": 4509,
-   "date": null,
+   "date": "20230328",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9895,7 +9895,7 @@
    "title": "Flatiron Wide Algorithms and Mathematics - Marylou Gabrié (October 20, 2020)",
    "channel": "Simons Foundation",
    "duration": 3766,
-   "date": null,
+   "date": "20201028",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9907,7 +9907,7 @@
    "title": "Flatiron Wide Algorithms and Mathematics - Marylou Gabrié",
    "channel": "Flatiron Institute",
    "duration": 3766,
-   "date": null,
+   "date": "20241203",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9919,7 +9919,7 @@
    "title": "Marylou Gabrié, Opportunities and Challenges in Enhancing Sampling with Learned Transport Maps",
    "channel": "aurelien lucchi",
    "duration": 2435,
-   "date": null,
+   "date": "20230623",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9931,7 +9931,7 @@
    "title": "DAOISM2026 #37: \"Assisting sampling with generative models\" by Marylou Gabrie",
    "channel": "Jérôme Pety",
    "duration": 1863,
-   "date": null,
+   "date": "20260602",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9943,7 +9943,7 @@
    "title": "Review: Generative models to assist sampling (Marylou Gabrié)",
    "channel": "Institut d'astrophysique de Paris",
    "duration": 3581,
-   "date": null,
+   "date": "20231218",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9955,7 +9955,7 @@
    "title": "Marylou Gabrie (LPENS)",
    "channel": "Institut Jean Le Rond d'Alembert",
    "duration": 3829,
-   "date": null,
+   "date": "20260319",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9967,7 +9967,7 @@
    "title": "Probabilistic sampling for physics: Transport-based Generative Models & Sampling,  Marylou Gabrié",
    "channel": "Institut Pascal",
    "duration": 3150,
-   "date": null,
+   "date": "20231004",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9979,7 +9979,7 @@
    "title": "Data Learning - Assisting Sampling with Learning: Adaptive Monte Carlo with Normalizing Flows",
    "channel": "DataLearning",
    "duration": 3637,
-   "date": null,
+   "date": "20220112",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -9991,7 +9991,7 @@
    "title": "Pierfrancesco Urbani | Separation of timescales controls feature learning...",
    "channel": "Harvard CMSA",
    "duration": 4405,
-   "date": null,
+   "date": "20260521",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "dltheory",
@@ -10004,7 +10004,7 @@
    "title": "Pierfrancesco Urbani - Statistical Physics of Stochastic Gradient Descent [IPhT60]",
    "channel": "IPhT-TV",
    "duration": 1661,
-   "date": null,
+   "date": "20240110",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "statphys"
@@ -10016,7 +10016,7 @@
    "title": "IAS Seminar #08/2026 Separation of timescales...in large neural networks – Pierfrancesco Urbani",
    "channel": "AI4I & IAS – Institute for Advanced Study",
    "duration": 3483,
-   "date": null,
+   "date": "20260901",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "dltheory",
@@ -10029,7 +10029,7 @@
    "title": "Generalization and overfitting in two-layer neural networks",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 3556,
-   "date": null,
+   "date": "20250317",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "dltheory",
@@ -10042,7 +10042,7 @@
    "title": "Pierfrancesco Urbani — Learning & Overfitting | Parisian Seminar on Mathematical Foundations for AI",
    "channel": "institut-legendre",
    "duration": 3320,
-   "date": null,
+   "date": "20261128",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "dltheory"
@@ -10054,7 +10054,7 @@
    "title": "ynamics of training and inference: from overparametrized two-layer networks to neural ODEs",
    "channel": "NSF-Simons NITMB",
    "duration": 2488,
-   "date": null,
+   "date": "20260828",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "dltheory"
@@ -10066,7 +10066,7 @@
    "title": "Pierfrancesco Urbani : Jamming and machine learning",
    "channel": "IPhT-TV",
    "duration": 2182,
-   "date": null,
+   "date": "20181205",
    "speaker": "Pierfrancesco Urbani",
    "topics": [
     "statphys"
@@ -10078,7 +10078,7 @@
    "title": "AJS - Lorenzo Bardone",
    "channel": "SISSA SIAM Student Chapter",
    "duration": 3350,
-   "date": null,
+   "date": "20250701",
    "speaker": "Lorenzo Bardone",
    "topics": [
     "unsup"
@@ -10090,7 +10090,7 @@
    "title": "AJS Lorenzo Bardone - Beyond Gaussian models:",
    "channel": "SISSA SIAM Student Chapter",
    "duration": 2362,
-   "date": null,
+   "date": "20230210",
    "speaker": "Lorenzo Bardone",
    "topics": [
     "unsup"
@@ -10102,7 +10102,7 @@
    "title": "Optimal denoising of rotationally invariant rectangular matrices",
    "channel": "MSML22",
    "duration": 1931,
-   "date": null,
+   "date": "20220831",
    "speaker": "Emanuele Troiani",
    "topics": [
     "highdim"
@@ -10114,7 +10114,7 @@
    "title": "Transfer Learning in Infinite Width Feature Learning Networks - Clarissa Lauditi-Young Seminars SIFS",
    "channel": "SIFS - Società Italiana di Fisica Statistica",
    "duration": 2079,
-   "date": null,
+   "date": "20260213",
    "speaker": "Clarissa Lauditi",
    "topics": [
     "dltheory"
@@ -10126,7 +10126,7 @@
    "title": "Prof. Francesca Mignacco | Optimal Learning Protocols Via Statistical Physics and Control Theory",
    "channel": "Newton Gateway to Mathematics",
    "duration": 2455,
-   "date": null,
+   "date": "20250924",
    "speaker": "Francesca Mignacco",
    "topics": [
     "statphys"
@@ -10138,7 +10138,7 @@
    "title": "Data Learning - Statistical physics of stochastic gradient descent",
    "channel": "DataLearning",
    "duration": 3543,
-   "date": null,
+   "date": "20211125",
    "speaker": "Francesca Mignacco",
    "topics": [
     "statphys"
@@ -10150,7 +10150,7 @@
    "title": "CLARIPHY Topical Meeting - Dynamical mean-field theory for SGD in non-linear neural networks",
    "channel": "CLARIPHY",
    "duration": 2421,
-   "date": null,
+   "date": "20210128",
    "speaker": "Francesca Mignacco",
    "topics": [
     "statphys"
@@ -10162,7 +10162,7 @@
    "title": "Statistical Physics Insights on Stochastic Gradient Descent | AI & Physics | Francesca Mignacco",
    "channel": "AMLD Intelligence Summit",
    "duration": 2379,
-   "date": null,
+   "date": "20220412",
    "speaker": "Francesca Mignacco",
    "topics": [
     "statphys"
@@ -10174,7 +10174,7 @@
    "title": "ISIT 2015 Tutorial: Information Theory Meets Machine Learning (1/3)",
    "channel": "IEEE Information Theory Society",
    "duration": 3141,
-   "date": null,
+   "date": "20170508",
    "speaker": "Emmanuel Abbe & Andrea Montanari",
    "topics": [
     "highdim",
@@ -10187,7 +10187,7 @@
    "title": "ISIT 2015 Tutorial: Information Theory Meets Machine Learning (2/3)",
    "channel": "IEEE Information Theory Society",
    "duration": 5131,
-   "date": null,
+   "date": "20160304",
    "speaker": "Emmanuel Abbe & Andrea Montanari",
    "topics": [
     "highdim",
@@ -10200,7 +10200,7 @@
    "title": "Emmanuel Abbé | Dynamic reasoning",
    "channel": "Harvard CMSA",
    "duration": 3623,
-   "date": null,
+   "date": "20260319",
    "speaker": "Emmanuel Abbe",
    "topics": [
     "dltheory"
@@ -10212,7 +10212,7 @@
    "title": "Learning Staircases",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 3831,
-   "date": null,
+   "date": "20211208",
    "speaker": "Emmanuel Abbe",
    "topics": [
     "dltheory"
@@ -10224,7 +10224,7 @@
    "title": "Learning and Testing for Gradient Descent",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 1930,
-   "date": null,
+   "date": "20201216",
    "speaker": "Emmanuel Abbe",
    "topics": [
     "dltheory"
@@ -10236,7 +10236,7 @@
    "title": "Stochastic block models and probabilistic reductions - Emmanuel Abbe",
    "channel": "Institute for Advanced Study",
    "duration": 4123,
-   "date": null,
+   "date": "20161128",
    "speaker": "Emmanuel Abbe",
    "topics": [
     "highdim"
@@ -10248,7 +10248,7 @@
    "title": "Luca Pesce | A spiked perspective on feature learning with gradient-based methods",
    "channel": "Harvard CMSA",
    "duration": 2825,
-   "date": null,
+   "date": "20260921",
    "speaker": "Luca Pesce",
    "topics": [
     "dltheory",
@@ -10261,7 +10261,7 @@
    "title": "Francesco Cagnetta: Deep Networks Learn to Parse Context-Free Languages from Local Statistics",
    "channel": "Formal Languages and Neural Networks Seminar",
    "duration": 2896,
-   "date": null,
+   "date": "20260401",
    "speaker": "Francesco Cagnetta",
    "topics": [
     "dltheory",
@@ -10274,7 +10274,7 @@
    "title": "The Large Deviations of the Whitening Process in Random Constraint Satisfaction Problems",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 2828,
-   "date": null,
+   "date": "20160510",
    "speaker": "Guilhem Semerjian",
    "topics": [
     "statphys"
@@ -10286,7 +10286,7 @@
    "title": "Phase Retrieval In High Dimensions: Statistical And Computational Phase Transitions",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 2110,
-   "date": null,
+   "date": "20210916",
    "speaker": "Antoine Maillard",
    "topics": [
     "highdim",
@@ -10299,7 +10299,7 @@
    "title": "Francis Bach: Denoising diffusion models without diffusions",
    "channel": "Centre de recherches mathématiques - CRM",
    "duration": 4335,
-   "date": null,
+   "date": "20250616",
    "speaker": "Francis Bach",
    "topics": [
     "unsup"
@@ -10311,7 +10311,7 @@
    "title": "Francis Bach: Optimization for machine learning",
    "channel": "Centre International de Rencontres Mathématiques",
    "duration": 3832,
-   "date": null,
+   "date": "20220621",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10323,7 +10323,7 @@
    "title": "Seminar@SystemX - Francis Bach (Inria – ENS Paris)",
    "channel": "IRT SystemX",
    "duration": 3871,
-   "date": null,
+   "date": "20240701",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10335,7 +10335,7 @@
    "title": "Bourbaki - 18/06/2016 - 2/4 - Francis BACH",
    "channel": "Institut Henri Poincaré",
    "duration": 4274,
-   "date": null,
+   "date": "20160618",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10347,7 +10347,7 @@
    "title": "IDSS Distinguished Seminar Series, October 16, 2018 | Francis Bach",
    "channel": "MIT Institute for Data, Systems, and Society",
    "duration": 3349,
-   "date": null,
+   "date": "20181024",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10359,7 +10359,7 @@
    "title": "Large Scale Machine Learning Over Networks by Francis Bach",
    "channel": "PRAIRIE-PSAI",
    "duration": 4058,
-   "date": null,
+   "date": "20200827",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10371,7 +10371,7 @@
    "title": "Keynote 1: Francis Bach (Mérieux Tue 11:30)",
    "channel": "COLT",
    "duration": 3952,
-   "date": null,
+   "date": "20250718",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10383,7 +10383,7 @@
    "title": "Francis Bach (INRIA): Distributed Machine Learning over Networks",
    "channel": "FODSI",
    "duration": 3380,
-   "date": null,
+   "date": "20201117",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10395,7 +10395,7 @@
    "title": "Talk by Francis Bach (Inria Paris, France)",
    "channel": "POEMA ITN",
    "duration": 2916,
-   "date": null,
+   "date": "20220915",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10407,7 +10407,7 @@
    "title": "Data Science @ ESIEE Paris - Francis Bach",
    "channel": "Laurent Najman",
    "duration": 1927,
-   "date": null,
+   "date": "20140628",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10419,7 +10419,7 @@
    "title": "Francis Bach (Inria) - Convex and non convex optimization for machine learning",
    "channel": "Fondation Hadamard",
    "duration": 2139,
-   "date": null,
+   "date": "20210315",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound",
@@ -10432,7 +10432,7 @@
    "title": "Fronteras en Computación Matemática: Francis Bach (INRIA/ENS)",
    "channel": "Posgrado en Ciencias de la Computacion de CIMAT",
    "duration": 3673,
-   "date": null,
+   "date": "20201124",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10444,7 +10444,7 @@
    "title": "NIPS 2016 Workshop on Nonconvex Optimization: Francis Bach (Submodularity: Discrete to Continuous)",
    "channel": "Nonconvex Optimization",
    "duration": 1649,
-   "date": null,
+   "date": "20170615",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10456,7 +10456,7 @@
    "title": "Probability and machine learning - Francis Bach (ENS Paris)",
    "channel": "IRIF",
    "duration": 2511,
-   "date": null,
+   "date": "20241008",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10468,7 +10468,7 @@
    "title": "VMVW02 | Dr. Francis Bach | Breaking the Curse of Dimensionality with Convex Neural Networks",
    "channel": "INI Seminar Room 1",
    "duration": 2885,
-   "date": null,
+   "date": "20251215",
    "speaker": "Francis Bach",
    "topics": [
     "dltheory"
@@ -10480,7 +10480,7 @@
    "title": "Francis Bach: Gradient descent on infinitely wide neural networks: Global convergence and...",
    "channel": "International Mathematical Union",
    "duration": 2696,
-   "date": null,
+   "date": "20220713",
    "speaker": "Francis Bach",
    "topics": [
     "dltheory"
@@ -10492,7 +10492,7 @@
    "title": "STSW04 | Dr. Francis Bach | Statistical Optimality of Stochastic Gradient Descent on Hard Learning",
    "channel": "INI Seminar Room 1",
    "duration": 2750,
-   "date": null,
+   "date": "20251215",
    "speaker": "Francis Bach",
    "topics": [
     "scaling",
@@ -10505,7 +10505,7 @@
    "title": "NIPS Randomized Algorithms - Francis Bach: Minimizing finite sums with stochastic average gradient",
    "channel": "Alex Smola",
    "duration": 1639,
-   "date": null,
+   "date": "20140115",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10517,7 +10517,7 @@
    "title": "Francis Bach - The Quest for Adaptivity",
    "channel": "TOPML Workshop",
    "duration": 3487,
-   "date": null,
+   "date": "20220602",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10529,7 +10529,7 @@
    "title": "Francis Bach - Machine learning and optimization for massive data",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 3750,
-   "date": null,
+   "date": "20150508",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10541,7 +10541,7 @@
    "title": "Francis Bach - Information theory through kernel methods",
    "channel": "One world theoretical machine learning",
    "duration": 3372,
-   "date": null,
+   "date": "20221207",
    "speaker": "Francis Bach",
    "topics": [
     "mlfound"
@@ -10553,7 +10553,7 @@
    "title": "Jean Barbier - Beyond the thermodynamic limit in high-dimensional inference",
    "channel": "Chimera Channel",
    "duration": 1818,
-   "date": null,
+   "date": "20190918",
    "speaker": "Jean Barbier",
    "topics": [
     "statphys",
@@ -10566,7 +10566,7 @@
    "title": "LSIT 2019, Day 1: Jean Barbier (EPFL)",
    "channel": "London Symposium on Information Theory 2019",
    "duration": 1536,
-   "date": null,
+   "date": "20190726",
    "speaker": "Jean Barbier",
    "topics": [
     "highdim"
@@ -10578,7 +10578,7 @@
    "title": "Bayesian limits in structured PCA, and how to reach them, J. Barbier (ICTP Trieste)",
    "channel": "NCCR SwissMAP",
    "duration": 2580,
-   "date": null,
+   "date": "20221027",
    "speaker": "Jean Barbier",
    "topics": [
     "highdim",
@@ -10591,7 +10591,7 @@
    "title": "Towards a theoretical foundation of neural networks - Jason Lee",
    "channel": "Institute for Advanced Study",
    "duration": 1480,
-   "date": null,
+   "date": "20191016",
    "speaker": "Jason D. Lee",
    "topics": [
     "dltheory"
@@ -10603,7 +10603,7 @@
    "title": "CAIDA Talk - June 22, 2020 - Jason Lee",
    "channel": "UBC CAIDA",
    "duration": 3480,
-   "date": null,
+   "date": "20200624",
    "speaker": "Jason D. Lee",
    "topics": [
     "dltheory"
@@ -10615,7 +10615,7 @@
    "title": "MBZUAI AI Quorum - SlowDNN - Jason Lee",
    "channel": "MBZUAI",
    "duration": 2663,
-   "date": null,
+   "date": "20230125",
    "speaker": "Jason D. Lee",
    "topics": [
     "dltheory"
@@ -10627,7 +10627,7 @@
    "title": "TILOS Seminar: How Transformers Learn Causal Structure with Gradient Descent",
    "channel": "TILOS AI",
    "duration": 2855,
-   "date": null,
+   "date": "20241120",
    "speaker": "Jason D. Lee",
    "topics": [
     "dltheory",
@@ -10640,7 +10640,7 @@
    "title": "Jamie Simon: Theoretical principles for how neural networks learn and generalize",
    "channel": "Imbue",
    "duration": 3715,
-   "date": null,
+   "date": "20230622",
    "speaker": "Jamie Simon",
    "topics": [
     "dltheory",
@@ -10653,7 +10653,7 @@
    "title": "There Will Be a Scientific Theory of Deep Learning",
    "channel": "Imbue",
    "duration": 5617,
-   "date": null,
+   "date": "20260424",
    "speaker": "Jamie Simon",
    "topics": [
     "dltheory"
