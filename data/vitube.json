@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "topics": [
   {
    "id": "statphys",
@@ -36,59 +36,140 @@
  ],
  "series": [
   {
-   "id": "les-houches-2022",
-   "title": "Les Houches 2022 — Statistical Physics and Machine Learning",
+   "id": "les-houches-2022-bahri",
+   "title": "Yasaman Bahri — Les Houches 2022",
    "topic": "statphys",
-   "kind": "school",
+   "kind": "course",
    "videos": [
     "lwePEWAjSaQ",
     "yt9-Leh8twQ",
-    "lRS2wiyGIlg",
+    "lRS2wiyGIlg"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-hanin",
+   "title": "Boris Hanin — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "mEdUi8gu3vE",
-    "o4tDhCJTu0M",
+    "o4tDhCJTu0M"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-biroli",
+   "title": "Giulio Biroli — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "yIyLQ_UmxsY",
     "uKHQzGXYq7w",
     "tWKhN9CDLN8",
     "nYVT5onfJvk",
-    "6kJ-QLcuINQ",
+    "6kJ-QLcuINQ"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-kempe",
+   "title": "Julia Kempe — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "j5emVzI0xxg",
     "rBkZiD8Esqg",
     "g7hE0xL6ap4",
     "0wJND-FmwJ4",
-    "6zQ1gFIgd18",
+    "6zQ1gFIgd18"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-lecun",
+   "title": "Yann LeCun — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "_IqJCWsSo6M",
     "P2podqIHR98",
     "FDIW3eAr-U0",
-    "Grhz8RXYfxw",
+    "Grhz8RXYfxw"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-monasson",
+   "title": "Rémi Monasson — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "cEnYF4X_QGQ",
     "Fh-dGAqGzMQ",
     "66D_XkfnDiE",
     "yX3gtU4z-FM",
     "urLYt1GRcfE",
-    "GqR1sQZfroI",
+    "GqR1sQZfroI"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-montanari",
+   "title": "Andrea Montanari — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "QPSMMWR-Kmk",
     "qeHnAYVn9ro",
     "vVLWKNRX0P0",
     "7kBbydTjFkQ",
-    "fWIqCm9veRc",
+    "fWIqCm9veRc"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-sompolinsky",
+   "title": "Haim Sompolinsky — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "sJswk8JhdOk",
     "UQJczW57u-U",
     "h6l9QbDfVDg",
     "jmu4kqCxaOY",
     "Oe7bPcC4uiI",
-    "I8lfF0kSEQg",
+    "I8lfF0kSEQg"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-srebro",
+   "title": "Nathan Srebro — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "tMxdeEb5O2Q",
     "z2g1vhFQO6k",
     "rtSB8SStcN8",
     "iQbKxFBrGBM",
     "6BRH4BvhEdA",
-    "rpm2NIwriL8",
+    "rpm2NIwriL8"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
+  },
+  {
+   "id": "les-houches-2022-vanden-eijnden",
+   "title": "Eric Vanden-Eijnden — Les Houches 2022",
+   "topic": "statphys",
+   "kind": "course",
+   "videos": [
     "pHLPgLz7y88",
     "KUWYL_nFqe4",
     "ptTnFeDxkc0",
-    "vQSr4srbQ3E",
-    "UDBH3OJaor8"
-   ]
+    "vQSr4srbQ3E"
+   ],
+   "school": "Les Houches 2022 — Statistical Physics and Machine Learning"
   },
   {
    "id": "physics-of-learning-survey",
@@ -272,7 +353,7 @@
    "title": "Yasaman Bahri - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 5900,
-   "date": null,
+   "date": "20220725",
    "speaker": "Yasaman Bahri",
    "topics": [
     "dltheory",
@@ -285,7 +366,7 @@
    "title": "Yasaman Bahri - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5928,
-   "date": null,
+   "date": "20220726",
    "speaker": "Yasaman Bahri",
    "topics": [
     "dltheory",
@@ -298,7 +379,7 @@
    "title": "Yasaman Bahri - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 5234,
-   "date": null,
+   "date": "20220727",
    "speaker": "Yasaman Bahri",
    "topics": [
     "dltheory",
@@ -311,7 +392,7 @@
    "title": "Boris Hanin - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 5021,
-   "date": null,
+   "date": "20220730",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory",
@@ -324,7 +405,7 @@
    "title": "Boris Hanin - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 4995,
-   "date": null,
+   "date": "20220730",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory",
@@ -337,7 +418,7 @@
    "title": "Giulio Biroli - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 5440,
-   "date": null,
+   "date": "20220710",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -350,7 +431,7 @@
    "title": "Giulio Biroli - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5159,
-   "date": null,
+   "date": "20220710",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -363,7 +444,7 @@
    "title": "Giulio Biroli - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 5572,
-   "date": null,
+   "date": "20220711",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -376,7 +457,7 @@
    "title": "Giulio Biroli - Lecture 4",
    "channel": "LesHouches2022",
    "duration": 4906,
-   "date": null,
+   "date": "20220712",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -389,7 +470,7 @@
    "title": "Giulio Biroli - Lecture 5",
    "channel": "LesHouches2022",
    "duration": 4285,
-   "date": null,
+   "date": "20220713",
    "speaker": "Giulio Biroli",
    "topics": [
     "statphys",
@@ -402,7 +483,7 @@
    "title": "Julia Kempe - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 5438,
-   "date": null,
+   "date": "20220725",
    "speaker": "Julia Kempe",
    "topics": [
     "scaling",
@@ -415,7 +496,7 @@
    "title": "Julia Kempe - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5226,
-   "date": null,
+   "date": "20220726",
    "speaker": "Julia Kempe",
    "topics": [
     "scaling",
@@ -428,7 +509,7 @@
    "title": "Julia Kempe - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 5263,
-   "date": null,
+   "date": "20220727",
    "speaker": "Julia Kempe",
    "topics": [
     "scaling",
@@ -441,7 +522,7 @@
    "title": "Julia Kempe - Lecture 4 (part 1)",
    "channel": "LesHouches2022",
    "duration": 2721,
-   "date": null,
+   "date": "20220728",
    "speaker": "Julia Kempe",
    "topics": [
     "scaling",
@@ -454,7 +535,7 @@
    "title": "Julia Kempe - Lecture 4 (part 2)",
    "channel": "LesHouches2022",
    "duration": 2387,
-   "date": null,
+   "date": "20220728",
    "speaker": "Julia Kempe",
    "topics": [
     "scaling",
@@ -467,7 +548,7 @@
    "title": "Yann LeCun - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 5409,
-   "date": null,
+   "date": "20220720",
    "speaker": "Yann LeCun",
    "topics": [
     "unsup",
@@ -480,7 +561,7 @@
    "title": "Yann LeCun - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5443,
-   "date": null,
+   "date": "20220722",
    "speaker": "Yann LeCun",
    "topics": [
     "unsup",
@@ -493,7 +574,7 @@
    "title": "Yann LeCun - Lecture 3 (part 1)",
    "channel": "LesHouches2022",
    "duration": 2376,
-   "date": null,
+   "date": "20220726",
    "speaker": "Yann LeCun",
    "topics": [
     "unsup",
@@ -506,7 +587,7 @@
    "title": "Yann LeCun - Lecture 3 (part 2)",
    "channel": "LesHouches2022",
    "duration": 3477,
-   "date": null,
+   "date": "20220726",
    "speaker": "Yann LeCun",
    "topics": [
     "unsup",
@@ -519,7 +600,7 @@
    "title": "Rémi Monasson - Lecture 1 (part 1)",
    "channel": "LesHouches2022",
    "duration": 2569,
-   "date": null,
+   "date": "20220710",
    "speaker": "Rémi Monasson",
    "topics": [
     "statphys",
@@ -532,7 +613,7 @@
    "title": "Rémi Monasson - Lecture 1 (part 2)",
    "channel": "LesHouches2022",
    "duration": 2219,
-   "date": null,
+   "date": "20220710",
    "speaker": "Rémi Monasson",
    "topics": [
     "statphys",
@@ -545,7 +626,7 @@
    "title": "Rémi Monasson - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5445,
-   "date": null,
+   "date": "20220710",
    "speaker": "Rémi Monasson",
    "topics": [
     "statphys",
@@ -558,7 +639,7 @@
    "title": "Rémi Monasson - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 5555,
-   "date": null,
+   "date": "20220710",
    "speaker": "Rémi Monasson",
    "topics": [
     "statphys",
@@ -571,7 +652,7 @@
    "title": "Rémi Monasson - Lecture 4",
    "channel": "LesHouches2022",
    "duration": 5280,
-   "date": null,
+   "date": "20220710",
    "speaker": "Rémi Monasson",
    "topics": [
     "statphys",
@@ -584,7 +665,7 @@
    "title": "Rémi Monasson - Lecture 5",
    "channel": "LesHouches2022",
    "duration": 5710,
-   "date": null,
+   "date": "20220711",
    "speaker": "Rémi Monasson",
    "topics": [
     "statphys",
@@ -597,7 +678,7 @@
    "title": "Andrea Montanari - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 5132,
-   "date": null,
+   "date": "20220711",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory",
@@ -610,7 +691,7 @@
    "title": "Andrea Montanari - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5265,
-   "date": null,
+   "date": "20220712",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory",
@@ -623,7 +704,7 @@
    "title": "Andrea Montanari - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 5913,
-   "date": null,
+   "date": "20220713",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory",
@@ -636,7 +717,7 @@
    "title": "Andrea Montanari - Lecture 4",
    "channel": "LesHouches2022",
    "duration": 5274,
-   "date": null,
+   "date": "20220714",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory",
@@ -649,7 +730,7 @@
    "title": "Andrea Montanari - Lecture 5",
    "channel": "LesHouches2022",
    "duration": 5310,
-   "date": null,
+   "date": "20220715",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory",
@@ -662,7 +743,7 @@
    "title": "Haim Sompolinsky - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 6254,
-   "date": null,
+   "date": "20220715",
    "speaker": "Haim Sompolinsky",
    "topics": [
     "statphys"
@@ -674,7 +755,7 @@
    "title": "Haim Sompolinsky - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5730,
-   "date": null,
+   "date": "20220715",
    "speaker": "Haim Sompolinsky",
    "topics": [
     "statphys"
@@ -686,7 +767,7 @@
    "title": "Haim Sompolinsky - Lecture 3 (part 1)",
    "channel": "LesHouches2022",
    "duration": 3222,
-   "date": null,
+   "date": "20220718",
    "speaker": "Haim Sompolinsky",
    "topics": [
     "statphys"
@@ -698,7 +779,7 @@
    "title": "Haim Sompolinsky - Lecture 3 (part 2)",
    "channel": "LesHouches2022",
    "duration": 2223,
-   "date": null,
+   "date": "20220718",
    "speaker": "Haim Sompolinsky",
    "topics": [
     "statphys"
@@ -710,7 +791,7 @@
    "title": "Haim Sompolinsky - Lecture 4",
    "channel": "LesHouches2022",
    "duration": 5490,
-   "date": null,
+   "date": "20220719",
    "speaker": "Haim Sompolinsky",
    "topics": [
     "statphys"
@@ -722,7 +803,7 @@
    "title": "Haim Sompolinsky - Lecture 5",
    "channel": "LesHouches2022",
    "duration": 5545,
-   "date": null,
+   "date": "20220720",
    "speaker": "Haim Sompolinsky",
    "topics": [
     "statphys"
@@ -734,7 +815,7 @@
    "title": "Nati Srebro - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 6027,
-   "date": null,
+   "date": "20220710",
    "speaker": "Nathan Srebro",
    "topics": [
     "mlfound",
@@ -747,7 +828,7 @@
    "title": "Nati Srebro - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5552,
-   "date": null,
+   "date": "20220710",
    "speaker": "Nathan Srebro",
    "topics": [
     "mlfound",
@@ -760,7 +841,7 @@
    "title": "Nati Srebro - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 6079,
-   "date": null,
+   "date": "20220713",
    "speaker": "Nathan Srebro",
    "topics": [
     "mlfound",
@@ -773,7 +854,7 @@
    "title": "Nati Srebro - Lecture 4",
    "channel": "LesHouches2022",
    "duration": 5946,
-   "date": null,
+   "date": "20220713",
    "speaker": "Nathan Srebro",
    "topics": [
     "mlfound",
@@ -786,7 +867,7 @@
    "title": "Nati Srebro - Lecture 5",
    "channel": "LesHouches2022",
    "duration": 5223,
-   "date": null,
+   "date": "20220718",
    "speaker": "Nathan Srebro",
    "topics": [
     "mlfound",
@@ -799,7 +880,7 @@
    "title": "Nati Srebro - Lecture 5bis",
    "channel": "LesHouches2022",
    "duration": 5533,
-   "date": null,
+   "date": "20220718",
    "speaker": "Nathan Srebro",
    "topics": [
     "mlfound",
@@ -812,7 +893,7 @@
    "title": "Eric Vanden-Eijnden - Lecture 1",
    "channel": "LesHouches2022",
    "duration": 6076,
-   "date": null,
+   "date": "20220725",
    "speaker": "Eric Vanden-Eijnden",
    "topics": [
     "unsup",
@@ -825,7 +906,7 @@
    "title": "Eric Vanden-Eijnden - Lecture 1bis",
    "channel": "LesHouches2022",
    "duration": 4530,
-   "date": null,
+   "date": "20220727",
    "speaker": "Eric Vanden-Eijnden",
    "topics": [
     "unsup",
@@ -838,7 +919,7 @@
    "title": "Eric Vanden-Eijnden - Lecture 2",
    "channel": "LesHouches2022",
    "duration": 5484,
-   "date": null,
+   "date": "20220726",
    "speaker": "Eric Vanden-Eijnden",
    "topics": [
     "unsup",
@@ -851,7 +932,7 @@
    "title": "Eric Vanden-Eijnden - Lecture 3",
    "channel": "LesHouches2022",
    "duration": 5519,
-   "date": null,
+   "date": "20220727",
    "speaker": "Eric Vanden-Eijnden",
    "topics": [
     "unsup",
@@ -864,7 +945,7 @@
    "title": "Matthieu Wyart",
    "channel": "LesHouches2022",
    "duration": 4509,
-   "date": null,
+   "date": "20220728",
    "speaker": "Matthieu Wyart",
    "topics": [
     "dltheory"
@@ -876,7 +957,7 @@
    "title": "Survey Lecture 1: Cengiz Pehlevan",
    "channel": "Physics of Learning",
    "duration": 2910,
-   "date": null,
+   "date": "20240823",
    "speaker": "Cengiz Pehlevan",
    "topics": [
     "statphys",
@@ -889,7 +970,7 @@
    "title": "Survey Lecture 2: Matthieu Wyart",
    "channel": "Physics of Learning",
    "duration": 3272,
-   "date": null,
+   "date": "20240827",
    "speaker": "Matthieu Wyart",
    "topics": [
     "statphys",
@@ -902,7 +983,7 @@
    "title": "Survey Lecture 3: Julia Kempe",
    "channel": "Physics of Learning",
    "duration": 3341,
-   "date": null,
+   "date": "20240906",
    "speaker": "Julia Kempe",
    "topics": [
     "statphys",
@@ -915,7 +996,7 @@
    "title": "Survey Lecture 4: Jim Halverson",
    "channel": "Physics of Learning",
    "duration": 3561,
-   "date": null,
+   "date": "20240920",
    "speaker": "James Halverson",
    "topics": [
     "statphys",
@@ -928,7 +1009,7 @@
    "title": "Survey Lecture 5: Bernd Rosenow",
    "channel": "Physics of Learning",
    "duration": 3687,
-   "date": null,
+   "date": "20240927",
    "speaker": "Bernd Rosenow",
    "topics": [
     "statphys",
@@ -941,7 +1022,7 @@
    "title": "Survey Lecture 6: Miranda Cheng",
    "channel": "Physics of Learning",
    "duration": 3612,
-   "date": null,
+   "date": "20241026",
    "speaker": "Miranda Cheng",
    "topics": [
     "statphys",
@@ -954,7 +1035,7 @@
    "title": "Survey Lecture 7: Eva Silverstein",
    "channel": "Physics of Learning",
    "duration": 4213,
-   "date": null,
+   "date": "20241121",
    "speaker": "Eva Silverstein",
    "topics": [
     "statphys",
@@ -967,7 +1048,7 @@
    "title": "Survey Lecture 8: Surya Ganguli",
    "channel": "Physics of Learning",
    "duration": 4220,
-   "date": null,
+   "date": "20241206",
    "speaker": "Surya Ganguli",
    "topics": [
     "statphys"
@@ -979,7 +1060,7 @@
    "title": "Survey Lecture 9: Yuhai Tu",
    "channel": "Physics of Learning",
    "duration": 4103,
-   "date": null,
+   "date": "20250109",
    "speaker": "Yuhai Tu",
    "topics": [
     "statphys",
@@ -992,7 +1073,7 @@
    "title": "Survey Lecture 10: Michael Douglas",
    "channel": "Physics of Learning",
    "duration": 3861,
-   "date": null,
+   "date": "20250203",
    "speaker": "Michael Douglas",
    "topics": [
     "statphys",
@@ -1005,7 +1086,7 @@
    "title": "Survey Lecture 11: Florent Krzakala",
    "channel": "Physics of Learning",
    "duration": 3946,
-   "date": null,
+   "date": "20250214",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -1018,7 +1099,7 @@
    "title": "Survey Lecture 12: Maissam Barkeshli",
    "channel": "Physics of Learning",
    "duration": 3813,
-   "date": null,
+   "date": "20251105",
    "speaker": "Maissam Barkeshli",
    "topics": [
     "statphys",
@@ -1031,7 +1112,7 @@
    "title": "Survey Lecture 13: Julia Kempe",
    "channel": "Physics of Learning",
    "duration": 3432,
-   "date": null,
+   "date": "20251105",
    "speaker": "Julia Kempe",
    "topics": [
     "statphys",
@@ -1044,7 +1125,7 @@
    "title": "Survey Lecture 14: Lenka Zdeborová",
    "channel": "Physics of Learning",
    "duration": 4140,
-   "date": null,
+   "date": "20251112",
    "speaker": "Lenka Zdeborová",
    "topics": [
     "statphys",
@@ -1159,7 +1240,7 @@
    "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 1",
    "channel": "Applied Probability Society",
    "duration": 5885,
-   "date": null,
+   "date": "20250902",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory",
@@ -1172,7 +1253,7 @@
    "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 2",
    "channel": "Applied Probability Society",
    "duration": 5816,
-   "date": null,
+   "date": "20250902",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory",
@@ -1185,7 +1266,7 @@
    "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 3",
    "channel": "Applied Probability Society",
    "duration": 5425,
-   "date": null,
+   "date": "20250902",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory",
@@ -1198,7 +1279,7 @@
    "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 4",
    "channel": "Applied Probability Society",
    "duration": 5364,
-   "date": null,
+   "date": "20250904",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory",
@@ -1211,7 +1292,7 @@
    "title": "[APS 2025 Summer School] Bruno Loureiro - Lecture 5",
    "channel": "Applied Probability Society",
    "duration": 5415,
-   "date": null,
+   "date": "20250904",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory",
@@ -1224,7 +1305,7 @@
    "title": "[APS 2025 Summer School] Matus Telgarski - Lecture 1",
    "channel": "Applied Probability Society",
    "duration": 5181,
-   "date": null,
+   "date": "20250904",
    "speaker": "Matus Telgarsky",
    "topics": [
     "dltheory"
@@ -1236,7 +1317,7 @@
    "title": "[APS 2025 Summer School] Matus Telgarski - Lecture 2",
    "channel": "Applied Probability Society",
    "duration": 5388,
-   "date": null,
+   "date": "20250904",
    "speaker": "Matus Telgarsky",
    "topics": [
     "dltheory"
@@ -1248,7 +1329,7 @@
    "title": "[APS 2025 Summer School] Matus Telgarski - Lecture 3",
    "channel": "Applied Probability Society",
    "duration": 5265,
-   "date": null,
+   "date": "20250904",
    "speaker": "Matus Telgarsky",
    "topics": [
     "dltheory"
@@ -1260,7 +1341,7 @@
    "title": "[APS 2025 Summer School] Vladimir Koltchinskii - Lecture 1",
    "channel": "Applied Probability Society",
    "duration": 5218,
-   "date": null,
+   "date": "20250904",
    "speaker": "Vladimir Koltchinskii",
    "topics": [
     "highdim",
@@ -1273,7 +1354,7 @@
    "title": "[APS 2025 Summer School] Vladimir Koltchinskii - Lecture 2",
    "channel": "Applied Probability Society",
    "duration": 5519,
-   "date": null,
+   "date": "20250904",
    "speaker": "Vladimir Koltchinskii",
    "topics": [
     "highdim",
@@ -1286,7 +1367,7 @@
    "title": "[APS 2025 Summer School] Vladimir Koltchinskii - Lecture 3",
    "channel": "Applied Probability Society",
    "duration": 5758,
-   "date": null,
+   "date": "20250904",
    "speaker": "Vladimir Koltchinskii",
    "topics": [
     "highdim",
@@ -1299,7 +1380,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 1",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5045,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1311,7 +1392,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 2",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5746,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1323,7 +1404,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 3",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5223,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1335,7 +1416,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 4",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5389,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1347,7 +1428,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 5",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5476,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1359,7 +1440,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 6",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5424,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1371,7 +1452,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 7",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5552,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1383,7 +1464,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 8",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5427,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1395,7 +1476,7 @@
    "title": "A statistical physics perspective on the theory of machine learning - session 9",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 5250,
-   "date": null,
+   "date": "20260407",
    "speaker": "Mauro Pastore",
    "topics": [
     "statphys"
@@ -1558,7 +1639,7 @@
    "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) -  Lecture 1",
    "channel": "University of Chicago Department of Mathematics",
    "duration": 4132,
-   "date": null,
+   "date": "20260407",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -1570,7 +1651,7 @@
    "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 2",
    "channel": "University of Chicago Department of Mathematics",
    "duration": 3383,
-   "date": null,
+   "date": "20260407",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -1582,7 +1663,7 @@
    "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 3",
    "channel": "University of Chicago Department of Mathematics",
    "duration": 3450,
-   "date": null,
+   "date": "20260409",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -1594,7 +1675,7 @@
    "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 4",
    "channel": "University of Chicago Department of Mathematics",
    "duration": 4255,
-   "date": null,
+   "date": "20260410",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -1606,7 +1687,7 @@
    "title": "Mathematics of Deep Learning - Boris Hanin (Princeton) - Lecture 5",
    "channel": "University of Chicago Department of Mathematics",
    "duration": 3676,
-   "date": null,
+   "date": "20260411",
    "speaker": "Boris Hanin",
    "topics": [
     "dltheory"
@@ -1618,7 +1699,7 @@
    "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning I July 10",
    "channel": "BSS Physics School",
    "duration": 5727,
-   "date": null,
+   "date": "20170811",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -1631,7 +1712,7 @@
    "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning II July 11",
    "channel": "BSS Physics School",
    "duration": 5404,
-   "date": null,
+   "date": "20170811",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -1644,7 +1725,7 @@
    "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning III July 13",
    "channel": "BSS Physics School",
    "duration": 5786,
-   "date": null,
+   "date": "20170811",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -1657,7 +1738,7 @@
    "title": "F  Krzakala Compressed Sensing, Neural Networks, Machine Learning IV July 14",
    "channel": "BSS Physics School",
    "duration": 5580,
-   "date": null,
+   "date": "20170811",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -1670,7 +1751,7 @@
    "title": "Giulio Biroli - 1/3 Generative AI and Diffusion Models: a Statistical Physics Analysis",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 5935,
-   "date": null,
+   "date": "20250625",
    "speaker": "Giulio Biroli",
    "topics": [
     "unsup",
@@ -1683,7 +1764,7 @@
    "title": "Giulio Biroli - 2/3 Generative AI and Diffusion Models: a Statistical Physics Analysis",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 5430,
-   "date": null,
+   "date": "20250626",
    "speaker": "Giulio Biroli",
    "topics": [
     "unsup",
@@ -1696,7 +1777,7 @@
    "title": "Giulio Biroli - 3/3 Generative AI and Diffusion Models: a Statistical Physics Analysis",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 5340,
-   "date": null,
+   "date": "20250701",
    "speaker": "Giulio Biroli",
    "topics": [
     "unsup",
@@ -1709,7 +1790,7 @@
    "title": "Gérard Ben Arous - 1/4 Random Matrices and Dynamics of Optimization in Very High Dimensions",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 7383,
-   "date": null,
+   "date": "20240325",
    "speaker": "Gérard Ben Arous",
    "topics": [
     "highdim",
@@ -1722,7 +1803,7 @@
    "title": "Gérard Ben Arous - 2/4 Random Matrices and Dynamics of Optimization in Very High Dimensions",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 7507,
-   "date": null,
+   "date": "20240326",
    "speaker": "Gérard Ben Arous",
    "topics": [
     "highdim",
@@ -1735,7 +1816,7 @@
    "title": "Gérard Ben Arous - 3/4 Random Matrices and Dynamics of Optimization in Very High Dimensions",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 6696,
-   "date": null,
+   "date": "20240327",
    "speaker": "Gérard Ben Arous",
    "topics": [
     "highdim",
@@ -1748,7 +1829,7 @@
    "title": "Gérard Ben Arous - 4/4 Random Matrices and Dynamics of Optimization in Very High Dimensions (4/4)",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 5662,
-   "date": null,
+   "date": "20240401",
    "speaker": "Gérard Ben Arous",
    "topics": [
     "highdim",
@@ -1761,7 +1842,7 @@
    "title": "What is a Transformer? (Transformer Walkthrough Part 1/2)",
    "channel": "Neel Nanda",
    "duration": 3781,
-   "date": null,
+   "date": "20230501",
    "speaker": "Neel Nanda",
    "topics": [
     "interp",
@@ -1774,7 +1855,7 @@
    "title": "Implementing GPT-2 From Scratch (Transformer Walkthrough Part 2/2)",
    "channel": "Neel Nanda",
    "duration": 4765,
-   "date": null,
+   "date": "20230501",
    "speaker": "Neel Nanda",
    "topics": [
     "interp",
@@ -1787,7 +1868,7 @@
    "title": "A Walkthrough of A Mathematical Framework for Transformer Circuits",
    "channel": "Neel Nanda",
    "duration": 10214,
-   "date": null,
+   "date": "20221014",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1799,7 +1880,7 @@
    "title": "A Walkthrough of In-Context Learning and Induction Heads Part 1 of 2 (w/ Charles Frye)",
    "channel": "Neel Nanda",
    "duration": 3832,
-   "date": null,
+   "date": "20221122",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1811,7 +1892,7 @@
    "title": "A Walkthrough of Toy Models of Superposition w/ Jess Smith",
    "channel": "Neel Nanda",
    "duration": 8975,
-   "date": null,
+   "date": "20221227",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1823,7 +1904,7 @@
    "title": "A Walkthrough of Interpretability in the Wild Part 1/2: Overview (w/ authors Kevin, Arthur, Alex)",
    "channel": "Neel Nanda",
    "duration": 3440,
-   "date": null,
+   "date": "20221107",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1835,7 +1916,7 @@
    "title": "A Walkthrough of Interpretability in the Wild Part 2/2: Deep Dive (w/ authors Kevin, Arthur & Alex)",
    "channel": "Neel Nanda",
    "duration": 6365,
-   "date": null,
+   "date": "20221107",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1847,7 +1928,7 @@
    "title": "A Walkthrough of Reverse-Engineering Modular Addition: Model Training (Part 1/3)",
    "channel": "Neel Nanda",
    "duration": 2078,
-   "date": null,
+   "date": "20230312",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1859,7 +1940,7 @@
    "title": "A Walkthrough of Reverse-Engineering Modular Addition: The Fourier Multiplication Algorithm Part 2/3",
    "channel": "Neel Nanda",
    "duration": 4437,
-   "date": null,
+   "date": "20230312",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1871,7 +1952,7 @@
    "title": "A Walkthrough of Reverse-Engineering Modular Addition: Why does it grok? (Part 3/3)",
    "channel": "Neel Nanda",
    "duration": 3832,
-   "date": null,
+   "date": "20230312",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1883,7 +1964,7 @@
    "title": "The Story of Mech Interp",
    "channel": "Neel Nanda",
    "duration": 7566,
-   "date": null,
+   "date": "20251109",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1895,7 +1976,7 @@
    "title": "What Happened With Sparse Autoencoders?",
    "channel": "Neel Nanda",
    "duration": 10156,
-   "date": null,
+   "date": "20251113",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1907,7 +1988,7 @@
    "title": "What Matters Right Now In Mechanistic Interpretability?",
    "channel": "Neel Nanda",
    "duration": 3562,
-   "date": null,
+   "date": "20251114",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1919,7 +2000,7 @@
    "title": "4 Philosophies of Interpretability",
    "channel": "Neel Nanda",
    "duration": 5430,
-   "date": null,
+   "date": "20250411",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -1931,7 +2012,7 @@
    "title": "Causal Mechanistic Interpretability (Stanford lecture 1) - Atticus Geiger",
    "channel": "Goodfire",
    "duration": 4512,
-   "date": null,
+   "date": "20251117",
    "speaker": "Atticus Geiger",
    "topics": [
     "interp"
@@ -1943,7 +2024,7 @@
    "title": "Computational Motifs (Stanford lecture 2) - Jack Merullo",
    "channel": "Goodfire",
    "duration": 4777,
-   "date": null,
+   "date": "20251209",
    "speaker": "Jack Merullo",
    "topics": [
     "interp"
@@ -1955,7 +2036,7 @@
    "title": "In-Context Learning & \"Model Systems\" Interpretability (Stanford lecture 3) - Ekdeep Singh Lubana",
    "channel": "Goodfire",
    "duration": 4707,
-   "date": null,
+   "date": "20251211",
    "speaker": "Ekdeep Singh Lubana",
    "topics": [
     "interp"
@@ -1967,7 +2048,7 @@
    "title": "Lenka Zdeborová - Statistical Physics of Machine Learning (May 1, 2024)",
    "channel": "Simons Foundation",
    "duration": 3848,
-   "date": null,
+   "date": "20240507",
    "speaker": "Lenka Zdeborová",
    "topics": [
     "statphys"
@@ -1979,7 +2060,7 @@
    "title": "Generalization in Attention-Based Models with Lenka Zdeborová",
    "channel": "Kempner Institute at Harvard University",
    "duration": 4173,
-   "date": null,
+   "date": "20260309",
    "speaker": "Lenka Zdeborová",
    "topics": [
     "dltheory",
@@ -1992,7 +2073,7 @@
    "title": "Florent Krzakala | Some exactly solvable models for machine learning via Statistical physics",
    "channel": "Harvard CMSA",
    "duration": 3946,
-   "date": null,
+   "date": "20201105",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -2005,7 +2086,7 @@
    "title": "Florent Krzakala | Are Gaussian data all you need for machine learning theory?",
    "channel": "Harvard CMSA",
    "duration": 2906,
-   "date": null,
+   "date": "20230601",
    "speaker": "Florent Krzakala",
    "topics": [
     "dltheory",
@@ -2018,7 +2099,7 @@
    "title": "Can neural networks learns simple fonctions - F. Krzakala",
    "channel": "IES CARGESE",
    "duration": 3513,
-   "date": null,
+   "date": "20240730",
    "speaker": "Florent Krzakala",
    "topics": [
     "dltheory"
@@ -2030,7 +2111,7 @@
    "title": "Florent Krzakala - Generalization in Machine Learning: Insights from Simple Models",
    "channel": "TOPML Workshop",
    "duration": 3699,
-   "date": null,
+   "date": "20210530",
    "speaker": "Florent Krzakala",
    "topics": [
     "statphys",
@@ -2043,7 +2124,7 @@
    "title": "\"Learning features with two-layer neural networks, one step at a time\" - Bruno Loureiro, Colloquium",
    "channel": "TTIC",
    "duration": 3606,
-   "date": null,
+   "date": "20240627",
    "speaker": "Bruno Loureiro",
    "topics": [
     "dltheory"
@@ -2055,7 +2136,7 @@
    "title": "Denny Wu - High-dimensional asymptotics of feature learning in the early phase of NN training",
    "channel": "One world theoretical machine learning",
    "duration": 3605,
-   "date": null,
+   "date": "20220928",
    "speaker": "Denny Wu",
    "topics": [
     "dltheory"
@@ -2067,7 +2148,7 @@
    "title": "Denny Wu - Two Variants of Learning Single-index Models with SGD",
    "channel": "DIMACS CCICADA",
    "duration": 2720,
-   "date": null,
+   "date": "20240617",
    "speaker": "Denny Wu",
    "topics": [
     "dltheory"
@@ -2079,7 +2160,7 @@
    "title": "EPFL AI Center \"Learning shallow neural networks in high dimensions:SGD & scaling laws\"-Dr. Denny Wu",
    "channel": "EPFL AI Center",
    "duration": 3288,
-   "date": null,
+   "date": "20250709",
    "speaker": "Denny Wu",
    "topics": [
     "dltheory",
@@ -2092,7 +2173,7 @@
    "title": "Lénaïc Chizat - Analysis of Gradient Descent on Wide Two-Layer ReLU Neural Networks",
    "channel": "One world theoretical machine learning",
    "duration": 4049,
-   "date": null,
+   "date": "20200826",
    "speaker": "Lénaïc Chizat",
    "topics": [
     "dltheory"
@@ -2104,7 +2185,7 @@
    "title": "Andrea Montanari (Stanford) -- Mean Field Descriptions of Two Layers Neural Network",
    "channel": "FODSI",
    "duration": 3939,
-   "date": null,
+   "date": "20190302",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory"
@@ -2116,7 +2197,7 @@
    "title": "Andrea Montanari | Self-induced regularization from linear regression to neural networks",
    "channel": "Harvard CMSA",
    "duration": 3972,
-   "date": null,
+   "date": "20200929",
    "speaker": "Andrea Montanari",
    "topics": [
     "dltheory",
@@ -2129,7 +2210,7 @@
    "title": "Emmanuel Abbe (EPFL) -- When deep learning does not learn",
    "channel": "FODSI",
    "duration": 3616,
-   "date": null,
+   "date": "20181228",
    "speaker": "Emmanuel Abbe",
    "topics": [
     "dltheory"
@@ -2141,7 +2222,7 @@
    "title": "MDLW01 | Prof. Emmanuel Abbe | Fundamental Limits of Gradient-Based Learning on Neural Networks",
    "channel": "INI Seminar Room 1",
    "duration": 2355,
-   "date": null,
+   "date": "20251215",
    "speaker": "Emmanuel Abbe",
    "topics": [
     "dltheory"
@@ -2153,7 +2234,7 @@
    "title": "Joan Bruna: On the Optimization Landscape of Neural Networks",
    "channel": "DeepMath",
    "duration": 2881,
-   "date": null,
+   "date": "20180406",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory"
@@ -2165,7 +2246,7 @@
    "title": "Mathematical aspects of neural network approximation and learning by Joan Bruna",
    "channel": "PRAIRIE-PSAI",
    "duration": 4266,
-   "date": null,
+   "date": "20210211",
    "speaker": "Joan Bruna",
    "topics": [
     "dltheory",
@@ -2178,7 +2259,7 @@
    "title": "Song Mei: Revisiting neural network approximation theory in the age of generative AI",
    "channel": "ASA Statistical Learning and Data Science",
    "duration": 3397,
-   "date": null,
+   "date": "20250123",
    "speaker": "Song Mei",
    "topics": [
     "dltheory"
@@ -2190,7 +2271,7 @@
    "title": "Greg Yang - \"Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer\"",
    "channel": "AutoML Seminars",
    "duration": 4372,
-   "date": null,
+   "date": "20220609",
    "speaker": "Greg Yang",
    "topics": [
     "dltheory",
@@ -2203,7 +2284,7 @@
    "title": "The Principles of Deep Learning Theory - Dan Roberts",
    "channel": "Institute for Advanced Study",
    "duration": 4818,
-   "date": null,
+   "date": "20211020",
    "speaker": "Dan Roberts",
    "topics": [
     "dltheory",
@@ -2216,7 +2297,7 @@
    "title": "Jamie Simon — Introducing Learning Mechanics",
    "channel": "Principles of Intelligence",
    "duration": 3340,
-   "date": null,
+   "date": "20260422",
    "speaker": "Jamie Simon",
    "topics": [
     "dltheory"
@@ -2228,7 +2309,7 @@
    "title": "Statistical mechanics of deep learning - Surya Ganguli",
    "channel": "Institute for Advanced Study",
    "duration": 1795,
-   "date": null,
+   "date": "20191018",
    "speaker": "Surya Ganguli",
    "topics": [
     "statphys",
@@ -2241,7 +2322,7 @@
    "title": "Seminar 9: Surya Ganguli - Statistical Physics of Deep Learning",
    "channel": "MIT OpenCourseWare",
    "duration": 3822,
-   "date": null,
+   "date": "20180403",
    "speaker": "Surya Ganguli",
    "topics": [
     "statphys",
@@ -2254,7 +2335,7 @@
    "title": "On large language models and transformers: perspectives from physics, neuroscience, and theory",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 5561,
-   "date": null,
+   "date": "20241016",
    "speaker": "Surya Ganguli",
    "topics": [
     "mlfound",
@@ -2267,7 +2348,7 @@
    "title": "Marilou Gabrié - Replica entropy and mutual information in deep neural networks",
    "channel": "Chimera Channel",
    "duration": 1881,
-   "date": null,
+   "date": "20200106",
    "speaker": "Marylou Gabrié",
    "topics": [
     "statphys"
@@ -2279,7 +2360,7 @@
    "title": "Neural Scaling Laws and GPT-3 - Jared Kaplan",
    "channel": "Initiative for the Theoretical Sciences",
    "duration": 4521,
-   "date": null,
+   "date": "20201208",
    "speaker": "Jared Kaplan",
    "topics": [
     "scaling"
@@ -2291,7 +2372,7 @@
    "title": "Jared Kaplan | Scaling Laws and Their Implications for Coding AI",
    "channel": "Harvard CMSA",
    "duration": 4240,
-   "date": null,
+   "date": "20220304",
    "speaker": "Jared Kaplan",
    "topics": [
     "scaling"
@@ -2303,7 +2384,7 @@
    "title": "Understanding the Origins and Taxonomy of Neural Scaling Laws",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 3924,
-   "date": null,
+   "date": "20230816",
    "speaker": "Yasaman Bahri",
    "topics": [
     "scaling"
@@ -2315,7 +2396,7 @@
    "title": "Cengiz Pehlevan: Toward a Theory of Neural Scaling Laws",
    "channel": "KUIS AI",
    "duration": 3539,
-   "date": null,
+   "date": "20260312",
    "speaker": "Cengiz Pehlevan",
    "topics": [
     "scaling"
@@ -2327,7 +2408,7 @@
    "title": "Cengiz Pehlevan — Scaling Neural Networks  Laws and Limits",
    "channel": "Principles of Intelligence",
    "duration": 3184,
-   "date": null,
+   "date": "20260616",
    "speaker": "Cengiz Pehlevan",
    "topics": [
     "scaling"
@@ -2339,7 +2420,7 @@
    "title": "Blake Bordelon - Infinite limits and scaling laws of neural networks - IPAM at UCLA",
    "channel": "Institute for Pure & Applied Mathematics (IPAM)",
    "duration": 3570,
-   "date": null,
+   "date": "20241016",
    "speaker": "Blake Bordelon",
    "topics": [
     "scaling",
@@ -2352,7 +2433,7 @@
    "title": "Blake Bordelon | Infinite Limits and Scaling Laws for Deep Neural Networks",
    "channel": "Harvard CMSA",
    "duration": 3938,
-   "date": null,
+   "date": "20241002",
    "speaker": "Blake Bordelon",
    "topics": [
     "scaling",
@@ -2365,7 +2446,7 @@
    "title": "Mean Field Approaches to Learning Dynamics in Deep Networks | Blake Bordelon, Harvard University",
    "channel": "The Theoretical Neuroscience Channel",
    "duration": 2478,
-   "date": null,
+   "date": "20231230",
    "speaker": "Blake Bordelon",
    "topics": [
     "dltheory",
@@ -2378,7 +2459,7 @@
    "title": "Elliot Paquette - Random matrix theory for high dimensional optim,  and application to scaling laws",
    "channel": "MTL MLOpt",
    "duration": 3451,
-   "date": null,
+   "date": "20240428",
    "speaker": "Elliot Paquette",
    "topics": [
     "scaling",
@@ -2391,7 +2472,7 @@
    "title": "Julia Kempe - Synthetic Data – Friend or Foe in the Age of Scaling?",
    "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
    "duration": 3362,
-   "date": null,
+   "date": "20240526",
    "speaker": "Julia Kempe",
    "topics": [
     "scaling"
@@ -2403,7 +2484,7 @@
    "title": "Scaling Data-Constrained Language Models",
    "channel": "Sasha Rush",
    "duration": 1527,
-   "date": null,
+   "date": "20230810",
    "speaker": "Sasha Rush",
    "topics": [
     "scaling"
@@ -2415,7 +2496,7 @@
    "title": "Stanford CS336 Language Modeling from Scratch | Spring 2025 | Lecture 9: Scaling laws 1",
    "channel": "Stanford Online",
    "duration": 3918,
-   "date": null,
+   "date": "20250515",
    "speaker": null,
    "topics": [
     "scaling"
@@ -2427,7 +2508,7 @@
    "title": "The impact of data structure on learning in two-layer neural networks (Lecture 1)",
    "channel": "ICTP Quantitative Life Sciences",
    "duration": 3852,
-   "date": null,
+   "date": "20210319",
    "speaker": "Sebastian Goldt",
    "topics": [
     "unsup",
@@ -2440,7 +2521,7 @@
    "title": "1WMinds: Nov 10, Sebastian Goldt, On the importance of higher-order input statistics for learning...",
    "channel": "1W-MINDS",
    "duration": 3681,
-   "date": null,
+   "date": "20221110",
    "speaker": "Sebastian Goldt",
    "topics": [
     "unsup",
@@ -2453,7 +2534,7 @@
    "title": "Sebastian Goldt: Learning higher-order data correlations with neural networks, efficiently",
    "channel": "KUIS AI",
    "duration": 3190,
-   "date": null,
+   "date": "20241112",
    "speaker": "Sebastian Goldt",
    "topics": [
     "unsup",
@@ -2466,7 +2547,7 @@
    "title": "Giulio Biroli - Why Diffusion Models Don't Memorize",
    "channel": "One world theoretical machine learning",
    "duration": 3400,
-   "date": null,
+   "date": "20260327",
    "speaker": "Giulio Biroli",
    "topics": [
     "unsup",
@@ -2479,7 +2560,7 @@
    "title": "Marc Mézard: \"Machine learning with neural networks: the importance of data structure\"",
    "channel": "Institute for Pure & Applied Mathematics (IPAM)",
    "duration": 2901,
-   "date": null,
+   "date": "20191211",
    "speaker": "Marc Mézard",
    "topics": [
     "unsup",
@@ -2492,7 +2573,7 @@
    "title": "Assisting simpling of physical systems with generative model - Marylou Gabrié",
    "channel": "IES CARGESE",
    "duration": 2775,
-   "date": null,
+   "date": "20240719",
    "speaker": "Marylou Gabrié",
    "topics": [
     "unsup"
@@ -2504,7 +2585,7 @@
    "title": "Dmitry Krotov - Generative AI models through the lens of Dense Associative Memory - IPAM at UCLA",
    "channel": "Institute for Pure & Applied Mathematics (IPAM)",
    "duration": 4215,
-   "date": null,
+   "date": "20241017",
    "speaker": "Dmitry Krotov",
    "topics": [
     "unsup"
@@ -2516,7 +2597,7 @@
    "title": "Qing Qu - Understanding Generalization of Deep Generative Models based on Low-dimensional Structures",
    "channel": "One world theoretical machine learning",
    "duration": 3798,
-   "date": null,
+   "date": "20260201",
    "speaker": "Qing Qu",
    "topics": [
     "unsup"
@@ -2528,7 +2609,7 @@
    "title": "Yann LeCun | Self-Supervised Learning, JEPA, World Models, and the future of AI",
    "channel": "Harvard CMSA",
    "duration": 4117,
-   "date": null,
+   "date": "20250929",
    "speaker": "Yann LeCun",
    "topics": [
     "unsup"
@@ -2540,7 +2621,7 @@
    "title": "Energy-based Approaches to Representation Learning - Yann LeCun",
    "channel": "Institute for Advanced Study",
    "duration": 2394,
-   "date": null,
+   "date": "20191016",
    "speaker": "Yann LeCun",
    "topics": [
     "unsup"
@@ -2552,7 +2633,7 @@
    "title": "Surya Ganguli: Learning deep generative models by reversing diffusion",
    "channel": "Dustin Tran",
    "duration": 1475,
-   "date": null,
+   "date": "20170211",
    "speaker": "Surya Ganguli",
    "topics": [
     "unsup"
@@ -2564,7 +2645,7 @@
    "title": "An Observation on Generalization",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 3441,
-   "date": null,
+   "date": "20230814",
    "speaker": "Ilya Sutskever",
    "topics": [
     "unsup",
@@ -2577,7 +2658,7 @@
    "title": "Why Superposition Decides The Future Of Interpretability | Chris Olah (Anthropic)",
    "channel": "FAR․AI",
    "duration": 2459,
-   "date": null,
+   "date": "20230901",
    "speaker": "Chris Olah",
    "topics": [
     "interp"
@@ -2589,7 +2670,7 @@
    "title": "Stanford CS25: V5 I On the Biology of a Large Language Model, Josh Batson of Anthropic",
    "channel": "Stanford Online",
    "duration": 4352,
-   "date": null,
+   "date": "20250605",
    "speaker": "Josh Batson",
    "topics": [
     "interp"
@@ -2601,7 +2682,7 @@
    "title": "Scaling interpretability",
    "channel": "Anthropic",
    "duration": 3198,
-   "date": null,
+   "date": "20240613",
    "speaker": null,
    "topics": [
     "interp"
@@ -2613,7 +2694,7 @@
    "title": "Machine Learning Security Seminar Series - Andy Arditi (Northeastern)",
    "channel": "MLSec",
    "duration": 3766,
-   "date": null,
+   "date": "20251217",
    "speaker": "Andy Arditi",
    "topics": [
     "interp"
@@ -2625,7 +2706,7 @@
    "title": "Refusal in LLMs Is Mediated by a Single Direction | Andy Arditi",
    "channel": "neuralkian",
    "duration": 1697,
-   "date": null,
+   "date": "20260907",
    "speaker": "Andy Arditi",
    "topics": [
     "interp"
@@ -2637,7 +2718,7 @@
    "title": "Feature learning, alignment and the linear representation hypothesis for steering & monitoring LLMs",
    "channel": "Fields Institute",
    "duration": 4123,
-   "date": null,
+   "date": "20260904",
    "speaker": null,
    "topics": [
     "interp",
@@ -2650,7 +2731,7 @@
    "title": "Victor Veitch: Linear Structure of (Causal) Concepts in Generative AI",
    "channel": "Online Causal Inference Seminar",
    "duration": 3842,
-   "date": null,
+   "date": "20240124",
    "speaker": "Victor Veitch",
    "topics": [
     "interp"
@@ -2662,7 +2743,7 @@
    "title": "Linear representations of concepts in modern AI models",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 2196,
-   "date": null,
+   "date": "20250728",
    "speaker": null,
    "topics": [
     "interp"
@@ -2674,7 +2755,7 @@
    "title": "The Platonic Representation Hypothesis",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 2667,
-   "date": null,
+   "date": "20240618",
    "speaker": null,
    "topics": [
     "interp",
@@ -2687,7 +2768,7 @@
    "title": "Introduction to Mechanistic Interpretability with David Bau",
    "channel": "NDIF Team",
    "duration": 4780,
-   "date": null,
+   "date": "20260116",
    "speaker": "David Bau",
    "topics": [
     "interp"
@@ -2699,7 +2780,7 @@
    "title": "Sparse Autoencoders: Progress & Limitations with Joshua Engels",
    "channel": "NDIF Team",
    "duration": 3827,
-   "date": null,
+   "date": "20250828",
    "speaker": "Joshua Engels",
    "topics": [
     "interp"
@@ -2711,7 +2792,7 @@
    "title": "Decoding Neural Networks with Sparse Autoencoders | David Chanin, FAI CDT",
    "channel": "UCL Centre for Artificial Intelligence",
    "duration": 4145,
-   "date": null,
+   "date": "20260430",
    "speaker": "David Chanin",
    "topics": [
     "interp"
@@ -2723,7 +2804,7 @@
    "title": "A Whirlwind Tour of Mechanistic Interpretability - Neel Nanda",
    "channel": "metauni",
    "duration": 6278,
-   "date": null,
+   "date": "20230609",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -2735,7 +2816,7 @@
    "title": "Neel Nanda: Mechanistic Intepretability (HAAISS 2024)",
    "channel": "Alignment of Complex Systems",
    "duration": 4682,
-   "date": null,
+   "date": "20250828",
    "speaker": "Neel Nanda",
    "topics": [
     "interp"
@@ -2747,7 +2828,7 @@
    "title": "Max Tegmark - Neural network interpretability: symmetry, geometry and formal verification",
    "channel": "Institute for Pure & Applied Mathematics (IPAM)",
    "duration": 3118,
-   "date": null,
+   "date": "20260901",
    "speaker": "Max Tegmark",
    "topics": [
     "interp"
@@ -2759,7 +2840,7 @@
    "title": "ARENA Lecture, Week 1 Day 2: Introduction to Mechanistic Interpretability",
    "channel": "ARENA – AI Safety Education",
    "duration": 2273,
-   "date": null,
+   "date": "20250717",
    "speaker": null,
    "topics": [
     "interp"
@@ -2771,7 +2852,7 @@
    "title": "How Do Transformers Work?",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 4541,
-   "date": null,
+   "date": "20241021",
    "speaker": "Ankur Moitra",
    "topics": [
     "mlfound"
@@ -2783,7 +2864,7 @@
    "title": "Introduction to Transformers",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 4224,
-   "date": null,
+   "date": "20241016",
    "speaker": "Daniel Hsu",
    "topics": [
     "mlfound"
@@ -2795,7 +2876,7 @@
    "title": "Approximate Message Passing Algorithms",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 4011,
-   "date": null,
+   "date": "20210827",
    "speaker": "Cynthia Rush",
    "topics": [
     "highdim"
@@ -2807,7 +2888,7 @@
    "title": "Approximate Message Passing Algorithms (continued)",
    "channel": "Simons Institute for the Theory of Computing",
    "duration": 3651,
-   "date": null,
+   "date": "20210827",
    "speaker": "Cynthia Rush",
    "topics": [
     "highdim"
@@ -2819,7 +2900,7 @@
    "title": "Michael W. Mahoney - \"Random Matrix Theory and Modern Machine Learning\"",
    "channel": "UW–Madison SILO Seminar",
    "duration": 3582,
-   "date": null,
+   "date": "20251113",
    "speaker": "Michael W. Mahoney",
    "topics": [
     "highdim"
@@ -2831,7 +2912,7 @@
    "title": "Jeffrey Pennington | Triple Descent and a Fine-Grained Bias-Variance Decomposition",
    "channel": "Harvard CMSA",
    "duration": 4242,
-   "date": null,
+   "date": "20201015",
    "speaker": "Jeffrey Pennington",
    "topics": [
     "highdim",
@@ -2844,7 +2925,7 @@
    "title": "Zhenyu Liao - A Random Matrix Approach to Neural Networks",
    "channel": "RoMaDS",
    "duration": 2965,
-   "date": null,
+   "date": "20251020",
    "speaker": "Zhenyu Liao",
    "topics": [
     "highdim"
@@ -2856,7 +2937,7 @@
    "title": "Random Matrix Advances in Machine Learning - Couillet - Workshop 3 - CEB T1 2019",
    "channel": "Institut Henri Poincaré",
    "duration": 2758,
-   "date": null,
+   "date": "20190507",
    "speaker": "Romain Couillet",
    "topics": [
     "highdim"
@@ -2880,7 +2961,7 @@
    "title": "Marc Mézard -  The spin glass cornucopia revisited (Prix des Trois Physiciens 2022)",
    "channel": "Département de Physique de l'ENS",
    "duration": 3049,
-   "date": null,
+   "date": "20220307",
    "speaker": "Marc Mézard",
    "topics": [
     "physics"
@@ -2892,7 +2973,7 @@
    "title": "Marc Mézard - From replicas to cavity to algorithms to replicas",
    "channel": "Chimera Channel",
    "duration": 2100,
-   "date": null,
+   "date": "20190925",
    "speaker": "Marc Mézard",
    "topics": [
     "physics",
@@ -2905,7 +2986,7 @@
    "title": "Application of statistical physic to computer science - Part 1 - M. Mezard",
    "channel": "IES CARGESE",
    "duration": 5414,
-   "date": null,
+   "date": "20240730",
    "speaker": "Marc Mézard",
    "topics": [
     "physics",
@@ -2918,7 +2999,7 @@
    "title": "Application of statistical physic to computer science - Part 3 - M. Mezard",
    "channel": "IES CARGESE",
    "duration": 5535,
-   "date": null,
+   "date": "20240730",
    "speaker": "Marc Mézard",
    "topics": [
     "physics",
@@ -2931,7 +3012,7 @@
    "title": "Statistical Physics and Statistical Inference by Marc Mezard",
    "channel": "International Centre for Theoretical Sciences",
    "duration": 3959,
-   "date": null,
+   "date": "20211228",
    "speaker": "Marc Mézard",
    "topics": [
     "physics",
@@ -2944,7 +3025,7 @@
    "title": "Andrea Montanari - Variational inference and the complexity of the Sherrington-Kirkpatrick model",
    "channel": "Chimera Channel",
    "duration": 2442,
-   "date": null,
+   "date": "20181002",
    "speaker": "Andrea Montanari",
    "topics": [
     "physics",
@@ -2957,7 +3038,7 @@
    "title": "Jim Halverson: Neural Networks for Field Theory",
    "channel": "Physics4AI",
    "duration": 5822,
-   "date": null,
+   "date": "20250321",
    "speaker": "James Halverson",
    "topics": [
     "physics",
@@ -2970,7 +3051,7 @@
    "title": "Jim Halverson (Northeastern): \"Neural Networks and Quantum Field Theory",
    "channel": "UBC String Theory",
    "duration": 4176,
-   "date": null,
+   "date": "20201110",
    "speaker": "James Halverson",
    "topics": [
     "physics"

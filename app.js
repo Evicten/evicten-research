@@ -11,7 +11,7 @@ const GITHUB_REPO = 'Evicten/evicten-research';
 const KEY = 'vi:state';
 
 /* ---------------- persistence ---------------- */
-const defaults = () => ({ projects: null, progress: {}, watched: {}, later: [], userLib: [], arxivLast: '', arxivMuted: {}, seeded: {}, autoplay: true });
+const defaults = () => ({ projects: null, progress: {}, watched: {}, later: [], userLib: [], arxivLast: '', arxivMuted: {}, seeded: {}, starred: {}, autoplay: true });
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 let saveTimer;
@@ -361,7 +361,19 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-mute
 /* Seminars */
 const prog = id => { const p = S.progress[id]; return p && p.d ? Math.min(1, p.t / p.d) : 0; };
 const isWatched = id => !!S.watched[id] || prog(id) > 0.92;
-let VTF = { topic: 'all', q: '' };
+let VTF = { q: '' };
+// dates: YouTube gives YYYYMMDD; show month and year only
+const vDate = v => { const d = String(v?.date || '').replace(/-/g, ''); return d.length >= 6 ? d.slice(0, 6) : ''; };
+const sDate = s => s.videos.map(id => vDate(VMAP.get(id))).filter(Boolean).sort().pop() || '';
+const fmtMonth = d => d ? new Date(`${d.slice(0, 4)}-${d.slice(4, 6)}-15T12:00`).toLocaleDateString(undefined, { month: 'short', year: 'numeric' }) : '';
+const isStarred = id => !!S.starred[id];
+const starBtn = (id, cls = 'star-btn') => `<button class="${cls} ${isStarred(id) ? 'on' : ''}" data-star="${id}" title="${isStarred(id) ? 'Remove the star' : 'Star'}" aria-label="${isStarred(id) ? 'Remove the star' : 'Star'}">${isStarred(id) ? '★' : '☆'}</button>`;
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-star]'); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const id = b.dataset.star; if (S.starred[id]) delete S.starred[id]; else S.starred[id] = Date.now();
+  save(); render(true);
+});
 function cardHTML(v, opts = {}) {
   const p = prog(v.id), s = (opts.list && SERIES.get(opts.list)) || (v.series && SERIES.get(v.series));
   const part = s ? s.videos.indexOf(v.id) + 1 : 0;
@@ -371,48 +383,62 @@ function cardHTML(v, opts = {}) {
       <span class="badge-tl">${part ? `<span>Part ${part}/${s.videos.length}</span>` : ''}${isWatched(v.id) ? '<span>✓ Watched</span>' : ''}</span>
       ${v.duration ? `<span class="badge-dur">${fmtDur(v.duration)}</span>` : ''}
       ${p > 0.02 && !isWatched(v.id) ? `<span class="progress"><i style="width:${(p * 100).toFixed(1)}%"></i></span>` : ''}</a>
+    ${starBtn(v.id)}
     <div class="card-text"><a href="${href}" class="card-title" title="${esc(v.title)}">${esc(v.title)}</a>
-      <div class="card-meta">${esc([v.speaker, v.channel].filter(Boolean).join(' · '))}</div>
+      <div class="card-meta">${esc([fmtMonth(vDate(v)), v.speaker || v.channel].filter(Boolean).join(' · '))}</div>
       ${s && !opts.inSeries ? `<div class="card-meta"><a href="#/seminars/series/${s.id}">${esc(s.title)}</a></div>` : ''}</div>
   </article>`;
 }
 function seriesCardHTML(s) {
   const vs = s.videos.map(id => VMAP.get(id)).filter(Boolean); if (!vs.length) return '';
   const done = vs.filter(v => isWatched(v.id)).length, total = vs.reduce((a, v) => a + (v.duration || 0), 0);
-  return `<article class="card series-card"><a class="thumb" href="#/seminars/series/${s.id}"><img loading="lazy" src="${thumb(vs[0].id)}" alt=""><span class="series-count">${vs.length}<small>${s.kind === 'conference' ? 'talks' : 'lectures'}</small></span></a>
-    <div class="card-text"><a href="#/seminars/series/${s.id}" class="card-title">${esc(s.title)}</a><div class="card-meta">${esc(TOPICS.get(s.topic)?.name || '')} · ${Math.max(1, Math.round(total / 3600))}h${done ? ` · ${done}/${vs.length} watched` : ''}</div></div></article>`;
+  const unit = s.kind === 'conference' ? 'talks' : 'lectures';
+  return `<article class="card series-card"><a class="thumb" href="#/seminars/series/${s.id}"><img loading="lazy" src="${thumb(vs[0].id)}" alt=""><span class="series-count">${vs.length}<small>${unit}</small></span></a>
+    ${starBtn(s.id)}
+    <div class="card-text"><a href="#/seminars/series/${s.id}" class="card-title" title="${esc(s.title)}">${esc(s.title)}</a>
+      <div class="card-meta">${esc([fmtMonth(sDate(s)), `${Math.max(1, Math.round(total / 3600))} h`].filter(Boolean).join(' · '))}${done ? ` · ${done}/${vs.length} watched` : ''}</div></div></article>`;
 }
-function pageVitube() {
-  setTitle('Seminars');
+const SEM_TABS = [['', 'Courses & schools'], ['talks', 'Talks'], ['starred-courses', '★ Starred courses'], ['starred-talks', '★ Starred talks']];
+function pageVitube(tab = '') {
+  if (!SEM_TABS.some(t => t[0] === tab)) tab = '';
+  setTitle(SEM_TABS.find(t => t[0] === tab)[1].replace('★ ', '') + ' · Seminars');
   const terms = VTF.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const hay = v => `${v.title} ${v.channel} ${v.speaker || ''} ${v.series ? SERIES.get(v.series)?.title : ''}`.toLowerCase();
-  const list = VT.videos.filter(v => (VTF.topic === 'all' || v.topics.includes(VTF.topic)) && terms.every(t => hay(v).includes(t)));
-  const sers = VT.series.filter(s => (VTF.topic === 'all' || s.topic === VTF.topic) && terms.every(t => s.title.toLowerCase().includes(t)));
-  const cont = Object.entries(S.progress).filter(([id]) => VMAP.has(id) && !isWatched(id) && prog(id) > 0.02).sort((a, b) => b[1].ts - a[1].ts).map(([id]) => VMAP.get(id));
-  const chip = (v, label) => `<button class="chip ${VTF.topic === v ? 'on' : ''}" data-vt="${v}">${label}</button>`;
-  const singles = list.filter(v => !v.series);
-  const filtered = VTF.topic !== 'all' || terms.length;
-  main().innerHTML = `<div class="page">
-    <div class="page-head"><div><h1>Seminars</h1><div class="sub">${VT.videos.length} hand-picked lectures and talks${VT.generated ? ` · catalog of ${fmtDate(VT.generated)}` : ''}</div></div>
-      <input class="filter" id="vtq" type="search" placeholder="Filter by title or speaker" value="${esc(VTF.q)}"></div>
-    <div class="chips">${chip('all', 'All')}${VT.topics.filter(t => VT.videos.some(v => v.topics.includes(t.id))).map(t => chip(t.id, esc(t.name))).join('')}</div>
-    ${cont.length && !filtered ? `<div class="row-title"><h2>Continue watching</h2></div><div class="shelf">${cont.slice(0, 10).map(v => cardHTML(v)).join('')}</div>` : ''}
-    ${sers.length ? `<div class="row-title"><h2>Courses & schools</h2></div><div class="${filtered ? 'grid' : 'shelf'}" style="margin-bottom:28px">${sers.map(seriesCardHTML).join('')}</div>` : ''}
-    <div class="row-title"><h2>${filtered ? `${list.length} videos` : 'Talks'}</h2></div>
-    ${(filtered ? list : singles).length ? `<div class="grid">${(filtered ? list : singles).map(v => cardHTML(v)).join('')}</div>` : '<div class="empty"><h3>No videos</h3><p>Try another topic or filter.</p></div>'}
-  </div>`;
+  const vHay = v => `${v.title} ${v.channel} ${v.speaker || ''} ${v.series ? SERIES.get(v.series)?.title : ''}`.toLowerCase();
+  const sHay = s => `${s.title} ${s.school || ''} ${s.videos.map(id => VMAP.get(id)?.speaker || '').join(' ')}`.toLowerCase();
+  const newest = (x, y) => y[0].localeCompare(x[0]);
+  const series = VT.series.filter(s => terms.every(t => sHay(s).includes(t))).map(s => [sDate(s), s]).sort(newest).map(x => x[1]);
+  const videos = VT.videos.filter(v => terms.every(t => vHay(v).includes(t))).map(v => [vDate(v), v]).sort(newest).map(x => x[1]);
+  const count = { '': VT.series.filter(s => !isStarred(s.id)).length, talks: VT.videos.filter(v => !v.series && !isStarred(v.id)).length,
+    'starred-courses': VT.series.filter(s => isStarred(s.id)).length, 'starred-talks': VT.videos.filter(v => isStarred(v.id)).length };
+  let body;
+  if (tab === '' || tab === 'starred-courses') {
+    const l = series.filter(s => isStarred(s.id) === (tab === 'starred-courses'));
+    body = l.length ? `<div class="grid">${l.map(seriesCardHTML).join('')}</div>`
+      : `<div class="empty"><h3>${tab ? 'No starred courses yet' : 'No courses'}</h3><p>${tab ? 'Click ☆ on a course to keep it here.' : 'Try another filter.'}</p></div>`;
+  } else {
+    const l = tab === 'talks' ? videos.filter(v => !v.series && !isStarred(v.id)) : videos.filter(v => isStarred(v.id));
+    body = l.length ? `<div class="grid">${l.map(v => cardHTML(v)).join('')}</div>`
+      : `<div class="empty"><h3>${tab === 'talks' ? 'No talks' : 'No starred talks yet'}</h3><p>${tab === 'talks' ? 'Try another filter.' : 'Click ☆ on a talk or a lecture to keep it here.'}</p></div>`;
+  }
+  main().innerHTML = `<div class="page sem">
+    <nav class="sem-nav">${SEM_TABS.map(([id, label]) => `<a class="${id === tab ? 'on' : ''}" href="#/seminars${id ? '/' + id : ''}">${label}<small>${count[id]}</small></a>`).join('')}</nav>
+    <div class="sem-main">
+      <div class="page-head"><h1>${SEM_TABS.find(t => t[0] === tab)[1]}</h1>
+        <input class="filter" id="vtq" type="search" placeholder="Filter by title or speaker" value="${esc(VTF.q)}"></div>
+      ${body}
+      <p class="quiet sem-foot">${VT.videos.length} hand-picked lectures and talks${VT.generated ? ` · catalog of ${fmtDate(VT.generated)}` : ''}</p>
+    </div></div>`;
   const q = $('#vtq'); q.oninput = () => { VTF.q = q.value; clearTimeout(q.t); q.t = setTimeout(() => { render(true); const n = $('#vtq'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 200); };
 }
-document.addEventListener('click', e => { const b = e.target.closest('[data-vt]'); if (b) { VTF.topic = b.dataset.vt; render(true); } });
 function pageSeries(id) {
   const s = SERIES.get(id); if (!s) return notFound();
   const vs = s.videos.map(x => VMAP.get(x)).filter(Boolean);
   const next = vs.find(v => !isWatched(v.id)) || vs[0];
   const total = vs.reduce((a, v) => a + (v.duration || 0), 0);
   setTitle(s.title);
-  main().innerHTML = `<div class="page"><a class="back" href="#/seminars">← Seminars</a>
-    <div class="page-head"><div><h1>${esc(s.title)}</h1><div class="sub">${vs.length} ${s.kind === 'conference' ? 'talks' : 'lectures'} · ${Math.max(1, Math.round(total / 3600))} h · ${esc(TOPICS.get(s.topic)?.name || '')}</div></div>
-      <div class="watch-actions">${next ? `<a class="pill-btn primary" style="display:inline-flex;align-items:center" href="#/watch/${next.id}?list=${s.id}">${vs.some(v => isWatched(v.id)) ? 'Continue' : 'Play all'}</a>` : ''}</div></div>
+  main().innerHTML = `<div class="page"><a class="back" href="#/seminars${isStarred(s.id) ? '/starred-courses' : ''}">← Seminars</a>
+    <div class="page-head"><div><h1>${esc(s.title)}</h1><div class="sub">${esc([fmtMonth(sDate(s)), s.school, `${vs.length} ${s.kind === 'conference' ? 'talks' : 'lectures'}`, `${Math.max(1, Math.round(total / 3600))} h`].filter(Boolean).join(' · '))}</div></div>
+      <div class="watch-actions">${starBtn(s.id, 'pill-btn star-pill')}${next ? `<a class="pill-btn primary" style="display:inline-flex;align-items:center" href="#/watch/${next.id}?list=${s.id}">${vs.some(v => isWatched(v.id)) ? 'Continue' : 'Play all'}</a>` : ''}</div></div>
     <div class="grid">${vs.map(v => cardHTML(v, { list: s.id, inSeries: true })).join('')}</div></div>`;
 }
 
@@ -453,7 +479,7 @@ function mountPlayer(el, id, onEnd) {
 function miniHTML(v, opts = {}) {
   return `<a class="mini ${opts.current ? 'current' : ''}" href="#/watch/${v.id}${opts.list ? `?list=${opts.list}` : ''}">
     <span class="thumb"><img loading="lazy" src="${thumb(v.id)}" alt="">${v.duration ? `<span class="badge-dur">${fmtDur(v.duration)}</span>` : ''}${prog(v.id) > .02 && !isWatched(v.id) ? `<span class="progress"><i style="width:${prog(v.id) * 100}%"></i></span>` : ''}</span>
-    <span><span class="card-title">${opts.n ? `${opts.n}. ` : ''}${esc(v.title)}</span><span class="card-meta">${esc(v.speaker || v.channel || '')}${isWatched(v.id) ? ' · ✓' : ''}</span></span>
+    <span><span class="card-title">${opts.n ? `${opts.n}. ` : ''}${esc(v.title)}</span><span class="card-meta">${esc([fmtMonth(vDate(v)), v.speaker || v.channel].filter(Boolean).join(' · '))}${isWatched(v.id) ? ' · ✓' : ''}</span></span>
   </a>`;
 }
 function upNext(v, s) {
@@ -472,8 +498,9 @@ function pageWatch(id, params) {
     <div>
       <div class="player-wrap"><div id="player"></div></div>
       <h1>${esc(v.title)}</h1>
-      <div class="watch-meta"><div class="who">${esc([v.speaker, v.channel].filter(Boolean).join(' · '))}</div>
+      <div class="watch-meta"><div class="who">${esc([fmtMonth(vDate(v)), v.speaker, v.channel].filter(Boolean).join(' · '))}</div>
         <div class="watch-actions">
+          ${starBtn(id, 'pill-btn star-pill')}
           ${listBtn('video', id, 'yt:' + id).replace('pill-sm', 'pill-btn')}
           <button class="pill-btn ${isWatched(id) ? 'on' : ''}" data-wact="watched">${isWatched(id) ? '✓ Watched' : 'Mark watched'}</button>
           <a class="pill-btn" style="display:inline-flex;align-items:center" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${id}">YouTube ↗</a>
@@ -670,7 +697,7 @@ function render(keepScroll) {
     case 'projects': parts[1] ? pageProject(parts[1]) : pageProjects(); break;
     case 'notes': pageNotes(parts[1]); break;
     case 'arxiv': parts[1] === 'authors' ? pageAuthors() : pageArxiv(); break;
-    case 'seminars': case 'vitube': parts[1] === 'series' ? pageSeries(parts[2]) : pageVitube(); break;
+    case 'seminars': case 'vitube': parts[1] === 'series' ? pageSeries(parts[2]) : pageVitube(parts[1] || ''); break;
     case 'watch': pageWatch(parts[1], params); break;
     default: notFound();
   }

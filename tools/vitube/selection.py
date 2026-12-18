@@ -1,18 +1,19 @@
 G='grad'; R='research'; I='intro'
 def lec(ids,spk,tp,lv=G): return [(i,spk,tp,lv) for i in ids]
-# 1 Les Houches 2022
-ser('les-houches-2022','Les Houches 2022 — Statistical Physics and Machine Learning','statphys','school',
-  lec(['lwePEWAjSaQ','yt9-Leh8twQ','lRS2wiyGIlg'],'Yasaman Bahri',['dltheory','scaling'])
- +lec(['mEdUi8gu3vE','o4tDhCJTu0M'],'Boris Hanin',['dltheory','scaling'])
- +lec(['yIyLQ_UmxsY','uKHQzGXYq7w','tWKhN9CDLN8','nYVT5onfJvk','6kJ-QLcuINQ'],'Giulio Biroli',['statphys','highdim'])
- +lec(['j5emVzI0xxg','rBkZiD8Esqg','g7hE0xL6ap4','0wJND-FmwJ4','6zQ1gFIgd18'],'Julia Kempe',['scaling','dltheory'])
- +lec(['_IqJCWsSo6M','P2podqIHR98','FDIW3eAr-U0','Grhz8RXYfxw'],'Yann LeCun',['unsup','mlfound'])
- +lec(['cEnYF4X_QGQ','Fh-dGAqGzMQ','66D_XkfnDiE','yX3gtU4z-FM','urLYt1GRcfE','GqR1sQZfroI'],'Rémi Monasson',['statphys','physics'])
- +lec(['QPSMMWR-Kmk','qeHnAYVn9ro','vVLWKNRX0P0','7kBbydTjFkQ','fWIqCm9veRc'],'Andrea Montanari',['dltheory','highdim'])
- +lec(['sJswk8JhdOk','UQJczW57u-U','h6l9QbDfVDg','jmu4kqCxaOY','Oe7bPcC4uiI','I8lfF0kSEQg'],'Haim Sompolinsky',['statphys'])
- +lec(['tMxdeEb5O2Q','z2g1vhFQO6k','rtSB8SStcN8','iQbKxFBrGBM','6BRH4BvhEdA','rpm2NIwriL8'],'Nathan Srebro',['mlfound','dltheory'])
- +lec(['pHLPgLz7y88','KUWYL_nFqe4','ptTnFeDxkc0','vQSr4srbQ3E'],'Eric Vanden-Eijnden',['unsup','dltheory'])
- +lec(['UDBH3OJaor8'],'Matthieu Wyart',['dltheory']))
+# 1 Les Houches 2022 (Statistical Physics and Machine Learning): one small course per lecturer
+LH=[('bahri',['lwePEWAjSaQ','yt9-Leh8twQ','lRS2wiyGIlg'],'Yasaman Bahri',['dltheory','scaling']),
+ ('hanin',['mEdUi8gu3vE','o4tDhCJTu0M'],'Boris Hanin',['dltheory','scaling']),
+ ('biroli',['yIyLQ_UmxsY','uKHQzGXYq7w','tWKhN9CDLN8','nYVT5onfJvk','6kJ-QLcuINQ'],'Giulio Biroli',['statphys','highdim']),
+ ('kempe',['j5emVzI0xxg','rBkZiD8Esqg','g7hE0xL6ap4','0wJND-FmwJ4','6zQ1gFIgd18'],'Julia Kempe',['scaling','dltheory']),
+ ('lecun',['_IqJCWsSo6M','P2podqIHR98','FDIW3eAr-U0','Grhz8RXYfxw'],'Yann LeCun',['unsup','mlfound']),
+ ('monasson',['cEnYF4X_QGQ','Fh-dGAqGzMQ','66D_XkfnDiE','yX3gtU4z-FM','urLYt1GRcfE','GqR1sQZfroI'],'Rémi Monasson',['statphys','physics']),
+ ('montanari',['QPSMMWR-Kmk','qeHnAYVn9ro','vVLWKNRX0P0','7kBbydTjFkQ','fWIqCm9veRc'],'Andrea Montanari',['dltheory','highdim']),
+ ('sompolinsky',['sJswk8JhdOk','UQJczW57u-U','h6l9QbDfVDg','jmu4kqCxaOY','Oe7bPcC4uiI','I8lfF0kSEQg'],'Haim Sompolinsky',['statphys']),
+ ('srebro',['tMxdeEb5O2Q','z2g1vhFQO6k','rtSB8SStcN8','iQbKxFBrGBM','6BRH4BvhEdA','rpm2NIwriL8'],'Nathan Srebro',['mlfound','dltheory']),
+ ('vanden-eijnden',['pHLPgLz7y88','KUWYL_nFqe4','ptTnFeDxkc0','vQSr4srbQ3E'],'Eric Vanden-Eijnden',['unsup','dltheory'])]
+for sid,ids,spk,tp in LH:
+    ser('les-houches-2022-'+sid,spk+' — Les Houches 2022','statphys','course',lec(ids,spk,tp),school='Les Houches 2022 — Statistical Physics and Machine Learning')
+add('UDBH3OJaor8','Matthieu Wyart',['dltheory'],G)  # a single lecture: listed with the talks
 # 2 Physics of Learning survey lectures
 pol=[('A9V_VEkgkGE','Cengiz Pehlevan',['statphys','scaling']),('O3pQR4XH7UQ','Matthieu Wyart',['statphys','dltheory']),('x3DrcQs3Lk8','Julia Kempe',['statphys','scaling']),
  ('ua9wjI3805c','James Halverson',['statphys','physics']),('U0287BnDQGg','Bernd Rosenow',['statphys','dltheory']),('A2IWWceVbpk','Miranda Cheng',['statphys','physics']),

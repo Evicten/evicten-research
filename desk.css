@@ -130,3 +130,25 @@ a.item-title:hover { color: var(--accent); }
   .proj-grid { grid-template-columns: 1fr; }
   .desk-hello h1 { font-size: 34px; }
 }
+
+/* Seminars: menu on the left, stars */
+.sem { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 36px; align-items: start; }
+.sem-nav { position: sticky; top: calc(var(--top-h) + 24px); display: flex; flex-direction: column; gap: 2px; }
+.sem-nav a { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-radius: 10px; color: var(--text-2); font-weight: 500; }
+.sem-nav a:hover { background: var(--surface-2); color: var(--text); }
+.sem-nav a.on { background: var(--surface-2); color: var(--text); font-weight: 600; }
+.sem-nav small { font-size: 12px; color: var(--text-3, var(--text-2)); font-weight: 400; }
+.sem .page-head h1 { margin: 0; }
+.sem-foot { margin-top: 40px; font-size: 13px; }
+.card { position: relative; }
+.star-btn { position: absolute; top: 8px; right: 8px; z-index: 2; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center;
+  background: rgba(0,0,0,.6); color: #fff; font-size: 17px; line-height: 1; opacity: 0; transition: opacity .15s; }
+.card:hover .star-btn, .star-btn:focus-visible, .star-btn.on { opacity: 1; }
+.star-btn.on { color: #f5c542; }
+.star-pill.on { color: #c99a1a; }
+@media (hover: none) { .star-btn { opacity: 1; } }
+@media (max-width: 760px) {
+  .sem { grid-template-columns: 1fr; gap: 12px; }
+  .sem-nav { position: static; flex-direction: row; overflow-x: auto; scrollbar-width: none; }
+  .sem-nav a { white-space: nowrap; gap: 6px; }
+}
