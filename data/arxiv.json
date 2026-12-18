@@ -279,6 +279,29 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2612.04473",
+"title": "EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference",
+"authors": [
+"Sacha Braun",
+"Michael I. Jordan",
+"Francis Bach",
+"David Holzmüller"
+],
+"abstract": "Tabular foundation models (TFMs) are currently redefining what is possible in tabular learning, by predicting test set labels from test inputs and the training set in one forward pass. They learn to approximate Bayesian inference, but output only the posterior mean of the conditional law $P_{Y\\mid X}$, not the posterior over it. They thus give no credible interval for a functional of $P_{Y\\mid X}$ such as $\\mathbb E[Y|x]$, and cannot split their uncertainty into an epistemic part, which more data would remove, and an aleatoric part, which it would not. We introduce EpICL (Epistemic In-Context Learning), the first example of an epistemic TFM, which combines the advantages of TFMs for tabular regression and neural processes for modeling full posteriors. For more accurate posteriors, EpICL introduces a warped Student-t process head, which is optionally combined with a latent-variable model, and can be transferred to new TFMs without retraining through copula coupling. On BeyondArena, our models hold the five highest Elo scores in joint likelihood, and beat Kumo Tabular-L, the recent state of the art, on up to 36 out of 38 datasets. We also show that this facilitates large progress in many downstream tasks: For example, our models outperform previous methods in batch active learning, give twice as narrow intervals for average treatment effects at the same coverage level compared to baselines, or outperform every baseline in estimating Bayes risks. Pre-training code and weights can be found at https://github.com/ElSacho/EpICL.",
+"published": "2026-12-02",
+"updated": "2026-12-02",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cs.LG",
+"stat.ME"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2612.04257",
 "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
 "authors": [
@@ -799,6 +822,26 @@
 ],
 "by": [
 "rish"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2612.02334",
+"title": "The Cross-Entropy Gap: Scaling Laws for Sign Descent and Gradient Descent",
+"authors": [
+"Adélie Benhaim",
+"Francis Bach",
+"Frederik Kunstner"
+],
+"abstract": "Adam is currently one of the most used optimizers in deep learning, yet our understanding of why it performs well is incomplete. We investigate a simple setting, but one that is rich enough to explain the key advantage of sign-like algorithms such as Adam in the presence of heavy-tailed data. We study gradient descent and sign descent, as a simplified form of Adam, on a linear bigram model with Zipfian token frequencies, $π_k \\propto 1/k$ for the $k$-th token, using the cross-entropy loss. Although widely used in practice, the cross-entropy loss remains hard to analyze in theory and exact asymptotic results are rare outside restrictive settings. To address this, we introduce a two-stage reduction of independent interest: gradient descent can be approximated by gradient flow despite a diverging step-size, and this flow can be approximated by an exponential flow which decouples the coordinates and allows closed-form trajectories. For sign descent, we use a fixed step-size that balances fast initial progress and small oscillations near the minimum, and simplify the analysis by modeling the oscillations as independent uniform variables, which matches experimental results. With this method, we show that the number of iterations required to reach a relative error of $\\varepsilon$ approaches $d^2$ at high accuracy for gradient descent, while sign descent has only a logarithmic dependence on the vocabulary size $d$ under our random residual model. This gives a strong advantage to sign descent on language tasks and confirms empirically observed behavior. Our predictions are verified on synthetic data and on OpenWebText.",
+"published": "2026-12-01",
+"updated": "2026-12-01",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -1442,6 +1485,28 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2611.29692",
+"title": "Grammar Sparsity Sets How Transformers Learn Random Languages",
+"authors": [
+"Edgar Andres Hernandez Moreno",
+"Francesco Cagnetta"
+],
+"abstract": "We study language acquisition by transformers trained on the Random Language Model: a synthetic hierarchical grammar with random production rules, whose sparsity is controlled by a single parameter and whose conditional entropies are known exactly. On depth-two grammars, we find that sparsity sets both the order and the speed of learning. Dense grammars are learnt one level at a time: a token is predicted from its sibling after $t\\propto V$ steps and from the full context only after $t\\propto V^{3}$, so the two stages are separated by a plateau that widens with $V$. Sparse grammars are learnt all at once, at $t\\propto\\sqrt V$, with a smaller exponent than even the first stage of a dense one. The exponents $1$ and $1/2$ already appear at depth one, where we derive them for a linear model trained with Adam.",
+"published": "2026-11-22",
+"updated": "2026-11-22",
+"primary": "cs.CL",
+"cats": [
+"cs.CL",
+"cond-mat.dis-nn",
+"cs.LG",
+"stat.ML"
+],
+"by": [
+"cagnetta"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2611.28390",
 "title": "Tight Lipschitz Hardness for Solving Random Polynomial Equations",
 "authors": [
@@ -1638,7 +1703,28 @@
 "cs.LG"
 ],
 "by": [
-"barkeshli"
+"barkeshli",
+"cagnetta"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2611.18089",
+"title": "Deep Latents, Long Memory: Latent persistence explains temporal correlations in transformer activations",
+"authors": [
+"Francesco Cagnetta",
+"Santiago Acevedo"
+],
+"abstract": "The hidden layers of Large Language Models (LLMs) are believed to encode representations of the data whose abstraction increases with depth. However, in the absence of an operational notion of abstraction, this statement is hard to test quantitatively. Here, we propose an alternative view, building on the principle that the correlations of a sequence reflect the structure of the process that generated it. We define the autocorrelation function of a layer as the average dot product between its activations at two context positions separated by a lag. Latent variables encoded persistently along the context create slowly decaying tails in the autocorrelation, and we find these tails to grow across layers in both synthetic and natural data. In synthetic data with controlled hierarchical latent structure, this growth stems from the encoding of abstract latent variables, which govern long stretches of the input. Indeed, the persistence of latent codes predicts the qualitative structure of autocorrelations and accounts for most of the empirical measures. In real text, we take sparse-autoencoder features as proxies for latent variables, and find that their persistence correlates strongly with the magnitude of autocorrelations across datasets and LLMs. In particular, the persistence time increases with depth, as do autocorrelations, implying that deeper latent features persist for longer context spans. We complement this analysis by explicitly ablating the persistent sparse-autoencoder features and observing a consequent decrease in the autocorrelations.",
+"published": "2026-11-13",
+"updated": "2026-11-13",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"cs.CL"
+],
+"by": [
+"cagnetta"
 ],
 "seen": "2026-12-18"
 },
@@ -2627,7 +2713,8 @@
 "cs.LG"
 ],
 "by": [
-"biroli"
+"biroli",
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -2873,7 +2960,8 @@
 "cs.LG"
 ],
 "by": [
-"goldt"
+"goldt",
+"barbier"
 ],
 "seen": "2026-12-18"
 },
@@ -2923,6 +3011,27 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2610.21901",
+"title": "In-Context Learning Before Specialisation: Theory of Learning in a Solvable Topic Model",
+"authors": [
+"Francesco Cagnetta",
+"Casper L. Christensen"
+],
+"abstract": "Sequence models can generalise in fundamentally distinct ways: extrapolating structures seen in training, or using their prompt to adapt to novel tasks. The prevailing strategy determines how the model behaves beyond its training distribution, controlling potential capabilities and risks. Recent work has characterised many different strategies theoretically, and empirically described the transition between them as the quality and quantity of pretraining data vary. However, there is no learning theory for this competition, hence no fundamental understanding of \\textit{why} one solution might be favoured over another. Here we provide such a theory in a solvable topic model---documents drawn from a finite mixture of latent topics, mirroring the heterogeneity of modern pretraining data. The dataset comes with two distinct solutions: a specialised predictor, that stores the finite topic mixture, and an in-context one, optimal for topics never seen during training. Our theory predicts their emergence at distinct sample complexities: the in-context predictor is available early, while the specialised one emerges only after the training tokens outnumber the parameters of the data-generating process. Trained transformers reproduce both scales and the separating crossover in remarkable agreement with the theory, with no fitted parameters.",
+"published": "2026-10-15",
+"updated": "2026-10-15",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"cs.AI",
+"stat.ML"
+],
+"by": [
+"cagnetta"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2610.21881",
 "title": "Learning Lean Feedback for Efficient Proof-Candidate Evaluation on GPUs",
 "authors": [
@@ -2964,6 +3073,26 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2610.20035",
+"title": "Weighted Adjoint Matching: Finetuning Flow Matching Models with Time-Dependent Control Cost",
+"authors": [
+"Eliot Beyler",
+"Francis Bach"
+],
+"abstract": "We introduce Weighted Adjoint Matching, a method to finetune a pretrained diffusion or flow matching model given a differentiable reward. We derive it from Adjoint Matching, which reformulates finetuning as a stochastic optimal control problem with a quadratic control cost. Building on the observation that these models generate coarse features before fine details, we place a time-dependent weight on the control cost. A high cost early in the generative process preserves balance and diversity in the coarse features, which carry most of the semantics, while a low cost at the end lets the model increase the reward by refining details. We prove that our method is equivalent to maximizing the reward under time-varying Kullback--Leibler regularization on the generative paths. Experiments on Gaussian mixtures and on MNIST show a better tradeoff between reward and mode balance than Adjoint Matching.",
+"published": "2026-10-14",
+"updated": "2026-10-14",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cs.LG"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2610.17061",
 "title": "In-context classification: Calibration and noise in linear attention with softmax readout",
 "authors": [
@@ -2983,6 +3112,53 @@
 ],
 "by": [
 "pehlevan"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2610.16797",
+"title": "Information-Theoretic Limits for Rectangular Spiked Matrix Models with Rotationally Invariant Noise",
+"authors": [
+"Qun Chen",
+"Rudy Skerk",
+"Jean Barbier",
+"Francesco Camilli",
+"Junjie Ma",
+"Haochuan Zhang"
+],
+"abstract": "We study the information-theoretic limits of inference in rectangular rank-one spiked matrix models with additive rotationally invariant noise, thereby going beyond the standard assumption of independent noise entries. Using the replica method from statistical physics, we derive a variational formula for the mutual information between the signal and the data, together with a system of saddle point equations predicting the minimum mean squared error in estimating the rank-one spike. We further show that, in the Bayes-optimal setting, these saddle point equations coincide with the fixed point equations of the state evolution of a recently proposed orthogonal approximate message passing algorithm with Bayes-optimal denoisers. This equivalence provides an algorithmic interpretation of the replica prediction and supports the Bayes-optimality of orthogonal approximate message passing whenever the relevant fixed point is unique. Numerical evaluations of the saddle point equations for several rotationally invariant noise ensembles and signal priors, together with finite-size simulations of the algorithm, confirm the asymptotic predictions. They illustrate both regimes with a unique informative fixed point, where orthogonal approximate message passing is predicted to attain the minimum mean squared error, and regimes with multiple fixed points, where a statistical-to-computational gap exists.",
+"published": "2026-10-12",
+"updated": "2026-10-12",
+"primary": "cs.IT",
+"cats": [
+"cs.IT",
+"cond-mat.dis-nn",
+"math.ST"
+],
+"by": [
+"barbier"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2610.16518",
+"title": "Asymptotic Risk of Learning-Rate Schedules for Least-Squares Regression with Discretely Distributed Features",
+"authors": [
+"Noé Colomban",
+"Francis Bach",
+"Fabian Schaipp"
+],
+"abstract": "We study the last iterate of stochastic gradient descent (SGD) on streaming least squares with discretely distributed features (Slock's model), which decouples the dynamics across eigendirections. Under power-law source and capacity conditions, we derive the exact finite-time risk and asymptotic equivalents of constant and Warmup-Stable-Decay (WSD) schedules. With a tuned base learning-rate, the resulting scaling law decays as $Θ(T^{-q})$, where $T$ is the horizon, and $q$ is independent of the cooldown length $c \\in (0,1]$ but is strictly smaller for the constant schedule: any cooldown of fixed relative length $c > 0$, however short, improves the risk by a polynomial factor, while its length only affects the constant, which is minimized by linear decay ($c = 1$). Finally, we show that the optimal risk depends on the batch size $b$ and horizon $T$ only through $bT$, up to a critical batch size.",
+"published": "2026-10-12",
+"updated": "2026-10-12",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"math.OC",
+"stat.ML"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -3068,6 +3244,27 @@
 ],
 "by": [
 "cpaquette"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2610.12052",
+"title": "Diffusion Removes Langevin's Conditioning Dependence: A Sharp Gaussian Analysis",
+"authors": [
+"Adam Perbost",
+"Francis Bach",
+"Pierre Marion"
+],
+"abstract": "Despite their empirical success, why diffusion models overcome the bottlenecks of classical score-based samplers remains unclear. In this work, we leverage Gaussian distributions to isolate this phenomenon. We establish 2-Wasserstein convergence bounds for optimized hyperparameters, showing that diffusion processes achieve a sampling error of $O(\\sqrt{dλ_{\\max}}\\log N/N)$, where $d$ is the dimension, $N$ the number of sampling steps, and $λ_{\\max}$ the largest eigenvalue of the target covariance matrix. Unadjusted and underdamped Langevin dynamics suffer from an additional $\\sqrtκ$ factor, where $κ$ is the condition number. These rates follow from spectral bounds which are sharp: we confirm them via matching first-order asymptotics as $N\\rightarrow\\infty$. Our analysis provides a rigorous characterization, in the Gaussian setting, of how time-dependent score trajectories remove condition-number dependence during sampling. By contrast, in the learning phase, we show that estimating the unnoised score by gradient descent leads to essentially the same estimator as estimating a noisy score, which suggests that the benefits of noising do not come from the learning phase.",
+"published": "2026-10-08",
+"updated": "2026-10-08",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cs.LG"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -3383,6 +3580,28 @@
 ],
 "by": [
 "bruna"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2610.01823",
+"title": "Generalized Engression Models",
+"authors": [
+"Xinwei Shen",
+"Zijian Guo",
+"Francis Bach"
+],
+"abstract": "We consider estimating the conditional distribution of a multivariate outcome given covariates when its coordinates may be continuous, binary, categorical, ordinal or rankings, and are conditionally dependent on one another. Different statistical methods have been developed for each outcome type, and most of them target a summary of the conditional distribution, such as the mean of each coordinate, rather than the joint distribution of the outcome vector. We develop generalized engression models, a unified nonparametric distributional regression framework for outcomes of any type. The proposed method builds upon engression, a scoring-rule-based deep generative model, and introduces a data-type-specific link function and a stochastic perturbation that smooths the loss, enabling gradient-based training even with discontinuous links. We establish universal representation results for continuous, discrete and mixed outcomes. In simulations and in two applications, 242 species in a community ecology benchmark and a 17-dimensional mixed-type health outcome, the method matches type-specific models on marginal scores, improves on them on the joint distribution, and matches or exceeds purpose-built state-of-the-art joint species distribution models. Software is available in Python.",
+"published": "2026-10-01",
+"updated": "2026-10-01",
+"primary": "stat.ME",
+"cats": [
+"stat.ME",
+"cs.LG",
+"stat.ML"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -3802,6 +4021,48 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2609.31128",
+"title": "Frame the adversary: a structure-aware attack methodology",
+"authors": [
+"Vicky Kouni",
+"Stelios Perrakis",
+"Francis Bach",
+"Pascal Frossard",
+"Yann Chevaleyre"
+],
+"abstract": "Frequency-based adversarial attacks have recently grown popular by exploiting spectral sensitivities shared across neural architectures. Unlike spatial perturbations, frequency-based attacks expose deeper vulnerabilities, making them especially valuable for robust evaluation of safety-critical and security-sensitive applications. Yet, existing approaches are typically not derived as solutions to an optimization problem that explicitly captures transform-domain structure. In this paper, we propose a methodology for crafting principled frequency-based adversarial attacks, via a dedicated optimization framework. A cornerstone of our method hinges on the introduction of a perturbation constraint set, tied to highly structured non-orthogonal transforms, well-known for their flexible, non-predefined frequency handling. We prove that the attacks emerge as weighted $\\ell_2$-projections onto this set, yielding a general and controlled attack generation mechanism. By this, we provide a clear geometric attack characterization, ensuring alignment between the optimization objective and the perturbation constraint. We assess our framework on standardized datasets, for pretrained and adversarially robust models. Results highlight that our attacks, being solutions to an optimization problem, over a structured perturbation set, are highly effective, even across different, unseen architectures. Our methodology could serve as a theoretical baseline for designing and analyzing transformed-based attacks, targeting fundamental model vulnerabilities, instead of mere architecture-specific artifacts typically studied in the robustness literature.",
+"published": "2026-09-25",
+"updated": "2026-09-25",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2609.29265",
+"title": "A Stochastic Optimization Approach to Control-Affine Optimal Control Problems",
+"authors": [
+"Eloïse Berthier",
+"Ziad Kobeissi",
+"Francis Bach"
+],
+"abstract": "We consider control-affine optimal control problems on the torus, where the dynamics and cost functions are only accessed through samples. Starting from a weak formulation of such problems, we derive a dual, a primal, and a primal-dual formulation, compatible with stochastic optimization. We show convergence of stochastic first-order methods to the optimal value under generic conditions. In addition, we introduce a computable metric that upper-bounds the performance of suboptimal controllers produced during optimization, under additional regularity assumptions. Preliminary results show that the method can efficiently solve a simple control problem. Finally, we discuss conditions for the boundedness of the optimal occupation measure, a key assumption for the primal and primal-dual approaches.",
+"published": "2026-09-24",
+"updated": "2026-09-24",
+"primary": "math.OC",
+"cats": [
+"math.OC"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2609.28603",
 "title": "Learning to Discover Interesting Mathematics",
 "authors": [
@@ -4058,6 +4319,28 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2609.07771",
+"title": "Efficient computation of the asymptotics of extensive-rank HCIZ integrals",
+"authors": [
+"Antoine Maillard",
+"Jean-Christophe Mourrat"
+],
+"abstract": "We study the high-dimensional asymptotics of Harish-Chandra-Itzykson-Zuber (HCIZ) integrals in the extensive-rank regime. The limit of these integrals is governed by a one-dimensional boundary-value hydrodynamical problem originally derived by Matytsin (1994) and rigorously proved by Guionnet and Zeitouni (2002). Despite its wide-ranging applications, explicit solutions to this problem are known only in a few specific cases. In this work, we introduce an efficient numerical scheme based on a particle discretization and prove its convergence to the continuous boundary-value problem for generic boundary densities. We validate our approach against known analytical solutions and apply it to generic densities, uncovering interesting dynamical phenomena. The high-dimensional limit of HCIZ integrals appears in various contexts, from the large deviations of random matrix spectra to the limiting free energy of disordered systems, high-dimensional statistics, and machine learning. As such, our contribution opens the way towards the numerical exploration of a wide range of high-dimensional models that were previously intractable.",
+"published": "2026-09-07",
+"updated": "2026-09-07",
+"primary": "math.PR",
+"cats": [
+"math.PR",
+"cond-mat.dis-nn",
+"math-ph",
+"math.NA"
+],
+"by": [
+"maillard"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2609.03858",
 "title": "High-Dimensional Learning Dynamics of Attention-Indexed Models",
 "authors": [
@@ -4149,6 +4432,30 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2608.25551",
+"title": "Beyond Optimal Rates in Stochastic Optimization: Trajectory-Adaptive Stopping Rules",
+"authors": [
+"Liviu Aolaritei",
+"Lucas Lévy",
+"Francis Bach",
+"Michael I. Jordan"
+],
+"abstract": "Stochastic gradient descent (SGD) is typically analyzed at a deterministic horizon chosen before the algorithm is run, even though practical stopping decisions are made adaptively by inspecting the evolving trajectory. This mismatch creates a fundamental certification problem: fixed-time guarantees do not generally remain valid at data-dependent stopping times, while deterministic horizons derived from worst-case bounds can be highly conservative. We address this problem for strongly convex stochastic optimization by constructing fully observable, trajectory-adaptive upper confidence sequences for the squared distance of the last iterate to the optimizer and the suboptimality of a weighted average. These bounds hold simultaneously over time, attain the optimal $1/t$ decay rate up to iterated-logarithmic factors in the worst case, and adapt to the realized stochastic gradients, allowing SGD to stop as soon as a prescribed accuracy is certified without sacrificing statistical validity. Our approach treats the evolving SGD trajectory as a sequential experiment whose observations provide evidence about the unknown optimization error. To formalize this perspective, we develop new recursive confidence-sequence techniques and a general time-uniform empirical Bernstein inequality for adapted processes with time-varying conditional means and predictable ranges that may grow without bound. We further extend these confidence-sequence constructions to minibatch SGD, with the empirical Bernstein bounds exploiting the realized second-moment structure within each minibatch. Numerical experiments show that the resulting stopping rules can require several orders of magnitude fewer iterations than natural deterministic horizons.",
+"published": "2026-08-26",
+"updated": "2026-08-26",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"math.OC",
+"math.ST",
+"stat.ML"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2608.23938",
 "title": "Generalization, memorization, and overfitting for diffusion models trained in the lazy high-dimensional regime",
 "authors": [
@@ -4192,6 +4499,30 @@
 ],
 "by": [
 "lecun"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2608.18910",
+"title": "On the Slow Convergence to Trivial Solutions of Algorithms for Hard Optimization Problems",
+"authors": [
+"Ali Hussaini Umar",
+"Jean Barbier",
+"Matthieu Jonckheere",
+"Manuel Sáenz"
+],
+"abstract": "Hard combinatorial optimization problems, many of which are NP-hard, present fundamental algorithmic challenges. Average-case analysis on random instances has emerged as a powerful framework for understanding typical algorithmic performance beyond worst-case guarantees. A substantial body of work has established negative results: for sufficiently hard instances (often controlled by the underlying graph connectivity/constraints density), no known polynomial-time algorithm can significantly outperform naive heuristics in the double asymptotic limit where both problem size and constraints density tend to infinity. We revisit this picture by studying the finite-size behavior of some optimization algorithms across easy, intermediate, and hard regimes. Through rigorous analysis of large-graph asymptotics combined with numerical experiments on canonical problems (maximum independent set and maximum $K$-SAT), we demonstrate that while algorithms do eventually converge to theoretically predicted bounds, this convergence can be remarkably slow. In the intermediate regime where instances are already highly constrained, local algorithms achieve solutions substantially better than their predicted performance in the high-constraint-density limit. This gap between finite-regime and asymptotic behavior has important practical implications: sophisticated algorithmic design remains crucial even when asymptotic theory predicts inevitable failure.",
+"published": "2026-08-19",
+"updated": "2026-08-19",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"cond-mat.dis-nn",
+"cs.DM",
+"math.PR"
+],
+"by": [
+"barbier"
 ],
 "seen": "2026-12-18"
 },
@@ -4917,6 +5248,27 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2607.08377",
+"title": "Eigenvalue Calibration for Semantic Embeddings of Large Language Models",
+"authors": [
+"Sebastian G. Gruber",
+"Nassim Walha",
+"Francis Bach",
+"Florian Buettner"
+],
+"abstract": "Uncertainty quantification is central to the reliable deployment of large language models (LLMs), and eigenvalues of semantic embeddings have recently emerged as a key tool in state-of-the-art methods. However, conventional calibration results developed for classification probabilities cannot be directly transferred to eigenvalues. We address this gap by proposing a novel framework for calibrating the eigenvalues of semantic embeddings. We interpret LLMs combined with semantic embeddings of their generated answers as density matrix predictors, and we propose a novel approach to calibrate density matrix predictors by applying temperature scaling to their eigenvalues. We establish entropy-risk equivalence under calibration, derive a central calibration inequality specific to eigenvalues, and prove that temperature-scaled eigenvalues optimize calibration when minimizing proper score risks. Experiments on a variety of real-world settings show that current LLMs are systematically overconfident, and validate our theoretical findings. Together, these results advance the foundations and practice of uncertainty quantification for semantic embeddings.",
+"published": "2026-07-09",
+"updated": "2026-07-09",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2607.08317",
 "title": "Blind-Spots-Bench: Evaluating Blind Spots in Multimodal Models",
 "authors": [
@@ -5209,6 +5561,72 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2607.02390",
+"title": "DecompRL: Solving Harder Problems by Learning Modular Code Generation",
+"authors": [
+"Juliette Decugis",
+"Fabian Gloeckle",
+"Francis Bach",
+"Taco Cohen",
+"Gabriel Synnaeve"
+],
+"abstract": "How can Large Language Models (LLMs) solve problems they currently cannot? Repeated sampling scales test-time compute but GPU cost grows linearly with attempts, while reinforcement learning (RL) with verifiable rewards improves single-attempt accuracy at the expense of sample diversity. Both strategies ultimately fail when the base policy has near-zero probability of producing a correct solution: no amount of sampling or gradient signal can overcome a search space that is simply too large. We take a different approach: rather than sampling harder, we make the task easier by decomposing problems into smaller, independently solvable sub-functions whose implementations can be recombined. Since off-the-shelf models are not trained for this modular generation, we introduce DecompRL, an RL algorithm that explicitly learns to decompose and implement hierarchical code structures. Recombining $k$ implementations of $n$ modules yields up to $k^{n}$ candidate solutions, shifting the bottleneck from GPU inference to cheap CPU evaluation and cutting GPU token cost by $\\sim$50$\\times$. On LiveCodeBench and CodeContests (Qwen~2.5~7B, Code World Model~32B), DecompRL outperforms standard and diversity-optimized RL baselines beyond $10^5$ tokens per problem, solving problems that standard generation cannot reach.",
+"published": "2026-07-02",
+"updated": "2026-07-02",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2607.01895",
+"title": "Regularized Variational and Spectral Log-Density-Ratio Estimation in the Gaussian Location Model",
+"authors": [
+"Francis Bach"
+],
+"abstract": "We study ridge-regularized log-density-ratio estimation in the Gaussian location model with a common covariance matrix. By affine invariance, the model is written as q $\\sim$ N(0, I), p $\\sim$ N($Δ$, I), with linear features, where $Δ$ is a mean vector. The variational estimator is the empirical Kullback-Leibler (KL) log-normalized fit with a squared L2-penalty on its nonconstant coefficient, and the spectral estimator recently introduced in [1] replaces a single variational problem by a continuum of ridge-regularized least-squares problems. We derive high-dimensional deterministic asymptotic equivalents when the numbers of observations and dimension tend to infinity with fixed ratios. The regularized variational limit is characterized by a scalar entropy minimization problem derived from the convex-Gaussian-min-max theorem (CGMT), while the regularized spectral limit follows from deterministic equivalents for resolvents of weighted sums of two independent Gaussian sample covariance matrices. We use these formulas to compare population risks, with experiments focused on fixed-signal aspect-ratio sweeps and optimized regularization. Our conclusion is that with many observations, under the criteria and asymptotic regimes analyzed here, the well-specified variational estimator has the smaller risk, while with fewer observations, the spectral estimator is favored because its covariance-based construction has lower variance. We also study how a nuclear penalty can be used and partially analyzed to perform feature learning.",
+"published": "2026-07-02",
+"updated": "2026-07-02",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"math.OC",
+"math.ST",
+"stat.ML"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2607.01490",
+"title": "Don't Let Gains FADE: Breaking Down Policy Gradient Weights in RL",
+"authors": [
+"Juliette Decugis",
+"Sean O'Brien",
+"Francis Bach",
+"Gabriel Synnaeve",
+"Taco Cohen"
+],
+"abstract": "Reinforcement learning post-training dramatically improves LLM reasoning, but suffers from training instability and diversity collapse. Advantage functions offer an appealing fix: they reshape the training objective, reweight which rollouts drive learning, and are trivial to implement. Yet a proliferation of methods makes it unclear which advantage to use and when. We focus on advantages of the form $A:=c(p)(r-b)$ where $p$ is a problem's average solve rate, $r$ its reward. We show $c$ controls the inference scaling laws of our model and $b$ the stability of training. To maximize both we introduce FADE (Focal Advantage with Dynamic Entropy), a self-adapting advantage that reads training dynamics to schedule the gradient weight automatically.",
+"published": "2026-07-01",
+"updated": "2026-11-27",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"cs.AI"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2607.00341",
 "title": "DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning",
 "authors": [
@@ -5302,7 +5720,8 @@
 "by": [
 "krzakala",
 "zdeborova",
-"troiani"
+"troiani",
+"erba"
 ],
 "seen": "2026-12-18"
 },
@@ -5709,7 +6128,8 @@
 "cond-mat.dis-nn"
 ],
 "by": [
-"zdeborova"
+"zdeborova",
+"erba"
 ],
 "seen": "2026-12-18"
 },
@@ -5870,6 +6290,30 @@
 ],
 "by": [
 "mezard"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2606.03553",
+"title": "A Robust Optimization Approach to Sparse Principal Component Analysis",
+"authors": [
+"David Vävinggren",
+"Francis Bach",
+"André M. H. Teixeira",
+"Dave Zachariah",
+"Antônio H. Ribeiro"
+],
+"abstract": "While principal component analysis (PCA) is a fundamental tool for dimensionality reduction, its dense representations make it ill-suited for high-dimensional data. Existing methods address this by promoting sparsity through explicit $\\ell_1$-penalties, but these are not obvious to tune due to the unsupervised nature of the task. In contrast, we propose Adversarial PCA (AdvPCA), which leverages robust optimization to achieve sparsity by optimizing the reconstruction objective against bounded, worst-case latent space perturbations. We show that this formulation admits a closed-form reduction, leading to a practical iterative algorithm that alternates between adversarial linear regression-style updates for the sparse encoder and orthogonal updates for the decoder. By theoretically characterizing the solution, we derive a data-adaptive parameterization that allows the algorithm to perform effectively out of the box. We validate these claims through numerical experiments on synthetic and real-world genomics data.",
+"published": "2026-06-02",
+"updated": "2026-06-02",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cs.LG",
+"math.OC"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -6043,6 +6487,29 @@
 ],
 "by": [
 "pehlevan"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2605.30188",
+"title": "CalArena: A Large-Scale Post-Hoc Calibration Benchmark",
+"authors": [
+"Eugène Berta",
+"David Holzmüller",
+"Francis Bach",
+"Michael I. Jordan"
+],
+"abstract": "Reliable probability estimates are critical in many machine learning applications, yet modern classifiers are often poorly calibrated. Post-hoc calibration provides a simple and widely used solution, but the large number of proposed methods, combined with small-scale and inconsistent evaluations, makes it difficult to determine which approaches are truly effective in practice. We introduce a large-scale, standardized benchmark for post-hoc calibration, covering nearly 2000 experiments across tabular and computer vision tasks, including binary, multiclass, and large-scale classification settings. Our benchmark aggregates predictions from a diverse set of classical models, modern deep learning architectures, and foundation models, and provides unified, reproducible implementations of dozens of calibration methods within a common evaluation framework. We argue that Post-Hoc Improvement (PHI) in proper scoring rules offers a principled alternative to traditional calibration error estimators for comparing post-hoc methods, capturing both calibration quality and potential degradation to the model's predictive performance. Using this framework, we conduct the most comprehensive empirical study of post-hoc calibration to date. Our results reveal consistent patterns across domains: smooth calibration functions outperform binning-based approaches, dedicated multiclass methods are essential in high-dimensional settings, and generic machine learning models are not competitive without calibration-specific design. To facilitate future research, we release all data, code, and evaluation tools, providing a plug-and-play benchmark for developing and comparing calibration methods.",
+"published": "2026-05-28",
+"updated": "2026-10-27",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"cs.AI",
+"stat.ML"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },
@@ -6328,7 +6795,8 @@
 "cs.LG"
 ],
 "by": [
-"goldt"
+"goldt",
+"maillard"
 ],
 "seen": "2026-12-18"
 },
@@ -6634,7 +7102,51 @@
 "cs.LG"
 ],
 "by": [
-"goldt"
+"goldt",
+"maillard"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2605.10668",
+"title": "A Spectral Framework for Closed-Form Relative Density Estimation",
+"authors": [
+"Francis Bach"
+],
+"abstract": "We propose a closed-form spectral framework for relative log-density estimation in linearly parameterized probabilistic models, including unnormalized and conditional models. This is achieved by representing the Kullback-Leibler (KL) divergence as an integral of weighted chi-squared divergences, converting KL estimation into a family of least-squares problems. We derive an explicit spectral formula based only on first- and second-order feature moments, yielding closed-form estimators of both divergences and log-density potentials for fixed features. The framework extends to a broad class of $f$-divergences and can be combined with kernelization or feature learning with neural networks (with then only a closed form for the last layer). We prove convergence guarantees for the resulting estimators and empirically compare them on synthetic data with optimization-based variational formulations, including logistic and softmax regression for normalized conditional models.",
+"published": "2026-05-11",
+"updated": "2026-11-16",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"math.OC",
+"math.ST"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2605.10395",
+"title": "Sharp feature-learning transitions and Bayes-optimal neural scaling laws in extensive-width networks",
+"authors": [
+"Minh-Toan Nguyen",
+"Jean Barbier"
+],
+"abstract": "We study the information-theoretic limits of learning a one-hidden-layer teacher network with hierarchical features from noisy queries, in the context of knowledge transfer to a smaller student model. We work in the high-dimensional regime where the teacher width $k$ scales linearly with the input dimension $d$ -- a setting that captures large-but-finite-width networks and has only recently become analytically tractable. Using a heuristic leave-one-out decoupling argument, validated numerically throughout, we derive asymptotically sharp characterizations of the Bayes-optimal generalization error and individual feature overlaps via a system of closed fixed-point equations. These equations reveal that feature learnability is governed by a sequence of sharp phase transitions: as data grows, teacher features become recoverable sequentially, each through a discontinuous jump in overlap. This sequential acquisition underlies a precise notion of \\textit{effective width} $k_c$ -- the number of learnable features at a given data budget $n$ -- which unifies two distinct scaling regimes: a feature-learning regime in which the Bayes-optimal generalization error $\\varepsilon^{\\rm BO}$ scales as $ n^{1/(2β)-1}$, and a refinement regime in which it scales as $n^{-1}$, where $β>1/2$ is the exponent of the power-law feature hierarchy. Both laws collapse to the single relation $\\varepsilon^{\\rm BO}=Θ(k_c d/n)$. We further show empirically that a student trained with \\textsc{Adam} near the effective width $k_c$ achieves these optimal scaling laws (up to a small algorithmic gap), and provide an information-theoretic account of the associated scaling in model size.",
+"published": "2026-05-11",
+"updated": "2026-11-17",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cond-mat.dis-nn",
+"cond-mat.stat-mech",
+"cs.IT",
+"cs.LG"
+],
+"by": [
+"barbier"
 ],
 "seen": "2026-12-18"
 },
@@ -6734,6 +7246,30 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2605.06210",
+"title": "Super-Level-Set Regression: Conditional Quantiles via Volume Minimization",
+"authors": [
+"Sacha Braun",
+"Michael I. Jordan",
+"Francis Bach"
+],
+"abstract": "Constructing minimum-volume prediction regions that satisfy conditional coverage is a fundamental challenge in multivariate regression. Standard approaches rely on explicitly estimating the full conditional density and subsequently thresholding it. This two-step plug-in process is notoriously difficult, sensitive to estimation errors, and computationally expensive. One would like to instead optimize the region directly. Formulating a direct solution is challenging, however, because it requires minimizing a volume objective that is coupled with the conditional quantiles of the model's own estimation error. In this work, we address this challenge. We introduce super-level-set regression (SLS), a novel mathematical framework that successfully resolves this implicit coupling, allowing us to directly parameterize and optimize the geometric boundaries of the target conditional level sets. By bypassing full distribution estimation and leveraging flexible volume-preserving frontier functions, our approach natively captures complex, multimodal, and disjoint conditional structures end-to-end. Ultimately, SLS offers a new perspective on multivariate conditional quantile regression, replacing the restrictive assumptions of density-first methods with a direct geometric optimization strategy.",
+"published": "2026-05-07",
+"updated": "2026-05-07",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cs.AI",
+"cs.LG",
+"stat.AP",
+"stat.ME"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2605.05683",
 "title": "Spectral Lens: Activation and Gradient Spectra as Diagnostics of LLM Optimization",
 "authors": [
@@ -6823,6 +7359,27 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2605.04266",
+"title": "Explaining and Preventing Alignment Collapse in Iterative RLHF",
+"authors": [
+"Etienne Gauthier",
+"Francis Bach",
+"Michael I. Jordan"
+],
+"abstract": "Reinforcement learning from human feedback (RLHF) typically assumes a static or non-strategic reward model (RM). In iterative deployment, however, the policy generates the data on which the RM is retrained, creating a feedback loop. Building on the Stackelberg game formulation of this interaction, we derive an analytical decomposition of the policy's true optimization gradient into a standard policy gradient and a parameter-steering term that captures the policy's influence on the RM's future parameters. We show that standard iterative RLHF, which drops this steering term entirely, suffers from alignment collapse: the policy systematically exploits the RM's blind spots, producing low-quality, high-reward outputs whose feedback reinforces the very errors it exploits. To mitigate this, we propose foresighted policy optimization (FPO), a mechanism-design intervention that restores the missing steering term by regularizing the policy's parameter-steering effect on RM updates. We instantiate FPO via a scalable first-order approximation and demonstrate that it prevents alignment collapse on both controlled environments and an LLM alignment pipeline using Llama-3.2-1B.",
+"published": "2026-05-05",
+"updated": "2026-11-07",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"stat.ML"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-18"
+},
+{
 "id": "2604.27992",
 "title": "Discontinuous BBP transitions",
 "authors": [
@@ -6841,6 +7398,28 @@
 ],
 "by": [
 "biroli"
+],
+"seen": "2026-12-18"
+},
+{
+"id": "2604.27967",
+"title": "Differentiable latent structure discovery for interpretable forecasting in clinical time series",
+"authors": [
+"Ivan Lerner",
+"Jean Feydy",
+"Alexandre Kalimouttou",
+"Anita Burgun",
+"Francis Bach"
+],
+"abstract": "Background: We introduce StructGP, a continuous-time multi-task Gaussian process that couples process convolutions with differentiable structure learning to uncover a sparse, ordered directed acyclic graph (DAG) of inter-variable dependencies while preserving principled uncertainty. We further propose LP-StructGP, which augments StructGP with latent pathways-shared, temporally shifted trajectories inferred via subject-specific coupling filters and a softmax gating mechanism-to capture cross-patient progression patterns. Both models are trained under sparsity and acyclicity constraints using scalable low-rank updates using likelihood-based objectives. Results: In simulations, graph recovery improved with cohort size, with the median Structural Hamming Distance reaching zero at the largest cohort size, while pathway assignments showed high Adjusted Rand Index. Our analysis establishes that the ordered StructGP graph is identifiable from the population marginal likelihood. On a MIMIC-IV septic shock cohort (n=1,008; norepinephrine, creatinine, mean blood pressure), StructGP improves short-horizon (6 h) forecasting over independent-task baselines (average RMSE 0.68 [95% CI: 0.63-0.74] vs. 0.88 [0.83-0.94]) and, with 15 additional inputs, markedly outperforms unstructured kernels (0.63 [0.58-0.69] vs. 3.02 [2.85-3.18]) with superior calibration (coverage 0.96 vs. 0.84). For long horizons (up to 6 days), LP-StructGP further reduces error for creatinine (RMSE 0.95 [0.88-1.03] vs. 1.17 [1.08-1.25]) and improves overall coverage (0.93 [0.93-0.94] vs. 0.91 [0.91-0.92]). On the PhysioNet Challenge, StructGP attains competitive accuracy (MAE 3.72e-2) relative to a strong published graph neural model. Conclusion: These results show that structured process convolutions with latent pathways deliver interpretable, scalable, and well-calibrated forecasting for irregular clinical time series.",
+"published": "2026-04-30",
+"updated": "2026-12-04",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"bach"
 ],
 "seen": "2026-12-18"
 },

@@ -267,6 +267,46 @@
    "id": "abbe",
    "name": "Emmanuel Abbe",
    "inst": "EPFL"
+  },
+  {
+   "id": "pesce",
+   "name": "Luca Pesce",
+   "inst": "EPFL"
+  },
+  {
+   "id": "erba",
+   "name": "Vittorio Erba",
+   "inst": "EPFL"
+  },
+  {
+   "id": "cagnetta",
+   "name": "Francesco Cagnetta",
+   "inst": "SISSA"
+  },
+  {
+   "id": "semerjian",
+   "name": "Guilhem Semerjian",
+   "inst": "ENS Paris"
+  },
+  {
+   "id": "maillard",
+   "name": "Antoine Maillard",
+   "inst": "Inria Paris",
+   "match": [
+    "Antoine Maillard",
+    "Antoine P. Maillard",
+    "Antoine Paul Maillard"
+   ]
+  },
+  {
+   "id": "bach",
+   "name": "Francis Bach",
+   "inst": "Inria Paris"
+  },
+  {
+   "id": "barbier",
+   "name": "Jean Barbier",
+   "inst": "ICTP Trieste"
   }
  ]
 }
