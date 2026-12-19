@@ -91,6 +91,10 @@
    "id": "attribution",
    "name": "Attribution graphs & circuit tracing",
    "parent": "mi"
+  },
+  {
+   "id": "dynamics",
+   "name": "Learning dynamics"
   }
  ],
  "notes": [
@@ -132,10 +136,10 @@
   },
   {
    "id": "krzakala-zdeborova-epfl-notes",
-   "title": "Statistical Physics Methods in Optimization and Machine Learning",
+   "title": "Statistical Physics Methods in Optimization and Machine Learning: An Introduction to Replica, Cavity & Message-Passing techniques",
    "authors": "Florent Krzakala, Lenka Zdeborová",
-   "year": 2024,
-   "url": "https://sphinxteam.github.io/EPFLDoctoralLecture2021/Notes.pdf",
+   "year": 2022,
+   "url": "https://idephics.github.io/EPFLDoctoralLecture2023/Resources/PHYS642.pdf",
    "topic": "sgreplica",
    "blurb": "EPFL course notes on replica, cavity and message-passing techniques, ending with two-layer networks and SGD."
   },
@@ -408,6 +412,330 @@
    "url": "https://arxiv.org/abs/2408.00082",
    "topic": "sftml",
    "blurb": "Lectures on neural network theory organized by expressivity, statistics and dynamics, including the correspondence between networks and field theories."
+  },
+  {
+   "id": "bach-adaptivity-cuso",
+   "title": "Adaptivity in Machine Learning (CUSO winter school notes)",
+   "authors": "Francis Bach",
+   "year": 2026,
+   "url": "https://www.di.ens.fr/~fbach/Diablerets_2026.pdf",
+   "topic": "learning",
+   "blurb": "Three lectures: generalization bounds from SGD, how kernel methods adapt to smoothness, and how neural networks adapt to linear latent variables."
+  },
+  {
+   "id": "maillard-orsay-phase-transitions",
+   "title": "Lecture notes on statistical and computational phase transitions in high-dimensional statistics",
+   "authors": "Antoine Maillard",
+   "year": 2026,
+   "url": "https://anmaillard.github.io/assets/pdf/lecture_notes/2026_Orsay.pdf",
+   "topic": "sgreplica",
+   "blurb": "Master course notes on spin glasses, fundamental limits of estimation, and statistical-to-computational gaps."
+  },
+  {
+   "id": "maillard-eth-mds",
+   "title": "Some further topics on the Mathematics of Data Science",
+   "authors": "Antoine Maillard",
+   "year": 2024,
+   "url": "https://anmaillard.github.io/assets/pdf/lecture_notes/MDS_Fall_2024.pdf",
+   "topic": "hdprob",
+   "blurb": "ETH course notes on discrepancy theory, computational gaps, the Kac–Rice formula and high-dimensional landscapes."
+  },
+  {
+   "id": "maillard-kac-rice",
+   "title": "The Kac–Rice formula: basic definitions and a first application",
+   "authors": "Antoine Maillard",
+   "year": 2020,
+   "url": "https://anmaillard.github.io/assets/pdf/lecture_notes/kac_rice_2019.pdf",
+   "topic": "hdprob",
+   "blurb": "A short lecture on counting the critical points of random functions with the Kac–Rice formula."
+  },
+  {
+   "id": "barbier-mean-field-bayes",
+   "title": "Mean-field theory of high-dimensional Bayesian inference",
+   "authors": "Jean Barbier",
+   "year": 2024,
+   "url": "https://jeanbarbier.github.io/docs/main.pdf",
+   "topic": "sgreplica",
+   "blurb": "School notes centred on the spiked Wigner model, the replica method and the replica-symmetric formula."
+  },
+  {
+   "id": "barbier-extensive-width",
+   "title": "Statistical physics analysis of a shallow neural network of extensive width in the teacher-student setting",
+   "authors": "Jean Barbier",
+   "year": 2025,
+   "url": "https://jeanbarbier.github.io/docs/two_channel_lecture.pdf",
+   "topic": "sgreplica",
+   "blurb": "Derives from scratch the Bayes-optimal generalization error of a wide two-layer network."
+  },
+  {
+   "id": "barbier-gian-spiked",
+   "title": "Mean-field theory of high-dimensional Bayesian inference, through the lens of spiked matrix estimation (GIAN course)",
+   "authors": "Jean Barbier",
+   "year": 2023,
+   "url": "https://jeanbarbier.github.io/docs/GIAN.pdf",
+   "topic": "rmt",
+   "blurb": "Course notes on random matrices, the BBP transition and Bayesian estimation of spiked matrices."
+  },
+  {
+   "id": "barbier-macris-interpolation",
+   "title": "Interpolation method: old and new",
+   "authors": "Jean Barbier, Nicolas Macris",
+   "year": 2019,
+   "url": "https://jeanbarbier.github.io/docs/interpolation.pdf",
+   "topic": "sgreplica",
+   "blurb": "A short course on interpolation techniques that prove replica formulas rigorously."
+  },
+  {
+   "id": "biroli-crash-course-aging",
+   "title": "A Crash Course on Aging",
+   "authors": "Giulio Biroli",
+   "year": 2005,
+   "url": "https://arxiv.org/abs/cond-mat/0504681",
+   "topic": "sgphys",
+   "blurb": "Lecture notes on aging and slow dynamics in glassy systems."
+  },
+  {
+   "id": "mezard-structured-disorder",
+   "title": "Spin glass theory and its new challenge: structured disorder",
+   "authors": "Marc Mézard",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2309.06947",
+   "topic": "sgphys",
+   "blurb": "A teaching-style overview of spin glass theory, and why structured data needs new theory."
+  },
+  {
+   "id": "braunstein-semerjian-cavity",
+   "title": "The cavity method: from exact solutions to algorithms",
+   "authors": "Alfredo Braunstein, Guilhem Semerjian",
+   "year": 2022,
+   "url": "https://arxiv.org/abs/2209.11499",
+   "topic": "amp",
+   "blurb": "A teaching chapter on the cavity method on sparse graphs and the message-passing algorithms that come from it."
+  },
+  {
+   "id": "altarelli-random-optimization-review",
+   "title": "A review of the Statistical Mechanics approach to Random Optimization Problems",
+   "authors": "Fabrizio Altarelli, Rémi Monasson, Guilhem Semerjian, Francesco Zamponi",
+   "year": 2008,
+   "url": "https://arxiv.org/abs/0802.1829",
+   "topic": "amp",
+   "blurb": "A handbook chapter on random constraint satisfaction problems, their phase transitions and the cavity method."
+  },
+  {
+   "id": "arora-et-al-theory-dl-draft",
+   "title": "Theory of Deep Learning (book draft)",
+   "authors": "Raman Arora, Sanjeev Arora, Joan Bruna, Nadav Cohen, Rong Ge, Suriya Gunasekar, Chi Jin, Jason D. Lee, Tengyu Ma, Behnam Neyshabur, Zhao Song",
+   "year": 2020,
+   "url": "https://www.cs.princeton.edu/courses/archive/fall19/cos597B/lecnotes/bookdraft.pdf",
+   "topic": "learning",
+   "blurb": "A monograph draft from the Princeton COS 597B course on optimization, generalization and expressivity of deep networks."
+  },
+  {
+   "id": "bahri-statmech-deep-learning",
+   "title": "Statistical Mechanics of Deep Learning",
+   "authors": "Yasaman Bahri, Jonathan Kadmon, Jeffrey Pennington, Sam S. Schoenholz, Jascha Sohl-Dickstein, Surya Ganguli",
+   "year": 2020,
+   "url": "https://par.nsf.gov/servlets/purl/10291285",
+   "topic": "sgreplica",
+   "blurb": "A review that connects deep learning to spin glasses, jamming, random matrices and free probability."
+  },
+  {
+   "id": "halverson-pre-strings",
+   "title": "Pre-Strings Lectures on Artificial Intelligence",
+   "authors": "James Halverson",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2607.02905",
+   "topic": "sftml",
+   "blurb": "Six lectures: neural network basics from the field-theory view, field theories built from neural networks, and AI for string theory."
+  },
+  {
+   "id": "montanari-statistical-estimation",
+   "title": "Statistical Estimation: From Denoising to Sparse Regression and Hidden Cliques",
+   "authors": "Andrea Montanari",
+   "year": 2014,
+   "url": "https://arxiv.org/abs/1409.5557",
+   "topic": "amp",
+   "blurb": "Les Houches 2013 lectures on denoising, the LASSO, approximate message passing and the hidden clique problem."
+  },
+  {
+   "id": "dembo-montanari-gibbs-sparse",
+   "title": "Gibbs Measures and Phase Transitions on Sparse Random Graphs",
+   "authors": "Amir Dembo, Andrea Montanari",
+   "year": 2009,
+   "url": "https://arxiv.org/abs/0910.5460",
+   "topic": "amp",
+   "blurb": "Lecture notes on Ising and Potts models and belief propagation on sparse random graphs."
+  },
+  {
+   "id": "montanari-saint-flour",
+   "title": "Statistical Mechanics and Algorithms on Sparse and Random Graphs",
+   "authors": "Andrea Montanari",
+   "year": 2014,
+   "url": "https://web.stanford.edu/~montanar/OTHER/STATMECH/stflour.pdf",
+   "topic": "amp",
+   "blurb": "Saint-Flour lecture notes on the cavity method, belief propagation and random graphs."
+  },
+  {
+   "id": "montanari-stat375",
+   "title": "Lecture Notes for Stat 375: Inference in Graphical Models",
+   "authors": "Andrea Montanari",
+   "year": 2011,
+   "url": "https://web.stanford.edu/~montanar/TEACHING/Stat375/handouts/notes_stat375_1.pdf",
+   "topic": "amp",
+   "blurb": "Course notes on factor graphs, belief propagation and variational inference."
+  },
+  {
+   "id": "montanari-spin-glass-concepts",
+   "title": "Spin Glass Concepts in Computer Science, Statistics, and Learning",
+   "authors": "Andrea Montanari",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2602.23326",
+   "topic": "sgphys",
+   "blurb": "A survey of how spin glass ideas entered computer science, statistics and learning, written for Talagrand's Abel Prize."
+  },
+  {
+   "id": "bordelon-pehlevan-disordered-dynamics",
+   "title": "Disordered Dynamics in High Dimensions: Connections to Random Matrices and Machine Learning",
+   "authors": "Blake Bordelon, Cengiz Pehlevan",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2601.01010",
+   "topic": "sgdmft",
+   "blurb": "A teaching overview of dynamical mean-field theory, from random matrices to random-feature regression and the training of wide networks."
+  },
+  {
+   "id": "bordelon-dmft-tutorial-warwick",
+   "title": "Dynamical Mean Field Theory, Random Matrices and Learning in High Dimensions",
+   "authors": "Blake Bordelon",
+   "year": 2026,
+   "url": "https://warwick.ac.uk/fac/sci/statistics/news/probai-scaling-laws-2026/programme/blake_tutorial.pdf",
+   "topic": "sgdmft",
+   "blurb": "Tutorial notes for the ProbAI workshop on the theory of scaling laws."
+  },
+  {
+   "id": "paquette-rmt-optimization",
+   "title": "Random matrix theory of high-dimensional optimization",
+   "authors": "Elliot Paquette",
+   "year": 2024,
+   "url": "https://elliotpaquette.github.io/notes/RMTandOptimization-20240701.pdf",
+   "topic": "rmt",
+   "blurb": "Summer-school notes on Dyson equations, deformed Marchenko–Pastur laws and SGD on random least squares."
+  },
+  {
+   "id": "paquette-hd-limits-sgd",
+   "title": "High-dimensional limits of stochastic gradient descent",
+   "authors": "Elliot Paquette",
+   "year": 2023,
+   "url": "https://elliotpaquette.github.io/notes/high-d-limits-sgd-july2023.pdf",
+   "topic": "optim",
+   "blurb": "Summer-school notes on the exact high-dimensional dynamics of SGD."
+  },
+  {
+   "id": "hanin-nn-primer",
+   "title": "Neural Networks: a Primer for Mathematicians",
+   "authors": "Boris Hanin",
+   "year": 2026,
+   "url": "https://hanin.princeton.edu/nn-notes.pdf",
+   "topic": "learning",
+   "blurb": "Notes from University of Chicago lectures, from neural network basics to open problems."
+  },
+  {
+   "id": "hanin-orf526",
+   "title": "ORF 526: Probability for Modern Machine Learning",
+   "authors": "Boris Hanin",
+   "year": 2026,
+   "url": "https://hanin.princeton.edu/prob-ml/",
+   "topic": "hdprob",
+   "blurb": "Course page with typed lecture notes, from Gaussians to diffusion models."
+  },
+  {
+   "id": "loureiro-princeton-four-lectures",
+   "title": "Four lectures on Statistical Physics of Learning",
+   "authors": "Bruno Loureiro",
+   "year": 2024,
+   "url": "https://brloureiro.github.io/assets/pdf/NotesPrinceton_BL.pdf",
+   "topic": "sgreplica",
+   "blurb": "Princeton summer-school notes on the replica method, Gaussian universality and random features."
+  },
+  {
+   "id": "loureiro-iasd-math-dl",
+   "title": "Topics on the mathematics of deep learning",
+   "authors": "Bruno Loureiro",
+   "year": 2026,
+   "url": "https://brloureiro.github.io/assets/iasd/lecture_notes.pdf",
+   "topic": "learning",
+   "blurb": "Master course notes on risk minimization, the curse of dimensionality, the NTK, random matrices and ridge regression."
+  },
+  {
+   "id": "loureiro-two-lectures-sgd",
+   "title": "Two lectures on stochastic gradient descent",
+   "authors": "Bruno Loureiro",
+   "year": 2024,
+   "url": "https://brloureiro.github.io/assets/pdf/psl_week_notes_sgd.pdf",
+   "topic": "optim",
+   "blurb": "Notes on the high-dimensional dynamics of one-pass SGD."
+  },
+  {
+   "id": "loureiro-multi-index-cargese",
+   "title": "A (very) biased overview of Gaussian multi-index models",
+   "authors": "Bruno Loureiro",
+   "year": 2025,
+   "url": "https://brloureiro.github.io/assets/pdf/cargese2025.pdf",
+   "topic": "multiindex",
+   "blurb": "Cargèse 2025 notes on learning Gaussian multi-index models."
+  },
+  {
+   "id": "loureiro-statphys-inference",
+   "title": "A statistical physics perspective on statistical inference",
+   "authors": "Bruno Loureiro",
+   "year": 2026,
+   "url": "https://brloureiro.github.io/assets/pdf/informed_school.pdf",
+   "topic": "sgreplica",
+   "blurb": "Short school notes on Bayes-optimal inference, phase transitions and the replica method."
+  },
+  {
+   "id": "misiakiewicz-complexity-tutorial",
+   "title": "A Short Tutorial on the Computational Complexity of Deep Learning (draft)",
+   "authors": "Theodor Misiakiewicz",
+   "year": 2025,
+   "url": "https://misiakie.github.io/publications/DRAFT_5_Lectures_Misiakiewicz.pdf",
+   "topic": "multiindex",
+   "blurb": "An unfinished monograph on what gradient methods on neural networks can learn in polynomial time."
+  },
+  {
+   "id": "misiakiewicz-sds659",
+   "title": "S&DS 659: Mathematics of Deep Learning (Yale course notes)",
+   "authors": "Theodor Misiakiewicz",
+   "year": 2025,
+   "url": "https://misiakie.github.io/SDS659.html",
+   "topic": "learning",
+   "blurb": "Handwritten notes for 11 lectures: implicit bias, benign overfitting, the NTK, mean field, multi-index models, hardness and dynamics."
+  },
+  {
+   "id": "mei-stat260",
+   "title": "STAT260: Mean Field Asymptotics in Statistical Learning (Berkeley course notes)",
+   "authors": "Song Mei",
+   "year": 2021,
+   "url": "https://www.stat.berkeley.edu/~songmei/Teaching/STAT260_Spring2021/schedule.html",
+   "topic": "sgreplica",
+   "blurb": "Lecture notes on the replica method, the SK model, CGMT, double descent, universality and AMP."
+  },
+  {
+   "id": "bruna-nyu-math-dl",
+   "title": "Mathematics of Deep Learning (NYU lecture notes)",
+   "authors": "Joan Bruna",
+   "year": 2019,
+   "url": "https://cims.nyu.edu/~bruna/math_dlspring19.pdf",
+   "topic": "learning",
+   "blurb": "Scanned handwritten notes from Bruna's NYU course."
+  },
+  {
+   "id": "urbani-glassy-systems",
+   "title": "Statistical Physics of glassy systems: tools and applications",
+   "authors": "Pierfrancesco Urbani",
+   "year": 2018,
+   "url": "https://physics.bme.hu/sites/physics.bme.hu/files/users/BMETE15MF53_kov/Lecture_Notes_Urbani.pdf",
+   "topic": "sgphys",
+   "blurb": "IPhT lecture notes on the glass transition, random constraint satisfaction problems, and the spherical perceptron solved with replicas and replica symmetry breaking."
   }
  ],
  "books": [
@@ -725,6 +1053,15 @@
    "url": "https://doi.org/10.1007/978-1-4939-6942-5",
    "topic": "rmt",
    "blurb": "The standard textbook on free probability and its use for the spectra of random matrices."
+  },
+  {
+   "id": "bronstein-geometric-dl",
+   "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+   "authors": "Michael M. Bronstein, Joan Bruna, Taco Cohen, Petar Veličković",
+   "year": 2021,
+   "url": "https://arxiv.org/abs/2104.13478",
+   "topic": "mltext",
+   "blurb": "A free book draft on symmetry and invariance as a unifying principle for neural network architectures."
   }
  ],
  "problems": [
@@ -801,6 +1138,38 @@
    "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
    "topic": "attribution",
    "blurb": "Case studies that apply attribution graphs to planning, multi-step reasoning and refusals in Claude 3.5 Haiku."
+  },
+  {
+   "id": "lm-deep-linear-nets",
+   "title": "Deep linear networks are a surprisingly useful toy model of weight-space dynamics",
+   "authors": "Daniel Rhee, Dhruva Karkada, Jamie Simon",
+   "year": 2026,
+   "url": "https://learningmechanics.pub/deep-linear-nets/",
+   "topic": "dynamics",
+   "blurb": "A tutorial on what deep linear networks teach about the dynamics of training."
+  }
+ ],
+ "follow": [
+  {
+   "id": "bach",
+   "name": "Machine Learning Research Blog",
+   "author": "Francis Bach",
+   "url": "https://francisbach.com/",
+   "feed": "https://francisbach.com/feed/"
+  },
+  {
+   "id": "jsimon",
+   "name": "Jamie Simon's blog",
+   "author": "Jamie Simon",
+   "url": "https://jamiesimon.io/blog/",
+   "feed": "https://jamiesimon.io/feed.xml"
+  },
+  {
+   "id": "learningmechanics",
+   "name": "Learning Mechanics",
+   "author": "Jamie Simon and collaborators",
+   "url": "https://learningmechanics.pub/",
+   "feed": "https://learningmechanics.pub/feed.xml"
   }
  ]
 }

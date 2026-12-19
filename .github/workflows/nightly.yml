@@ -1,4 +1,5 @@
-# Every night: fetch new arXiv papers by the authors in data/authors.json and commit them.
+# Every night: fetch new arXiv papers by the authors in data/authors.json, and the latest
+# posts of the blogs that you follow (data/library.json "follow"), and commit them.
 # Pushing to main makes GitHub Pages publish the site again. Free for public repositories.
 # To run it now: GitHub → Actions → "Nightly arXiv" → Run workflow.
 name: Nightly arXiv
@@ -19,11 +20,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/arxiv_fetch.py
+      - run: python tools/blog_fetch.py
       - name: Commit if anything changed
         run: |
           git config user.name "arXiv bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/arxiv.json
+          git add data/arxiv.json data/blogfeed.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Nightly: arXiv ($(date -u +%Y-%m-%d))"
+          git commit -m "Nightly: arXiv and blogs ($(date -u +%Y-%m-%d))"
           git push

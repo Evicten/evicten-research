@@ -1,0 +1,148 @@
+{
+ "bach": [
+  {
+   "title": "Asymptotic analyses of stochastic gradient descent",
+   "url": "https://francisbach.com/asymptotic-analyses-of-sgd/",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Exploding variance of means of exponentials: least-squares to the rescue",
+   "url": "https://francisbach.com/spectral_log_density_estimation/",
+   "date": "2026-09-25"
+  },
+  {
+   "title": "Closed-form dynamics beyond quadratics",
+   "url": "https://francisbach.com/closed-form-dynamics/",
+   "date": "2026-03-05"
+  },
+  {
+   "title": "Beyond Power Laws: Scaling Laws for Next-Token Prediction",
+   "url": "https://francisbach.com/scaling-laws-text/",
+   "date": "2025-09-27"
+  },
+  {
+   "title": "Revisiting scaling laws via the z-transform",
+   "url": "https://francisbach.com/z-transform/",
+   "date": "2025-07-18"
+  },
+  {
+   "title": "Unraveling spectral properties of kernel matrices – II",
+   "url": "https://francisbach.com/spectrum-kernel-matrices-ii/",
+   "date": "2025-03-24"
+  },
+  {
+   "title": "My book is (at last) out!",
+   "url": "https://francisbach.com/my-book-is-out/",
+   "date": "2024-12-21"
+  },
+  {
+   "title": "Scaling laws of optimization",
+   "url": "https://francisbach.com/scaling-laws-of-optimization/",
+   "date": "2024-10-05"
+  },
+  {
+   "title": "Unraveling spectral properties of kernel matrices – I",
+   "url": "https://francisbach.com/spectrum-kernel-matrices-i/",
+   "date": "2024-01-07"
+  },
+  {
+   "title": "Revisiting the classics: Jensen’s inequality",
+   "url": "https://francisbach.com/jensen-inequality/",
+   "date": "2023-03-13"
+  }
+ ],
+ "jsimon": [
+  {
+   "title": "The most useful random matrix theory fact I know",
+   "url": "https://jamiesimon.io/blog/most-useful-random-matrix-theory-fact/",
+   "date": "2026-11-20"
+  },
+  {
+   "title": "Hermite coefficients as cumulants",
+   "url": "https://jamiesimon.io/blog/hermite-coefficients-as-cumulants/",
+   "date": "2026-11-09"
+  },
+  {
+   "title": "A note on $L^2 \\leftrightarrow L^1$ duality in shallow homogeneous nets",
+   "url": "https://jamiesimon.io/blog/l2-l1-duality-shallow-nets/",
+   "date": "2026-10-07"
+  },
+  {
+   "title": "Technocapitalist AI-Powered Blues",
+   "url": "https://jamiesimon.io/blog/technocapitalist-ai-powered-blues/",
+   "date": "2026-09-28"
+  },
+  {
+   "title": "How to win a beer with high-dimensional statistics",
+   "url": "https://jamiesimon.io/blog/how-to-win-a-beer-with-high-dimensional-statistics/",
+   "date": "2026-09-24"
+  },
+  {
+   "title": "Explainability as a form of system closure",
+   "url": "https://jamiesimon.io/blog/explainability-as-system-closure/",
+   "date": "2026-06-29"
+  },
+  {
+   "title": "Higher derivatives of an inverse function",
+   "url": "https://jamiesimon.io/blog/higher-derivatives-of-an-inverse-function/",
+   "date": "2026-06-16"
+  },
+  {
+   "title": "The polynomial features of random neural networks",
+   "url": "https://jamiesimon.io/blog/polynomial-features-random-networks/",
+   "date": "2026-03-18"
+  },
+  {
+   "title": "Goo",
+   "url": "https://jamiesimon.io/blog/goo/",
+   "date": "2026-02-06"
+  },
+  {
+   "title": "Predicting kernel spectra powerlaw exponents from raw data statistics",
+   "url": "https://jamiesimon.io/blog/kernel-spectral-decay-powerlaw/",
+   "date": "2026-01-29"
+  }
+ ],
+ "learningmechanics": [
+  {
+   "title": "A tutorial on multi-index models: how neural networks learn features",
+   "url": "https://learningmechanics.pub/multi-index-feature-learning",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "What is a feature?",
+   "url": "https://learningmechanics.pub/what-is-a-feature",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Deep linear networks are a surprisingly useful toy model of weight-space dynamics",
+   "url": "https://learningmechanics.pub/deep-linear-nets",
+   "date": "2026-04-23"
+  },
+  {
+   "title": "On neural scaling and the quanta hypothesis",
+   "url": "https://learningmechanics.pub/quanta",
+   "date": "2026-04-23"
+  },
+  {
+   "title": "Science plays the long game",
+   "url": "https://learningmechanics.pub/perspectives/science-is-a-long-game",
+   "date": "2026-04-19"
+  },
+  {
+   "title": "The scientific method in two steps",
+   "url": "https://learningmechanics.pub/perspectives/scientific-method",
+   "date": "2026-04-19"
+  },
+  {
+   "title": "Towards an atlas of deep learning",
+   "url": "https://learningmechanics.pub/perspectives/science-as-mapmaking",
+   "date": "2026-04-15"
+  },
+  {
+   "title": "About",
+   "url": "https://learningmechanics.pub/about",
+   "date": "2026-03-27"
+  }
+ ]
+}

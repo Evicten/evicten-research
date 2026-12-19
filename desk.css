@@ -168,11 +168,18 @@ a.item-title:hover { color: var(--accent); }
 .lib-removed { margin-top: 36px; padding-top: 12px; border-top: 1px solid var(--border); }
 .lib-hidden .item-title { color: var(--text-2); }
 /* Lecture notes: a collapsible parent topic with its subtopics inside */
-.lib-parent { margin-top: 30px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
-.lib-parent > summary { display: flex; align-items: baseline; gap: 10px; cursor: pointer; list-style: none; }
-.lib-parent > summary::-webkit-details-marker { display: none; }
-.lib-parent > summary::before { content: '▸'; color: var(--text-2); font-size: 18px; transition: transform .15s; }
-.lib-parent[open] > summary::before { transform: rotate(90deg); }
-.lib-parent > summary h2 { font-family: var(--serif); font-weight: 500; font-size: 22px; margin: 0; }
-.lib-parent .lib-topic { margin-left: 22px; margin-top: 18px; }
-.lib-parent .lib-topic h2 { font-size: 18px; }
+.lib-fold { margin-top: 4px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.lib-fold > summary { display: flex; align-items: baseline; gap: 10px; cursor: pointer; list-style: none; }
+.lib-fold > summary::-webkit-details-marker { display: none; }
+.lib-fold > summary::before { content: '▸'; color: var(--text-2); font-size: 18px; transition: transform .15s; }
+.lib-fold[open] > summary::before { transform: rotate(90deg); }
+.lib-fold > summary h2 { font-family: var(--serif); font-weight: 500; font-size: 22px; margin: 0; }
+.lib-fold .lib-topic { margin-left: 22px; margin-top: 18px; }
+.lib-fold .lib-topic h2 { font-size: 18px; }
+.lib-fold > summary { padding: 6px 0; }
+.lib-fold > summary h2 { font-size: 21px; }
+.seg-sm { margin: -6px 0 14px; padding: 2px; }
+.seg-sm a { padding: 5px 13px; font-size: 13px; }
+.follow-list a { color: var(--text-2); }
+.follow-list a:hover { color: var(--accent); }
+.new-badge { color: var(--accent); font-weight: 600; }

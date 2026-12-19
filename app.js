@@ -42,11 +42,11 @@ const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return 
 const shortAuthors = (list, n = 3) => { const a = Array.isArray(list) ? list : String(list || '').split(/,\s*/).filter(Boolean); return a.length > n ? `${a.slice(0, n).join(', ')} et al.` : a.join(', '); };
 
 /* ---------------- data ---------------- */
-let LIB = { topics: [], notes: [], books: [] }, VT = { topics: [], series: [], videos: [] }, ARX = { papers: [] }, AUTH = { groups: [], authors: [] }, SEED = { projects: [] };
+let BLOGFEED = {}, LIB = { topics: [], notes: [], books: [] }, VT = { topics: [], series: [], videos: [] }, ARX = { papers: [] }, AUTH = { groups: [], authors: [] }, SEED = { projects: [] };
 let VT_ALL = VT, VALL = new Map(), VMAP = new Map(), SERIES = new Map(), TOPICS = new Map(), AMAP = new Map(), LMAP = new Map();
 async function loadData() {
   const get = async (f, fb) => { try { const r = await fetch(`data/${f}`, { cache: 'no-cache' }); return r.ok ? await r.json() : fb; } catch (e) { return fb; } };
-  [LIB, VT, ARX, AUTH, SEED] = await Promise.all([get('library.json', LIB), get('vitube.json', VT), get('arxiv.json', ARX), get('authors.json', AUTH), get('projects.json', SEED)]);
+  [LIB, VT, ARX, AUTH, SEED, BLOGFEED] = await Promise.all([get('library.json', LIB), get('vitube.json', VT), get('arxiv.json', ARX), get('authors.json', AUTH), get('projects.json', SEED), get('blogfeed.json', {})]);
   VT_ALL = VT; VALL = new Map(VT_ALL.videos.map(v => [v.id, v]));
   applyRemoved();
   TOPICS = new Map([...LIB.topics, ...VT.topics].map(t => [t.id, t]));
@@ -284,22 +284,39 @@ const LIB_TABS = [['', 'notes', 'Lecture notes', 'notes'], ['books', 'book', 'Te
 // topic ids from before the topics were split, so that entries you added earlier still land somewhere sensible
 const OLD_TOPIC = { statphys: 'smlearn', highdim: 'hdprob', dltheory: 'dloverview', scaling: 'scaling', unsup: 'diffusion', interp: 'mi-intro', mlfound: 'mltext', physics: 'statmech' };
 let showHidden = false;
-const openParents = new Set(); // parent topics (e.g. Mechanistic Interpretability) that are expanded on this visit
-// The topic sections of a Lecture notes tab. A topic with a "parent" goes inside a collapsible section for that parent.
-function libSections(groups, row) {
-  const sec = ([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`;
+const openTopics = new Set(); // topic sections that are open on this visit, as "kind:topic id"; all start closed
+// The topic sections of a Lecture notes tab. Each topic opens and closes; ★ Starred is always open.
+// A topic with a "parent" goes inside the parent's section, e.g. Mechanistic Interpretability > Sparse autoencoders.
+function libSections(groups, row, kind) {
+  const plain = ([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`;
+  const fold = (id, name, inner) => { const k = kind + ':' + id;
+    return `<details class="lib-fold" data-fold="${esc(k)}" ${openTopics.has(k) ? 'open' : ''}><summary><h2>${esc(name)}</h2></summary>${inner}</details>`; };
   const out = [], done = new Set();
   for (const g of groups) {
-    const p = g[0].parent; if (!p) { out.push(sec(g)); continue; }
+    const t = g[0], p = t.parent;
+    if (t.id === 'starred') { out.push(plain(g)); continue; }
+    if (!p) { out.push(fold(t.id, t.name, g[1].map(row).join(''))); continue; }
     if (done.has(p)) continue; done.add(p);
-    const kids = groups.filter(x => x[0].parent === p), n = kids.reduce((a, x) => a + x[1].length, 0);
-    const pt = LIB.topics.find(t => t.id === p) || { id: p, name: p };
-    out.push(`<details class="lib-parent" data-parent="${esc(p)}" ${openParents.has(p) ? 'open' : ''}><summary><h2>${esc(pt.name)}</h2><span class="quiet">${n}</span></summary>${kids.map(sec).join('')}</details>`);
+    const pt = LIB.topics.find(x => x.id === p) || { id: p, name: p };
+    out.push(fold(p, pt.name, groups.filter(x => x[0].parent === p).map(plain).join('')));
   }
   return out.join('');
 }
-document.addEventListener('toggle', e => { const d = e.target; if (d.classList?.contains('lib-parent')) { if (d.open) openParents.add(d.dataset.parent); else openParents.delete(d.dataset.parent); } }, true);
-function pageNotes(which = '') {
+document.addEventListener('toggle', e => { const d = e.target; if (d.classList?.contains('lib-fold')) { if (d.open) openTopics.add(d.dataset.fold); else openTopics.delete(d.dataset.fold); } }, true);
+// "Blogs I follow": the latest posts of the blogs in LIB.follow, from data/blogfeed.json (refreshed every night)
+function followedBlogs() {
+  const blogs = LIB.follow || [], posts = [];
+  for (const b of blogs) for (const p of (BLOGFEED[b.id] || [])) posts.push({ ...p, blog: b });
+  posts.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const recent = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
+  const day = d => d ? new Date(d + 'T12:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+  return `<p class="quiet follow-list">${blogs.map(b => `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a>`).join(' · ')}</p>
+    ${posts.length ? posts.map(p => `<div class="lib-row"><div class="lib-main">
+      <a class="item-title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+      <div class="item-meta">${esc(p.blog.name)} · ${day(p.date)}${p.date >= recent ? ' · <span class="new-badge">new</span>' : ''}</div></div></div>`).join('')
+      : '<div class="empty"><h3>No posts yet</h3></div>'}`;
+}
+function pageNotes(which = '', sub = '') {
   const tab = LIB_TABS.find(t => t[0] === which) || LIB_TABS[0], kind = tab[1];
   setTitle(tab[2]);
   const ofKind = [...LMAP.values()].filter(e => (e.kind || 'notes') === kind).map(e => ({ ...e, topic: TOPICS.has(e.topic) ? e.topic : (OLD_TOPIC[e.topic] || e.topic) }));
@@ -329,7 +346,8 @@ function pageNotes(which = '') {
     <div class="page-head"><div><h1>Lecture notes</h1></div>
       <div class="watch-actions"><button class="pill-btn" data-open="add-lib" data-arg="${kind}">+ Add ${tab[3]}</button></div></div>
     <div class="seg">${LIB_TABS.map(t => `<a class="${t === tab ? 'on' : ''}" href="#/notes${t[0] ? '/' + t[0] : ''}">${t[2]}</a>`).join('')}</div>
-    ${groups.length ? libSections(groups, row)
+    ${kind === 'blog' ? `<div class="seg seg-sm"><a class="${sub ? '' : 'on'}" href="#/notes/blogs">Saved posts</a><a class="${sub === 'follow' ? 'on' : ''}" href="#/notes/blogs/follow">Blogs I follow</a></div>` : ''}
+    ${kind === 'blog' && sub === 'follow' ? followedBlogs() : groups.length ? libSections(groups, row, kind)
       : `<div class="empty"><h3>Nothing here yet</h3><p>Add ${tab[3]} with <b>+ Add</b>, or ask Claude to fill this list.</p></div>`}
     ${hidden.length ? `<div class="lib-removed"><button class="link-btn" data-showhidden>${showHidden ? 'Hide' : 'Show'} ${hidden.length} removed</button>
       ${showHidden ? hidden.map(hiddenRow).join('') : ''}</div>` : ''}
@@ -791,7 +809,7 @@ function render(keepScroll) {
   switch (parts[0]) {
     case undefined: pageDesk(); break;
     case 'projects': parts[1] ? pageProject(parts[1]) : pageProjects(); break;
-    case 'notes': pageNotes(parts[1]); break;
+    case 'notes': pageNotes(parts[1], parts[2]); break;
     case 'arxiv': parts[1] === 'authors' ? pageAuthors() : pageArxiv(); break;
     case 'seminars': case 'vitube': parts[1] === 'series' ? pageSeries(parts[2]) : pageVitube(parts[1] || ''); break;
     case 'watch': pageWatch(parts[1], params); break;
