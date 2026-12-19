@@ -85,6 +85,14 @@
    "name": "Transformer circuits & superposition"
   },
   {
+   "id": "saes",
+   "name": "Sparse autoencoders & dictionary learning"
+  },
+  {
+   "id": "attribution",
+   "name": "Attribution graphs & circuit tracing"
+  },
+  {
    "id": "xai",
    "name": "Interpretable machine learning"
   },
@@ -241,7 +249,7 @@
    "title": "Lecture Notes on Infinite-Width Limits of Neural Networks",
    "authors": "Cengiz Pehlevan, Blake Bordelon",
    "year": 2023,
-   "url": "https://pehlevan.seas.harvard.edu/sites/projects.iq.harvard.edu/files/pehlevan/files/princeton_lecture_notes.pdf",
+   "url": "https://pehlevan.seas.harvard.edu/file_url/276",
    "topic": "infwidth",
    "blurb": "Princeton summer school notes deriving NTK and feature-learning (mean-field) limits with dynamical mean field theory."
   },
@@ -523,6 +531,15 @@
    "url": "https://arxiv.org/abs/1405.4980",
    "topic": "optim",
    "blurb": "A short monograph on the complexity of first-order methods, including stochastic and mirror descent."
+  },
+  {
+   "id": "damian-18s995",
+   "title": "18.S995: Topics in Deep Learning Theory (MIT course notes)",
+   "authors": "Alex Damian",
+   "year": 2026,
+   "url": "https://alex-damian.github.io/18-s995/",
+   "topic": "dloverview",
+   "blurb": "Course page with lecture notes for each class: scaling limits (random features, NTK, mean field, muP), feature learning and multi-index models, and SGD dynamics and the edge of stability."
   }
  ],
  "books": [
@@ -862,5 +879,42 @@
    "blurb": "A field-wide survey of open methodological and conceptual problems in mechanistic interpretability."
   }
  ],
- "blogs": []
+ "blogs": [
+  {
+   "id": "bricken-towards-monosemanticity",
+   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+   "authors": "Trenton Bricken, Adly Templeton, Joshua Batson, et al.",
+   "year": 2023,
+   "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+   "topic": "saes",
+   "blurb": "Uses sparse autoencoders to extract interpretable features from a one-layer transformer."
+  },
+  {
+   "id": "templeton-scaling-monosemanticity",
+   "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+   "authors": "Adly Templeton, Tom Conerly, et al.",
+   "year": 2024,
+   "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+   "topic": "saes",
+   "blurb": "Scales sparse autoencoders to a production language model and uses the features to steer behavior."
+  },
+  {
+   "id": "ameisen-circuit-tracing",
+   "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+   "authors": "Emmanuel Ameisen, Jack Lindsey, Adam Pearce, et al.",
+   "year": 2025,
+   "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+   "topic": "attribution",
+   "blurb": "Introduces attribution graphs built from transcoders to trace how a model computes a given output."
+  },
+  {
+   "id": "lindsey-biology-llm",
+   "title": "On the Biology of a Large Language Model",
+   "authors": "Jack Lindsey, Wes Gurnee, Emmanuel Ameisen, et al.",
+   "year": 2025,
+   "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+   "topic": "attribution",
+   "blurb": "Case studies that apply attribution graphs to planning, multi-step reasoning and refusals in Claude 3.5 Haiku."
+  }
+ ]
 }
