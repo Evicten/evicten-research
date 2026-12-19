@@ -7,8 +7,8 @@
 // Keys that are saved to the cloud, and how deep each map goes.
 // For a map, each entry is saved as its own field, so two devices that change
 // different entries at the same time don't overwrite each other.
-const KEYS = ['projects', 'progress', 'watched', 'later', 'userLib', 'arxivLast', 'arxivMuted', 'seeded', 'starred', 'removed', 'autoplay'];
-const DEPTH = { projects: 1, progress: 1, watched: 1, arxivMuted: 1, seeded: 1, starred: 1, removed: 1 };
+const KEYS = ['projects', 'progress', 'watched', 'later', 'userLib', 'arxivLast', 'arxivMuted', 'seeded', 'starred', 'removed', 'libHidden', 'autoplay'];
+const DEPTH = { projects: 1, progress: 1, watched: 1, arxivMuted: 1, seeded: 1, starred: 1, removed: 1, libHidden: 1 };
 
 const clone = x => x === undefined ? undefined : JSON.parse(JSON.stringify(x));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);

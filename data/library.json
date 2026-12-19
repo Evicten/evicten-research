@@ -1,36 +1,112 @@
 {
  "topics": [
   {
-   "id": "statphys",
-   "name": "Statistical physics of learning"
+   "id": "replica",
+   "name": "Replica method & spin glasses"
   },
   {
-   "id": "highdim",
-   "name": "High-dimensional probability & random matrices"
+   "id": "smlearn",
+   "name": "Statistical mechanics of learning"
   },
   {
-   "id": "dltheory",
-   "name": "Deep learning theory"
+   "id": "inference",
+   "name": "Bayesian inference & phase transitions"
+  },
+  {
+   "id": "amp",
+   "name": "Message passing & mean-field inference"
+  },
+  {
+   "id": "dmft",
+   "name": "Dynamical mean-field theory"
+  },
+  {
+   "id": "hdprob",
+   "name": "Concentration & high-dimensional probability"
+  },
+  {
+   "id": "hdstats",
+   "name": "High-dimensional statistics"
+  },
+  {
+   "id": "rmt",
+   "name": "Random matrix theory & free probability"
+  },
+  {
+   "id": "infwidth",
+   "name": "Infinite-width limits: NNGP & NTK"
+  },
+  {
+   "id": "meanfield",
+   "name": "Mean-field limits of two-layer networks"
+  },
+  {
+   "id": "linear",
+   "name": "Linearized networks, kernels & random features"
+  },
+  {
+   "id": "feature",
+   "name": "Feature learning & multi-index models"
+  },
+  {
+   "id": "dloverview",
+   "name": "Deep learning theory: overviews"
   },
   {
    "id": "scaling",
-   "name": "Scaling laws & kernels"
+   "name": "Scaling laws"
   },
   {
-   "id": "unsup",
-   "name": "Unsupervised & generative models"
+   "id": "slt",
+   "name": "Statistical learning theory"
   },
   {
-   "id": "interp",
-   "name": "Interpretability & alignment"
+   "id": "optim",
+   "name": "Optimization for machine learning"
   },
   {
-   "id": "mlfound",
-   "name": "Machine learning foundations"
+   "id": "diffusion",
+   "name": "Diffusion & flow matching"
   },
   {
-   "id": "physics",
-   "name": "Physics background"
+   "id": "vae",
+   "name": "Variational autoencoders & latent-variable models"
+  },
+  {
+   "id": "ssl",
+   "name": "Representation & self-supervised learning"
+  },
+  {
+   "id": "mi-intro",
+   "name": "Mechanistic interpretability: introductions"
+  },
+  {
+   "id": "circuits",
+   "name": "Transformer circuits & superposition"
+  },
+  {
+   "id": "xai",
+   "name": "Interpretable machine learning"
+  },
+  {
+   "id": "infotheory",
+   "name": "Information theory"
+  },
+  {
+   "id": "mltext",
+   "name": "General machine learning & deep learning"
+  },
+  {
+   "id": "statmech",
+   "name": "Statistical mechanics"
+  },
+  {
+   "id": "rg",
+   "name": "Field theory & the renormalization group"
+  },
+  {
+   "id": "mlphys",
+   "name": "Machine learning for physicists"
   }
  ],
  "notes": [
@@ -40,9 +116,8 @@
    "authors": "Tommaso Castellani, Andrea Cavagna",
    "year": 2005,
    "url": "https://arxiv.org/abs/cond-mat/0505032",
-   "topic": "statphys",
-   "blurb": "A gentle, step-by-step introduction to the replica method and replica symmetry breaking.",
-   "free": true
+   "topic": "replica",
+   "blurb": "A gentle, step-by-step introduction to the replica method and replica symmetry breaking."
   },
   {
    "id": "montanari-sen-spin-glass-tutorial",
@@ -50,9 +125,8 @@
    "authors": "Andrea Montanari, Subhabrata Sen",
    "year": 2022,
    "url": "https://arxiv.org/abs/2204.02909",
-   "topic": "statphys",
-   "blurb": "Explains replica and cavity calculations in language aimed at mathematicians and statisticians.",
-   "free": true
+   "topic": "replica",
+   "blurb": "Explains replica and cavity calculations in language aimed at mathematicians and statisticians."
   },
   {
    "id": "advani-lahiri-ganguli-statmech",
@@ -60,9 +134,8 @@
    "authors": "Madhu Advani, Subhaneil Lahiri, Surya Ganguli",
    "year": 2013,
    "url": "https://arxiv.org/abs/1301.7115",
-   "topic": "statphys",
-   "blurb": "A review of replica, cavity and random matrix methods applied to neural networks and high-dimensional data.",
-   "free": true
+   "topic": "smlearn",
+   "blurb": "A review of replica, cavity and random matrix methods applied to neural networks and high-dimensional data."
   },
   {
    "id": "zdeborova-krzakala-statphys-inference",
@@ -70,9 +143,8 @@
    "authors": "Lenka Zdeborová, Florent Krzakala",
    "year": 2016,
    "url": "https://arxiv.org/abs/1511.02476",
-   "topic": "statphys",
-   "blurb": "The standard review of Bayes-optimal inference, phase transitions and message passing in the teacher-student setting.",
-   "free": true
+   "topic": "inference",
+   "blurb": "The standard review of Bayes-optimal inference, phase transitions and message passing in the teacher-student setting."
   },
   {
    "id": "krzakala-zdeborova-epfl-notes",
@@ -80,9 +152,8 @@
    "authors": "Florent Krzakala, Lenka Zdeborová",
    "year": 2024,
    "url": "https://sphinxteam.github.io/EPFLDoctoralLecture2021/Notes.pdf",
-   "topic": "statphys",
-   "blurb": "EPFL course notes on replica, cavity and message-passing techniques, ending with two-layer networks and SGD.",
-   "free": true
+   "topic": "inference",
+   "blurb": "EPFL course notes on replica, cavity and message-passing techniques, ending with two-layer networks and SGD."
   },
   {
    "id": "feng-amp-tutorial",
@@ -90,9 +161,8 @@
    "authors": "Oliver Y. Feng, Ramji Venkataramanan, Cynthia Rush, Richard J. Samworth",
    "year": 2021,
    "url": "https://arxiv.org/abs/2105.02180",
-   "topic": "statphys",
-   "blurb": "A rigorous, self-contained tutorial on AMP algorithms and their state evolution.",
-   "free": true
+   "topic": "amp",
+   "blurb": "A rigorous, self-contained tutorial on AMP algorithms and their state evolution."
   },
   {
    "id": "gabrie-mean-field-inference",
@@ -100,19 +170,8 @@
    "authors": "Marylou Gabrié",
    "year": 2019,
    "url": "https://arxiv.org/abs/1911.00890",
-   "topic": "statphys",
-   "blurb": "A review of mean-field methods (naive mean field, TAP, AMP, replicas) for studying neural networks.",
-   "free": true
-  },
-  {
-   "id": "bahri-statmech-deep-learning",
-   "title": "Statistical Mechanics of Deep Learning",
-   "authors": "Yasaman Bahri, Jonathan Kadmon, Jeffrey Pennington, Sam S. Schoenholz, Jascha Sohl-Dickstein, Surya Ganguli",
-   "year": 2020,
-   "url": "https://doi.org/10.1146/annurev-conmatphys-031119-050745",
-   "topic": "statphys",
-   "blurb": "An Annual Review survey of how statistical mechanics ideas explain expressivity, trainability and generalization in deep networks.",
-   "free": false
+   "topic": "amp",
+   "blurb": "A review of mean-field methods (naive mean field, TAP, AMP, replicas) for studying neural networks."
   },
   {
    "id": "gabrie-ganguli-perceptron-deep-nets",
@@ -120,9 +179,8 @@
    "authors": "Marylou Gabrié, Surya Ganguli, Carlo Lucibello, Riccardo Zecchina",
    "year": 2023,
    "url": "https://arxiv.org/abs/2304.06636",
-   "topic": "statphys",
-   "blurb": "A historical and technical review running from Gardner's perceptron capacity to the statistical physics of deep networks.",
-   "free": true
+   "topic": "smlearn",
+   "blurb": "A historical and technical review running from Gardner's perceptron capacity to the statistical physics of deep networks."
   },
   {
    "id": "solla-les-houches-2022",
@@ -130,9 +188,8 @@
    "authors": "Erin Grant, Sandra Nestler, Berfin Şimşek, Sara Solla",
    "year": 2023,
    "url": "https://arxiv.org/abs/2309.17006",
-   "topic": "statphys",
-   "blurb": "Lecture notes from Sara Solla's course at the Les Houches 2022 school on statistical physics and machine learning.",
-   "free": true
+   "topic": "inference",
+   "blurb": "Lecture notes from Sara Solla's course at the Les Houches 2022 school on statistical physics and machine learning."
   },
   {
    "id": "van-handel-probability-high-dimension",
@@ -140,9 +197,8 @@
    "authors": "Ramon van Handel",
    "year": 2016,
    "url": "https://web.math.princeton.edu/~rvan/APC550.pdf",
-   "topic": "highdim",
-   "blurb": "Princeton course notes on concentration of measure, suprema of random processes and related tools.",
-   "free": true
+   "topic": "hdprob",
+   "blurb": "Princeton course notes on concentration of measure, suprema of random processes and related tools."
   },
   {
    "id": "rigollet-hutter-high-dim-stats",
@@ -150,9 +206,8 @@
    "authors": "Philippe Rigollet, Jan-Christian Hütter",
    "year": 2023,
    "url": "https://arxiv.org/abs/2310.19244",
-   "topic": "highdim",
-   "blurb": "MIT lecture notes on sub-Gaussian tools, sparse linear regression, matrix estimation and minimax lower bounds.",
-   "free": true
+   "topic": "hdstats",
+   "blurb": "MIT lecture notes on sub-Gaussian tools, sparse linear regression, matrix estimation and minimax lower bounds."
   },
   {
    "id": "telgarsky-dl-theory-notes",
@@ -160,9 +215,8 @@
    "authors": "Matus Telgarsky",
    "year": 2021,
    "url": "https://mjt.cs.illinois.edu/dlt/",
-   "topic": "dltheory",
-   "blurb": "Course notes on approximation, optimization and generalization for neural networks, including the NTK.",
-   "free": true
+   "topic": "dloverview",
+   "blurb": "Course notes on approximation, optimization and generalization for neural networks, including the NTK."
   },
   {
    "id": "bartlett-montanari-rakhlin-statistical-viewpoint",
@@ -170,9 +224,8 @@
    "authors": "Peter L. Bartlett, Andrea Montanari, Alexander Rakhlin",
    "year": 2021,
    "url": "https://arxiv.org/abs/2103.09177",
-   "topic": "dltheory",
-   "blurb": "An Acta Numerica survey on benign overfitting, implicit regularization and the linear (NTK) regime.",
-   "free": true
+   "topic": "dloverview",
+   "blurb": "An Acta Numerica survey on benign overfitting, implicit regularization and the linear (NTK) regime."
   },
   {
    "id": "bach-chizat-infinitely-wide",
@@ -180,9 +233,8 @@
    "authors": "Francis Bach, Lenaïc Chizat",
    "year": 2021,
    "url": "https://arxiv.org/abs/2110.08084",
-   "topic": "dltheory",
-   "blurb": "A short survey of the mean-field limit of two-layer networks and how it differs from the kernel limit.",
-   "free": true
+   "topic": "meanfield",
+   "blurb": "A short survey of the mean-field limit of two-layer networks and how it differs from the kernel limit."
   },
   {
    "id": "pehlevan-bordelon-infinite-width-notes",
@@ -190,9 +242,8 @@
    "authors": "Cengiz Pehlevan, Blake Bordelon",
    "year": 2023,
    "url": "https://pehlevan.seas.harvard.edu/sites/projects.iq.harvard.edu/files/pehlevan/files/princeton_lecture_notes.pdf",
-   "topic": "dltheory",
-   "blurb": "Princeton summer school notes deriving NTK and feature-learning (mean-field) limits with dynamical mean field theory.",
-   "free": true
+   "topic": "infwidth",
+   "blurb": "Princeton summer school notes deriving NTK and feature-learning (mean-field) limits with dynamical mean field theory."
   },
   {
    "id": "bahri-hanin-les-houches-infinite-width",
@@ -200,9 +251,8 @@
    "authors": "Yasaman Bahri, Boris Hanin, et al.",
    "year": 2023,
    "url": "https://arxiv.org/abs/2309.01592",
-   "topic": "dltheory",
-   "blurb": "Les Houches 2022 notes on Gaussian process and NTK limits and on finite-width corrections.",
-   "free": true
+   "topic": "infwidth",
+   "blurb": "Les Houches 2022 notes on Gaussian process and NTK limits and on finite-width corrections."
   },
   {
    "id": "cui-narrow-networks",
@@ -210,9 +260,8 @@
    "authors": "Hugo Cui",
    "year": 2024,
    "url": "https://arxiv.org/abs/2409.13904",
-   "topic": "dltheory",
-   "blurb": "A unified replica-based treatment of learning with networks that have few hidden units in high dimension.",
-   "free": true
+   "topic": "feature",
+   "blurb": "A unified replica-based treatment of learning with networks that have few hidden units in high dimension."
   },
   {
    "id": "bruna-hsu-multi-index-survey",
@@ -220,9 +269,8 @@
    "authors": "Joan Bruna, Daniel Hsu",
    "year": 2025,
    "url": "https://arxiv.org/abs/2504.05426",
-   "topic": "dltheory",
-   "blurb": "A survey of how efficiently different algorithms, including SGD on networks, learn single- and multi-index models.",
-   "free": true
+   "topic": "feature",
+   "blurb": "A survey of how efficiently different algorithms, including SGD on networks, learn single- and multi-index models."
   },
   {
    "id": "misiakiewicz-montanari-six-lectures",
@@ -230,9 +278,8 @@
    "authors": "Theodor Misiakiewicz, Andrea Montanari",
    "year": 2023,
    "url": "https://arxiv.org/abs/2308.13431",
-   "topic": "scaling",
-   "blurb": "Lecture notes on the exact asymptotics of kernel ridge regression, random features and the NTK in high dimension.",
-   "free": true
+   "topic": "linear",
+   "blurb": "Lecture notes on the exact asymptotics of kernel ridge regression, random features and the NTK in high dimension."
   },
   {
    "id": "cagnetta-kernels-data-physics",
@@ -240,9 +287,8 @@
    "authors": "Francesco Cagnetta, Deborah Oliveira, Mahalakshmi Sabanayagam, Nikolaos Tsilivis, Julia Kempe",
    "year": 2023,
    "url": "https://arxiv.org/abs/2307.02693",
-   "topic": "scaling",
-   "blurb": "Notes from Julia Kempe's Les Houches 2022 lectures on kernel methods, learning curves and data structure.",
-   "free": true
+   "topic": "linear",
+   "blurb": "Notes from Julia Kempe's Les Houches 2022 lectures on kernel methods, learning curves and data structure."
   },
   {
    "id": "atanasov-scaling-renormalization",
@@ -251,48 +297,7 @@
    "year": 2024,
    "url": "https://arxiv.org/abs/2405.00592",
    "topic": "scaling",
-   "blurb": "A pedagogical derivation of learning curves and scaling laws for ridge and random-feature regression using random matrix theory.",
-   "free": true
-  },
-  {
-   "id": "kaplan-scaling-laws",
-   "title": "Scaling Laws for Neural Language Models",
-   "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, et al.",
-   "year": 2020,
-   "url": "https://arxiv.org/abs/2001.08361",
-   "topic": "scaling",
-   "blurb": "The paper that measured power-law scaling of language model loss with parameters, data and compute.",
-   "free": true
-  },
-  {
-   "id": "hoffmann-chinchilla",
-   "title": "Training Compute-Optimal Large Language Models",
-   "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, et al.",
-   "year": 2022,
-   "url": "https://arxiv.org/abs/2203.15556",
-   "topic": "scaling",
-   "blurb": "The Chinchilla paper, which revised how to split a compute budget between model size and data.",
-   "free": true
-  },
-  {
-   "id": "bahri-explaining-scaling-laws",
-   "title": "Explaining Neural Scaling Laws",
-   "authors": "Yasaman Bahri, Ethan Dyer, Jared Kaplan, Jaehoon Lee, Utkarsh Sharma",
-   "year": 2021,
-   "url": "https://arxiv.org/abs/2102.06701",
-   "topic": "scaling",
-   "blurb": "Proposes variance-limited and resolution-limited regimes as a theory for where scaling exponents come from.",
-   "free": true
-  },
-  {
-   "id": "maloney-roberts-sully-solvable-scaling",
-   "title": "A Solvable Model of Neural Scaling Laws",
-   "authors": "Alexander Maloney, Daniel A. Roberts, James Sully",
-   "year": 2022,
-   "url": "https://arxiv.org/abs/2210.16859",
-   "topic": "scaling",
-   "blurb": "A long, detailed analysis of a random-feature model that reproduces neural scaling laws.",
-   "free": true
+   "blurb": "A pedagogical derivation of learning curves and scaling laws for ridge and random-feature regression using random matrix theory."
   },
   {
    "id": "bengio-representation-learning-review",
@@ -300,9 +305,8 @@
    "authors": "Yoshua Bengio, Aaron Courville, Pascal Vincent",
    "year": 2013,
    "url": "https://arxiv.org/abs/1206.5538",
-   "topic": "unsup",
-   "blurb": "A classic review of unsupervised feature learning, autoencoders and manifold ideas.",
-   "free": true
+   "topic": "ssl",
+   "blurb": "A classic review of unsupervised feature learning, autoencoders and manifold ideas."
   },
   {
    "id": "kingma-welling-vae-intro",
@@ -310,9 +314,8 @@
    "authors": "Diederik P. Kingma, Max Welling",
    "year": 2019,
    "url": "https://arxiv.org/abs/1906.02691",
-   "topic": "unsup",
-   "blurb": "A tutorial on VAEs by the authors who introduced them.",
-   "free": true
+   "topic": "vae",
+   "blurb": "A tutorial on VAEs by the authors who introduced them."
   },
   {
    "id": "balestriero-ssl-cookbook",
@@ -320,9 +323,8 @@
    "authors": "Randall Balestriero, Mark Ibrahim, Vlad Sobal, et al.",
    "year": 2023,
    "url": "https://arxiv.org/abs/2304.12210",
-   "topic": "unsup",
-   "blurb": "A practical overview of self-supervised learning methods and the tricks that make them work.",
-   "free": true
+   "topic": "ssl",
+   "blurb": "A practical overview of self-supervised learning methods and the tricks that make them work."
   },
   {
    "id": "song-score-blog",
@@ -330,9 +332,8 @@
    "authors": "Yang Song",
    "year": 2021,
    "url": "https://yang-song.net/blog/2021/score/",
-   "topic": "unsup",
-   "blurb": "A long blog tutorial on score matching, Langevin sampling and score-based diffusion with SDEs.",
-   "free": true
+   "topic": "diffusion",
+   "blurb": "A long blog tutorial on score matching, Langevin sampling and score-based diffusion with SDEs."
   },
   {
    "id": "luo-understanding-diffusion",
@@ -340,9 +341,8 @@
    "authors": "Calvin Luo",
    "year": 2022,
    "url": "https://arxiv.org/abs/2208.11970",
-   "topic": "unsup",
-   "blurb": "Derives diffusion models from VAEs and connects the variational and score-based views.",
-   "free": true
+   "topic": "diffusion",
+   "blurb": "Derives diffusion models from VAEs and connects the variational and score-based views."
   },
   {
    "id": "holderrieth-erives-flow-diffusion",
@@ -350,9 +350,8 @@
    "authors": "Peter Holderrieth, Ezra Erives",
    "year": 2025,
    "url": "https://arxiv.org/abs/2506.02070",
-   "topic": "unsup",
-   "blurb": "MIT course notes that build flow matching and diffusion models from ODEs and SDEs.",
-   "free": true
+   "topic": "diffusion",
+   "blurb": "MIT course notes that build flow matching and diffusion models from ODEs and SDEs."
   },
   {
    "id": "lipman-flow-matching-guide",
@@ -360,9 +359,8 @@
    "authors": "Yaron Lipman, Marton Havasi, Peter Holderrieth, et al.",
    "year": 2024,
    "url": "https://arxiv.org/abs/2412.06264",
-   "topic": "unsup",
-   "blurb": "A complete reference on flow matching, with code, from the method's main authors.",
-   "free": true
+   "topic": "diffusion",
+   "blurb": "A complete reference on flow matching, with code, from the method's main authors."
   },
   {
    "id": "olah-zoom-in-circuits",
@@ -370,9 +368,8 @@
    "authors": "Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter",
    "year": 2020,
    "url": "https://distill.pub/2020/circuits/zoom-in/",
-   "topic": "interp",
-   "blurb": "The Distill article that set out the features-and-circuits program for reading neural networks.",
-   "free": true
+   "topic": "mi-intro",
+   "blurb": "The Distill article that set out the features-and-circuits program for reading neural networks."
   },
   {
    "id": "elhage-transformer-circuits-framework",
@@ -380,9 +377,8 @@
    "authors": "Nelson Elhage, Neel Nanda, Catherine Olsson, et al.",
    "year": 2021,
    "url": "https://transformer-circuits.pub/2021/framework/index.html",
-   "topic": "interp",
-   "blurb": "Rewrites attention-only transformers as sums of paths, introducing the residual stream view and induction heads.",
-   "free": true
+   "topic": "circuits",
+   "blurb": "Rewrites attention-only transformers as sums of paths, introducing the residual stream view and induction heads."
   },
   {
    "id": "nanda-mech-interp-glossary",
@@ -390,9 +386,8 @@
    "authors": "Neel Nanda",
    "year": 2022,
    "url": "https://www.neelnanda.io/mechanistic-interpretability/glossary",
-   "topic": "interp",
-   "blurb": "A long glossary that explains the core concepts and jargon of mechanistic interpretability.",
-   "free": true
+   "topic": "mi-intro",
+   "blurb": "A long glossary that explains the core concepts and jargon of mechanistic interpretability."
   },
   {
    "id": "elhage-toy-models-superposition",
@@ -400,39 +395,8 @@
    "authors": "Nelson Elhage, Tristan Hume, Catherine Olsson, et al.",
    "year": 2022,
    "url": "https://arxiv.org/abs/2209.10652",
-   "topic": "interp",
-   "blurb": "Shows in small models how networks store more features than dimensions, with phase diagrams for when this happens.",
-   "free": true
-  },
-  {
-   "id": "bricken-towards-monosemanticity",
-   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
-   "authors": "Trenton Bricken, Adly Templeton, Joshua Batson, et al.",
-   "year": 2023,
-   "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
-   "topic": "interp",
-   "blurb": "Uses sparse autoencoders to extract interpretable features from a one-layer transformer.",
-   "free": true
-  },
-  {
-   "id": "templeton-scaling-monosemanticity",
-   "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
-   "authors": "Adly Templeton, Tom Conerly, et al.",
-   "year": 2024,
-   "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
-   "topic": "interp",
-   "blurb": "Scales sparse autoencoders to a production language model and uses the features to steer behavior.",
-   "free": true
-  },
-  {
-   "id": "arditi-refusal-single-direction",
-   "title": "Refusal in Language Models Is Mediated by a Single Direction",
-   "authors": "Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda",
-   "year": 2024,
-   "url": "https://arxiv.org/abs/2406.11717",
-   "topic": "interp",
-   "blurb": "Finds one residual-stream direction that controls refusal across many chat models; the key paper on refusal.",
-   "free": true
+   "topic": "circuits",
+   "blurb": "Shows in small models how networks store more features than dimensions, with phase diagrams for when this happens."
   },
   {
    "id": "ferrando-primer-transformer-lms",
@@ -440,9 +404,8 @@
    "authors": "Javier Ferrando, Gabriele Sarti, Arianna Bisazza, Marta R. Costa-jussà",
    "year": 2024,
    "url": "https://arxiv.org/abs/2405.00208",
-   "topic": "interp",
-   "blurb": "A technical primer on the methods used to interpret transformer language models and what they have found.",
-   "free": true
+   "topic": "mi-intro",
+   "blurb": "A technical primer on the methods used to interpret transformer language models and what they have found."
   },
   {
    "id": "bereska-gavves-mi-review",
@@ -450,39 +413,8 @@
    "authors": "Leonard Bereska, Efstratios Gavves",
    "year": 2024,
    "url": "https://arxiv.org/abs/2404.14082",
-   "topic": "interp",
-   "blurb": "A broad review of mechanistic interpretability concepts and methods, with a focus on safety.",
-   "free": true
-  },
-  {
-   "id": "ameisen-circuit-tracing",
-   "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
-   "authors": "Emmanuel Ameisen, Jack Lindsey, Adam Pearce, et al.",
-   "year": 2025,
-   "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
-   "topic": "interp",
-   "blurb": "Introduces attribution graphs built from transcoders to trace how a model computes a given output.",
-   "free": true
-  },
-  {
-   "id": "lindsey-biology-llm",
-   "title": "On the Biology of a Large Language Model",
-   "authors": "Jack Lindsey, Wes Gurnee, Emmanuel Ameisen, et al.",
-   "year": 2025,
-   "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
-   "topic": "interp",
-   "blurb": "Case studies that apply attribution graphs to planning, multi-step reasoning and refusals in Claude 3.5 Haiku.",
-   "free": true
-  },
-  {
-   "id": "sharkey-open-problems-mi",
-   "title": "Open Problems in Mechanistic Interpretability",
-   "authors": "Lee Sharkey, Bilal Chughtai, Joshua Batson, et al.",
-   "year": 2025,
-   "url": "https://arxiv.org/abs/2501.16496",
-   "topic": "interp",
-   "blurb": "A field-wide survey of open methodological and conceptual problems in mechanistic interpretability.",
-   "free": true
+   "topic": "mi-intro",
+   "blurb": "A broad review of mechanistic interpretability concepts and methods, with a focus on safety."
   },
   {
    "id": "liang-cs229t-notes",
@@ -490,9 +422,8 @@
    "authors": "Percy Liang",
    "year": 2016,
    "url": "https://web.stanford.edu/class/cs229t/notes.pdf",
-   "topic": "mlfound",
-   "blurb": "Stanford notes on uniform convergence, Rademacher complexity, kernels and online learning.",
-   "free": true
+   "topic": "slt",
+   "blurb": "Stanford notes on uniform convergence, Rademacher complexity, kernels and online learning."
   },
   {
    "id": "bottou-curtis-nocedal-optimization",
@@ -500,9 +431,8 @@
    "authors": "Léon Bottou, Frank E. Curtis, Jorge Nocedal",
    "year": 2018,
    "url": "https://arxiv.org/abs/1606.04838",
-   "topic": "mlfound",
-   "blurb": "A SIAM Review survey of SGD and its variants, with convergence theory.",
-   "free": true
+   "topic": "optim",
+   "blurb": "A SIAM Review survey of SGD and its variants, with convergence theory."
   },
   {
    "id": "tong-statistical-physics",
@@ -510,9 +440,8 @@
    "authors": "David Tong",
    "year": 2012,
    "url": "https://davidtong.org/teaching/statistical-physics/",
-   "topic": "physics",
-   "blurb": "Cambridge undergraduate notes covering ensembles, quantum gases and phase transitions.",
-   "free": true
+   "topic": "statmech",
+   "blurb": "Cambridge undergraduate notes covering ensembles, quantum gases and phase transitions."
   },
   {
    "id": "mehta-high-bias-low-variance",
@@ -520,9 +449,8 @@
    "authors": "Pankaj Mehta, Marin Bukov, Ching-Hao Wang, et al.",
    "year": 2019,
    "url": "https://arxiv.org/abs/1803.08823",
-   "topic": "physics",
-   "blurb": "A long Physics Reports introduction to machine learning written for physicists.",
-   "free": true
+   "topic": "mlphys",
+   "blurb": "A long Physics Reports introduction to machine learning written for physicists."
   },
   {
    "id": "tong-statistical-field-theory",
@@ -530,9 +458,71 @@
    "authors": "David Tong",
    "year": 2017,
    "url": "https://davidtong.org/teaching/statistical-field-theory/",
-   "topic": "physics",
-   "blurb": "Cambridge notes on Landau theory, the renormalization group and critical exponents.",
-   "free": true
+   "topic": "rg",
+   "blurb": "Cambridge notes on Landau theory, the renormalization group and critical exponents."
+  },
+  {
+   "id": "paquette-power-laws-summer-school",
+   "title": "Power Laws in Data and Optimization (summer school notes)",
+   "authors": "Elliot Paquette",
+   "year": 2026,
+   "url": "https://elliotpaquette.github.io/summer-school-2026-notes/",
+   "topic": "scaling",
+   "blurb": "Web lecture notes in four modules. Module 2 derives compute-optimal scaling laws from a power-law random features model and its 4+3 phase diagram."
+  },
+  {
+   "id": "paquette-hdp-notes",
+   "title": "High-Dimensional Probability (MATH 598/784 course notes)",
+   "authors": "Elliot Paquette",
+   "year": 2026,
+   "url": "https://elliotpaquette.github.io/high-dimensional-probability/",
+   "topic": "hdprob",
+   "blurb": "Course notes in 21 lectures on concentration and high-dimensional probability."
+  },
+  {
+   "id": "cugliandolo-dmft-review",
+   "title": "Recent Applications of Dynamical Mean-Field Methods",
+   "authors": "Leticia F. Cugliandolo",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2305.01229",
+   "topic": "dmft",
+   "blurb": "A review of dynamical mean-field theory, from glassy dynamics to the training dynamics of learning algorithms."
+  },
+  {
+   "id": "montanari-graphical-models-cs",
+   "title": "Graphical Models Concepts in Compressed Sensing",
+   "authors": "Andrea Montanari",
+   "year": 2010,
+   "url": "https://arxiv.org/abs/1011.4328",
+   "topic": "amp",
+   "blurb": "Lecture-style notes that derive belief propagation and approximate message passing for sparse regression."
+  },
+  {
+   "id": "hanin-infinite-width-gp",
+   "title": "Random Neural Networks in the Infinite Width Limit as Gaussian Processes",
+   "authors": "Boris Hanin",
+   "year": 2021,
+   "url": "https://arxiv.org/abs/2107.01562",
+   "topic": "infwidth",
+   "blurb": "A careful, self-contained proof that wide random networks converge to Gaussian processes."
+  },
+  {
+   "id": "belkin-fit-without-fear",
+   "title": "Fit without fear: remarkable mathematical phenomena of deep learning through the prism of interpolation",
+   "authors": "Mikhail Belkin",
+   "year": 2021,
+   "url": "https://arxiv.org/abs/2105.14368",
+   "topic": "dloverview",
+   "blurb": "A survey of interpolation, double descent and benign overfitting."
+  },
+  {
+   "id": "bubeck-convex-optimization",
+   "title": "Convex Optimization: Algorithms and Complexity",
+   "authors": "Sébastien Bubeck",
+   "year": 2015,
+   "url": "https://arxiv.org/abs/1405.4980",
+   "topic": "optim",
+   "blurb": "A short monograph on the complexity of first-order methods, including stochastic and mirror descent."
   }
  ],
  "books": [
@@ -542,9 +532,8 @@
    "authors": "John Hertz, Anders Krogh, Richard G. Palmer",
    "year": 1991,
    "url": "https://doi.org/10.1201/9780429499661",
-   "topic": "statphys",
-   "blurb": "The classic textbook on Hopfield networks, perceptrons and their statistical mechanics.",
-   "free": false
+   "topic": "smlearn",
+   "blurb": "The classic textbook on Hopfield networks, perceptrons and their statistical mechanics."
   },
   {
    "id": "mezard-parisi-virasoro",
@@ -552,9 +541,8 @@
    "authors": "Marc Mézard, Giorgio Parisi, Miguel Angel Virasoro",
    "year": 1987,
    "url": "https://doi.org/10.1142/0271",
-   "topic": "statphys",
-   "blurb": "The founding text on replica symmetry breaking, with reprints of the key papers.",
-   "free": false
+   "topic": "replica",
+   "blurb": "The founding text on replica symmetry breaking, with reprints of the key papers."
   },
   {
    "id": "engel-van-den-broeck",
@@ -562,9 +550,8 @@
    "authors": "Andreas Engel, Christian Van den Broeck",
    "year": 2001,
    "url": "https://doi.org/10.1017/CBO9781139164542",
-   "topic": "statphys",
-   "blurb": "The standard book on Gardner capacity and teacher-student learning curves for perceptrons and committee machines.",
-   "free": false
+   "topic": "smlearn",
+   "blurb": "The standard book on Gardner capacity and teacher-student learning curves for perceptrons and committee machines."
   },
   {
    "id": "nishimori",
@@ -572,9 +559,8 @@
    "authors": "Hidetoshi Nishimori",
    "year": 2001,
    "url": "https://doi.org/10.1093/acprof:oso/9780198509417.001.0001",
-   "topic": "statphys",
-   "blurb": "Introduces spin glasses, the Nishimori line and applications to error-correcting codes and neural networks.",
-   "free": false
+   "topic": "replica",
+   "blurb": "Introduces spin glasses, the Nishimori line and applications to error-correcting codes and neural networks."
   },
   {
    "id": "mezard-montanari",
@@ -582,9 +568,8 @@
    "authors": "Marc Mézard, Andrea Montanari",
    "year": 2009,
    "url": "https://web.stanford.edu/~montanar/RESEARCH/book.html",
-   "topic": "statphys",
-   "blurb": "The reference text on the cavity method, belief propagation and random constraint problems; draft chapters are on the authors' page.",
-   "free": false
+   "topic": "inference",
+   "blurb": "The reference text on the cavity method, belief propagation and random constraint problems; draft chapters are on the authors' page."
   },
   {
    "id": "krzakala-les-houches-2013",
@@ -592,9 +577,8 @@
    "authors": "Florent Krzakala, Federico Ricci-Tersenghi, Lenka Zdeborová, Riccardo Zecchina, Eric W. Tramel, Leticia F. Cugliandolo (eds.)",
    "year": 2015,
    "url": "https://doi.org/10.1093/acprof:oso/9780198743736.001.0001",
-   "topic": "statphys",
-   "blurb": "Lecture notes from the 2013 Les Houches school on statistical physics methods for inference and optimization.",
-   "free": false
+   "topic": "inference",
+   "blurb": "Lecture notes from the 2013 Les Houches school on statistical physics methods for inference and optimization."
   },
   {
    "id": "huang-statmech-neural-networks",
@@ -602,9 +586,8 @@
    "authors": "Haiping Huang",
    "year": 2021,
    "url": "https://doi.org/10.1007/978-981-16-7570-6",
-   "topic": "statphys",
-   "blurb": "A modern textbook on cavity, replica and mean-field methods applied to perceptrons, Hopfield and recurrent networks.",
-   "free": false
+   "topic": "smlearn",
+   "blurb": "A modern textbook on cavity, replica and mean-field methods applied to perceptrons, Hopfield and recurrent networks."
   },
   {
    "id": "charbonneau-spin-glass-far-beyond",
@@ -612,9 +595,8 @@
    "authors": "Patrick Charbonneau, Enzo Marinari, Marc Mézard, Giorgio Parisi, Federico Ricci-Tersenghi, Gabriele Sicuro, Francesco Zamponi (eds.)",
    "year": 2023,
    "url": "https://doi.org/10.1142/13341",
-   "topic": "statphys",
-   "blurb": "An edited volume of short chapters on replica symmetry breaking and its uses, including in machine learning.",
-   "free": false
+   "topic": "replica",
+   "blurb": "An edited volume of short chapters on replica symmetry breaking and its uses, including in machine learning."
   },
   {
    "id": "vershynin-hdp",
@@ -622,9 +604,8 @@
    "authors": "Roman Vershynin",
    "year": 2026,
    "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html",
-   "topic": "highdim",
-   "blurb": "The standard graduate text on concentration inequalities, random vectors and random matrices.",
-   "free": true
+   "topic": "hdprob",
+   "blurb": "The standard graduate text on concentration inequalities, random vectors and random matrices."
   },
   {
    "id": "wainwright-high-dim-stats",
@@ -632,9 +613,8 @@
    "authors": "Martin J. Wainwright",
    "year": 2019,
    "url": "https://doi.org/10.1017/9781108627771",
-   "topic": "highdim",
-   "blurb": "A thorough text on non-asymptotic methods for sparse regression, covariance estimation and kernels.",
-   "free": false
+   "topic": "hdstats",
+   "blurb": "A thorough text on non-asymptotic methods for sparse regression, covariance estimation and kernels."
   },
   {
    "id": "livan-novaes-vivo-rmt",
@@ -642,9 +622,8 @@
    "authors": "Giacomo Livan, Marcel Novaes, Pierpaolo Vivo",
    "year": 2018,
    "url": "https://arxiv.org/abs/1712.07903",
-   "topic": "highdim",
-   "blurb": "A short, hands-on introduction to random matrix theory written by physicists, with code.",
-   "free": true
+   "topic": "rmt",
+   "blurb": "A short, hands-on introduction to random matrix theory written by physicists, with code."
   },
   {
    "id": "potters-bouchaud-rmt",
@@ -652,9 +631,8 @@
    "authors": "Marc Potters, Jean-Philippe Bouchaud",
    "year": 2020,
    "url": "https://doi.org/10.1017/9781108768900",
-   "topic": "highdim",
-   "blurb": "Teaches random matrix tools such as Stieltjes transforms and free probability with a physicist's intuition.",
-   "free": false
+   "topic": "rmt",
+   "blurb": "Teaches random matrix tools such as Stieltjes transforms and free probability with a physicist's intuition."
   },
   {
    "id": "anderson-guionnet-zeitouni",
@@ -662,9 +640,8 @@
    "authors": "Greg W. Anderson, Alice Guionnet, Ofer Zeitouni",
    "year": 2010,
    "url": "https://www.wisdom.weizmann.ac.il/~zeitouni/cupbook.pdf",
-   "topic": "highdim",
-   "blurb": "A rigorous graduate text on random matrix theory, with a free PDF from the authors.",
-   "free": true
+   "topic": "rmt",
+   "blurb": "A rigorous graduate text on random matrix theory, with a free PDF from the authors."
   },
   {
    "id": "tao-topics-rmt",
@@ -672,9 +649,8 @@
    "authors": "Terence Tao",
    "year": 2012,
    "url": "https://terrytao.wordpress.com/wp-content/uploads/2011/02/matrix-book.pdf",
-   "topic": "highdim",
-   "blurb": "Graduate lecture notes turned book on the semicircle law, Marchenko-Pastur and universality.",
-   "free": true
+   "topic": "rmt",
+   "blurb": "Graduate lecture notes turned book on the semicircle law, Marchenko-Pastur and universality."
   },
   {
    "id": "couillet-liao-rmt-ml",
@@ -682,9 +658,8 @@
    "authors": "Romain Couillet, Zhenyu Liao",
    "year": 2022,
    "url": "https://zhenyu-liao.github.io/book/",
-   "topic": "highdim",
-   "blurb": "Applies random matrix theory to kernels, random features and neural networks; a pre-production version is free.",
-   "free": true
+   "topic": "rmt",
+   "blurb": "Applies random matrix theory to kernels, random features and neural networks; a pre-production version is free."
   },
   {
    "id": "roberts-yaida-hanin-pdlt",
@@ -692,9 +667,8 @@
    "authors": "Daniel A. Roberts, Sho Yaida, Boris Hanin",
    "year": 2022,
    "url": "https://arxiv.org/abs/2106.10165",
-   "topic": "dltheory",
-   "blurb": "An effective-theory treatment of deep networks at large but finite width, with 1/width corrections and representation learning.",
-   "free": true
+   "topic": "infwidth",
+   "blurb": "An effective-theory treatment of deep networks at large but finite width, with 1/width corrections and representation learning."
   },
   {
    "id": "rasmussen-williams-gpml",
@@ -702,9 +676,8 @@
    "authors": "Carl Edward Rasmussen, Christopher K. I. Williams",
    "year": 2006,
    "url": "http://gaussianprocess.org/gpml/",
-   "topic": "scaling",
-   "blurb": "The standard text on Gaussian process regression and kernels.",
-   "free": true
+   "topic": "infwidth",
+   "blurb": "The standard text on Gaussian process regression and kernels."
   },
   {
    "id": "scholkopf-smola-kernels",
@@ -712,9 +685,8 @@
    "authors": "Bernhard Schölkopf, Alexander J. Smola",
    "year": 2002,
    "url": "https://doi.org/10.7551/mitpress/4175.001.0001",
-   "topic": "scaling",
-   "blurb": "The classic reference on reproducing kernel Hilbert spaces and kernel methods.",
-   "free": false
+   "topic": "linear",
+   "blurb": "The classic reference on reproducing kernel Hilbert spaces and kernel methods."
   },
   {
    "id": "murphy-pml2",
@@ -722,9 +694,8 @@
    "authors": "Kevin P. Murphy",
    "year": 2023,
    "url": "https://probml.github.io/pml-book/book2.html",
-   "topic": "unsup",
-   "blurb": "Covers generative models (VAEs, flows, diffusion), latent-variable models and inference.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "Covers generative models (VAEs, flows, diffusion), latent-variable models and inference."
   },
   {
    "id": "molnar-interpretable-ml",
@@ -732,9 +703,8 @@
    "authors": "Christoph Molnar",
    "year": 2025,
    "url": "https://christophm.github.io/interpretable-ml-book/",
-   "topic": "interp",
-   "blurb": "A practical guide to classical interpretability methods such as feature importance and Shapley values.",
-   "free": true
+   "topic": "xai",
+   "blurb": "A practical guide to classical interpretability methods such as feature importance and Shapley values."
   },
   {
    "id": "mackay-itila",
@@ -742,9 +712,8 @@
    "authors": "David J. C. MacKay",
    "year": 2003,
    "url": "https://www.inference.org.uk/itila/book.html",
-   "topic": "mlfound",
-   "blurb": "Links information theory, Bayesian inference and neural networks in one book.",
-   "free": true
+   "topic": "infotheory",
+   "blurb": "Links information theory, Bayesian inference and neural networks in one book."
   },
   {
    "id": "cover-thomas",
@@ -752,9 +721,8 @@
    "authors": "Thomas M. Cover, Joy A. Thomas",
    "year": 2006,
    "url": "https://doi.org/10.1002/047174882X",
-   "topic": "mlfound",
-   "blurb": "The standard text on entropy, mutual information and coding theorems.",
-   "free": false
+   "topic": "infotheory",
+   "blurb": "The standard text on entropy, mutual information and coding theorems."
   },
   {
    "id": "boyd-vandenberghe-convex",
@@ -762,9 +730,8 @@
    "authors": "Stephen Boyd, Lieven Vandenberghe",
    "year": 2004,
    "url": "https://web.stanford.edu/~boyd/cvxbook/",
-   "topic": "mlfound",
-   "blurb": "The standard text on convex analysis, duality and algorithms.",
-   "free": true
+   "topic": "optim",
+   "blurb": "The standard text on convex analysis, duality and algorithms."
   },
   {
    "id": "bishop-prml",
@@ -772,9 +739,8 @@
    "authors": "Christopher M. Bishop",
    "year": 2006,
    "url": "https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/",
-   "topic": "mlfound",
-   "blurb": "The classic Bayesian treatment of machine learning, including graphical models and EM.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "The classic Bayesian treatment of machine learning, including graphical models and EM."
   },
   {
    "id": "hastie-tibshirani-friedman-esl",
@@ -782,9 +748,8 @@
    "authors": "Trevor Hastie, Robert Tibshirani, Jerome Friedman",
    "year": 2009,
    "url": "https://hastie.su.domains/ElemStatLearn/",
-   "topic": "mlfound",
-   "blurb": "A statistics-oriented reference on regression, regularization, trees and kernels.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "A statistics-oriented reference on regression, regularization, trees and kernels."
   },
   {
    "id": "shalev-shwartz-ben-david",
@@ -792,9 +757,8 @@
    "authors": "Shai Shalev-Shwartz, Shai Ben-David",
    "year": 2014,
    "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/",
-   "topic": "mlfound",
-   "blurb": "An introduction to PAC learning, VC dimension and the theory behind standard algorithms.",
-   "free": true
+   "topic": "slt",
+   "blurb": "An introduction to PAC learning, VC dimension and the theory behind standard algorithms."
   },
   {
    "id": "mohri-foundations-ml",
@@ -802,9 +766,8 @@
    "authors": "Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar",
    "year": 2018,
    "url": "https://cs.nyu.edu/~mohri/mlbook/",
-   "topic": "mlfound",
-   "blurb": "A rigorous text on generalization bounds, Rademacher complexity and kernel methods.",
-   "free": true
+   "topic": "slt",
+   "blurb": "A rigorous text on generalization bounds, Rademacher complexity and kernel methods."
   },
   {
    "id": "goodfellow-deep-learning",
@@ -812,9 +775,8 @@
    "authors": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
    "year": 2016,
    "url": "https://www.deeplearningbook.org/",
-   "topic": "mlfound",
-   "blurb": "The classic deep learning textbook, free to read online.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "The classic deep learning textbook, free to read online."
   },
   {
    "id": "murphy-pml1",
@@ -822,9 +784,8 @@
    "authors": "Kevin P. Murphy",
    "year": 2022,
    "url": "https://probml.github.io/pml-book/book1.html",
-   "topic": "mlfound",
-   "blurb": "A broad modern introduction to machine learning from a probabilistic viewpoint.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "A broad modern introduction to machine learning from a probabilistic viewpoint."
   },
   {
    "id": "prince-udl",
@@ -832,9 +793,8 @@
    "authors": "Simon J. D. Prince",
    "year": 2023,
    "url": "https://udlbook.github.io/udlbook/",
-   "topic": "mlfound",
-   "blurb": "A clear modern deep learning textbook with figures and notebooks, free as a PDF.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "A clear modern deep learning textbook with figures and notebooks, free as a PDF."
   },
   {
    "id": "bishop-bishop-deep-learning",
@@ -842,9 +802,8 @@
    "authors": "Christopher M. Bishop, Hugh Bishop",
    "year": 2024,
    "url": "https://www.bishopbook.com/",
-   "topic": "mlfound",
-   "blurb": "A modern deep learning textbook covering transformers and diffusion models; free to read online.",
-   "free": true
+   "topic": "mltext",
+   "blurb": "A modern deep learning textbook covering transformers and diffusion models; free to read online."
   },
   {
    "id": "bach-ltfp",
@@ -852,9 +811,8 @@
    "authors": "Francis Bach",
    "year": 2024,
    "url": "https://www.di.ens.fr/~fbach/ltfp_book.pdf",
-   "topic": "mlfound",
-   "blurb": "A modern learning theory text covering kernels, random features, neural networks and optimization; free PDF.",
-   "free": true
+   "topic": "slt",
+   "blurb": "A modern learning theory text covering kernels, random features, neural networks and optimization; free PDF."
   },
   {
    "id": "sethna-statmech",
@@ -862,9 +820,8 @@
    "authors": "James P. Sethna",
    "year": 2021,
    "url": "https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity",
-   "topic": "physics",
-   "blurb": "A modern stat mech textbook with many exercises, free as a PDF from the author.",
-   "free": true
+   "topic": "statmech",
+   "blurb": "A modern stat mech textbook with many exercises, free as a PDF from the author."
   },
   {
    "id": "goldenfeld-phase-transitions-rg",
@@ -872,9 +829,8 @@
    "authors": "Nigel Goldenfeld",
    "year": 1992,
    "url": "https://doi.org/10.1201/9780429493492",
-   "topic": "physics",
-   "blurb": "A clear introduction to mean-field theory, scaling and the renormalization group.",
-   "free": false
+   "topic": "rg",
+   "blurb": "A clear introduction to mean-field theory, scaling and the renormalization group."
   },
   {
    "id": "kardar-fields",
@@ -882,11 +838,29 @@
    "authors": "Mehran Kardar",
    "year": 2007,
    "url": "https://doi.org/10.1017/CBO9780511815881",
-   "topic": "physics",
-   "blurb": "A graduate text on field-theoretic methods for critical phenomena and the renormalization group.",
-   "free": false
+   "topic": "rg",
+   "blurb": "A graduate text on field-theoretic methods for critical phenomena and the renormalization group."
+  },
+  {
+   "id": "mingo-speicher-free-probability",
+   "title": "Free Probability and Random Matrices",
+   "authors": "James A. Mingo, Roland Speicher",
+   "year": 2017,
+   "url": "https://doi.org/10.1007/978-1-4939-6942-5",
+   "topic": "rmt",
+   "blurb": "The standard textbook on free probability and its use for the spectra of random matrices."
   }
  ],
- "problems": [],
+ "problems": [
+  {
+   "id": "sharkey-open-problems-mi",
+   "title": "Open Problems in Mechanistic Interpretability",
+   "authors": "Lee Sharkey, Bilal Chughtai, Joshua Batson, et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2501.16496",
+   "topic": "mi-intro",
+   "blurb": "A field-wide survey of open methodological and conceptual problems in mechanistic interpretability."
+  }
+ ],
  "blogs": []
 }

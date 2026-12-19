@@ -11,7 +11,7 @@ const GITHUB_REPO = 'Evicten/evicten-research';
 const KEY = 'vi:state';
 
 /* ---------------- persistence ---------------- */
-const defaults = () => ({ projects: null, progress: {}, watched: {}, later: [], userLib: [], arxivLast: '', arxivMuted: {}, seeded: {}, starred: {}, removed: {}, autoplay: true });
+const defaults = () => ({ projects: null, progress: {}, watched: {}, later: [], userLib: [], arxivLast: '', arxivMuted: {}, seeded: {}, starred: {}, removed: {}, libHidden: {}, autoplay: true });
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 let saveTimer;
@@ -281,19 +281,35 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-pf]'
 /* Lecture notes & textbooks */
 // the four kinds of reading on the Lecture notes tab: [route, kind, tab label, what "+ Add" adds]
 const LIB_TABS = [['', 'notes', 'Lecture notes', 'notes'], ['books', 'book', 'Textbooks', 'a book'], ['problems', 'problems', 'Open problems', 'a paper'], ['blogs', 'blog', 'Blog posts', 'a blog post']];
+// topic ids from before the topics were split, so that entries you added earlier still land somewhere sensible
+const OLD_TOPIC = { statphys: 'smlearn', highdim: 'hdprob', dltheory: 'dloverview', scaling: 'scaling', unsup: 'diffusion', interp: 'mi-intro', mlfound: 'mltext', physics: 'statmech' };
+let showHidden = false;
 function pageNotes(which = '') {
   const tab = LIB_TABS.find(t => t[0] === which) || LIB_TABS[0], kind = tab[1];
   setTitle(tab[2]);
-  const all = [...LMAP.values()].filter(e => (e.kind || 'notes') === kind);
+  const ofKind = [...LMAP.values()].filter(e => (e.kind || 'notes') === kind).map(e => ({ ...e, topic: TOPICS.has(e.topic) ? e.topic : (OLD_TOPIC[e.topic] || e.topic) }));
+  const hidden = ofKind.filter(e => !e.mine && S.libHidden[e.id]);
+  const shown = ofKind.filter(e => e.mine || !S.libHidden[e.id]);
+  const star = e => !!S.starred['lib:' + e.id];
+  const starred = shown.filter(star).sort((a, b) => S.starred['lib:' + b.id] - S.starred['lib:' + a.id]);
+  const all = shown.filter(e => !star(e));
   const groups = LIB.topics.map(t => [t, all.filter(e => e.topic === t.id)]).filter(g => g[1].length);
-  const other = all.filter(e => !TOPICS.has(e.topic));
+  const other = all.filter(e => !LIB.topics.some(t => t.id === e.topic));
   if (other.length) groups.push([{ id: 'other', name: 'Other' }, other]);
+  if (starred.length) groups.unshift([{ id: 'starred', name: '★ Starred' }, starred]);
   const row = e => `<div class="lib-row">
     <div class="lib-main"><a class="item-title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>
-      <div class="item-meta">${[esc(shortAuthors(e.authors, 4)), e.year || ''].filter(Boolean).join(' · ')}${e.free ? ' · <span class="free">free online</span>' : ''}${e.mine ? ' · added by you <button class="link-btn" data-unlib="' + esc(e.id) + '">remove</button>' : ''}</div>
+      <div class="item-meta">${[esc(shortAuthors(e.authors, 4)), e.year || ''].filter(Boolean).join(' · ')}${e.mine ? ' · added by you' : ''}</div>
       ${e.blurb ? `<div class="lib-blurb">${esc(e.blurb)}</div>` : ''}</div>
-    ${listBtn('lib', e.id, 'lib:' + e.id)}
+    <div class="lib-acts">
+      <button class="lib-star ${star(e) ? 'on' : ''}" data-libstar="${esc(e.id)}" title="${star(e) ? 'Remove the star' : 'Star: keep it at the top'}" aria-label="${star(e) ? 'Remove the star' : 'Star'}">${star(e) ? '★' : '☆'}</button>
+      ${listBtn('lib', e.id, 'lib:' + e.id)}
+      <button class="lib-x" data-unlib="${esc(e.id)}" title="Remove from this page" aria-label="Remove">✕</button>
+    </div>
   </div>`;
+  const hiddenRow = e => `<div class="lib-row lib-hidden"><div class="lib-main"><span class="item-title">${esc(e.title)}</span>
+      <div class="item-meta">${[esc(shortAuthors(e.authors, 4)), e.year || ''].filter(Boolean).join(' · ')}</div></div>
+    <button class="pill-sm" data-restore="${esc(e.id)}">Restore</button></div>`;
   main().innerHTML = `<div class="page narrow">
     <div class="page-head"><div><h1>Lecture notes</h1></div>
       <div class="watch-actions"><button class="pill-btn" data-open="add-lib" data-arg="${kind}">+ Add ${tab[3]}</button></div></div>
@@ -301,11 +317,23 @@ function pageNotes(which = '') {
     ${groups.length > 2 ? `<div class="toc">${groups.map(([t, l]) => `<a href="#" data-jump="t-${t.id}">${esc(t.name)} <small>${l.length}</small></a>`).join('')}</div>` : ''}
     ${groups.length ? groups.map(([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`).join('')
       : `<div class="empty"><h3>Nothing here yet</h3><p>Add ${tab[3]} with <b>+ Add</b>, or ask Claude to fill this list.</p></div>`}
+    ${hidden.length ? `<div class="lib-removed"><button class="link-btn" data-showhidden>${showHidden ? 'Hide' : 'Show'} ${hidden.length} removed</button>
+      ${showHidden ? hidden.map(hiddenRow).join('') : ''}</div>` : ''}
   </div>`;
 }
 document.addEventListener('click', e => {
   const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); document.getElementById(j.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-  const u = e.target.closest('[data-unlib]'); if (u && confirm('Remove this entry?')) { S.userLib = S.userLib.filter(x => x.id !== u.dataset.unlib); save(); rebuildLib(); render(true); }
+  const st = e.target.closest('[data-libstar]');
+  if (st) { const k = 'lib:' + st.dataset.libstar; if (S.starred[k]) delete S.starred[k]; else S.starred[k] = Date.now(); save(); render(true); }
+  const u = e.target.closest('[data-unlib]');
+  if (u) {
+    const id = u.dataset.unlib, mine = S.userLib.some(x => x.id === id);
+    if (mine) { if (!confirm('Delete this entry that you added?')) return; S.userLib = S.userLib.filter(x => x.id !== id); rebuildLib(); }
+    else { S.libHidden[id] = Date.now(); toast('Removed. "Show removed" at the bottom brings it back.'); }
+    delete S.starred['lib:' + id]; save(); render(true);
+  }
+  const r = e.target.closest('[data-restore]'); if (r) { delete S.libHidden[r.dataset.restore]; save(); render(true); }
+  if (e.target.closest('[data-showhidden]')) { showHidden = !showHidden; render(true); }
 });
 
 /* arXiv */

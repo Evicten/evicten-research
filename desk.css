@@ -94,7 +94,6 @@ a.item-title:hover { color: var(--accent); }
 .lib-row { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }
 .lib-main { min-width: 0; }
 .lib-blurb { color: var(--text-2); font-size: 13.5px; margin-top: 4px; }
-.free { color: var(--accent); font-weight: 600; }
 
 /* arXiv */
 .day h3 { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-3); margin: 26px 0 4px; }
@@ -160,3 +159,11 @@ a.item-title:hover { color: var(--accent); }
   .sem-nav { position: static; flex-direction: row; overflow-x: auto; scrollbar-width: none; }
   .sem-nav a { white-space: nowrap; gap: 6px; }
 }
+/* Lecture notes: star, remove, restore */
+.lib-acts { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
+.lib-star, .lib-x { width: 30px; height: 30px; border-radius: 999px; display: grid; place-items: center; color: var(--text-3); font-size: 16px; }
+.lib-x { font-size: 13px; }
+.lib-star:hover, .lib-x:hover { background: var(--surface-2); color: var(--text); }
+.lib-star.on { color: #c99a1a; }
+.lib-removed { margin-top: 36px; padding-top: 12px; border-top: 1px solid var(--border); }
+.lib-hidden .item-title { color: var(--text-2); }
