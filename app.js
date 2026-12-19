@@ -314,7 +314,6 @@ function pageNotes(which = '') {
     <div class="page-head"><div><h1>Lecture notes</h1></div>
       <div class="watch-actions"><button class="pill-btn" data-open="add-lib" data-arg="${kind}">+ Add ${tab[3]}</button></div></div>
     <div class="seg">${LIB_TABS.map(t => `<a class="${t === tab ? 'on' : ''}" href="#/notes${t[0] ? '/' + t[0] : ''}">${t[2]}</a>`).join('')}</div>
-    ${groups.length > 2 ? `<div class="toc">${groups.map(([t, l]) => `<a href="#" data-jump="t-${t.id}">${esc(t.name)} <small>${l.length}</small></a>`).join('')}</div>` : ''}
     ${groups.length ? groups.map(([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`).join('')
       : `<div class="empty"><h3>Nothing here yet</h3><p>Add ${tab[3]} with <b>+ Add</b>, or ask Claude to fill this list.</p></div>`}
     ${hidden.length ? `<div class="lib-removed"><button class="link-btn" data-showhidden>${showHidden ? 'Hide' : 'Show'} ${hidden.length} removed</button>
