@@ -1,7 +1,56 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "failed": [],
 "papers": [
+{
+"id": "2612.29433",
+"title": "Imaging spin-glass formation one flip at a time",
+"authors": [
+"David Atri Schuller",
+"Giulia Z. Socolof",
+"Deven P. Bowman",
+"Rin Kuroda",
+"Surya Ganguli",
+"Sarang Gopalakrishnan",
+"Jonathan Keeling",
+"Brendan P. Marsh",
+"Benjamin L. Lev"
+],
+"abstract": "Glasses, including those occurring in frustrated magnets, are many-body systems whose dynamics freeze in a rugged energy landscape. Mean-field theory predicts that, in equilibrium, the configurations of a spin glass organize into a tree-like ultrametric hierarchy, a structure recently observed statically from spin microstates and from photonic mode ensembles. Glassy dynamics has been imaged microscopically, but ultrametricity has never been watched as it emerges in time. Here we do so by nondestructively imaging the fifteen spins of a cavity-mediated spin glass every twenty-five microseconds, across hundreds of glass replicas throughout its ten-millisecond-scale lifetime. We find that a hierarchy is established soon after driving the spins through the glass transition, but then the dynamics proceed by sparse single-spin flips that split, translate, and merge its branches. In this way, the occupied configurations can branch, replica by replica, into the ultrametric structure, even though the glass is driven and dissipative. The branching results from weakly constrained spins, while a rigid backbone of strongly constrained spins, predicted from the measured couplings, does not branch after it orders. The hierarchical picture behind rejuvenation and memory in spin glasses can now be tested spin flip by spin flip. Because this spin glass also stores associative memories, monitoring its dynamics connects glass formation to neural computation on rugged energy landscapes.",
+"published": "2026-12-17",
+"updated": "2026-12-17",
+"primary": "quant-ph",
+"cats": [
+"quant-ph",
+"cond-mat.dis-nn",
+"cond-mat.quant-gas",
+"cond-mat.stat-mech"
+],
+"by": [
+"ganguli"
+],
+"seen": "2026-12-19"
+},
+{
+"id": "2612.27954",
+"title": "Multiple Shooting for Gradient-Based Planning with World Models",
+"authors": [
+"Oumayma Bounou",
+"Yann LeCun"
+],
+"abstract": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model errors, exposes the optimizer to many local minima, and is inherently sequential. Multiple shooting formulations sidestep these issues by treating states as additional optimization variables but traditionally rely on second-order methods that scale poorly to high-dimensional latent spaces. We propose PALM, a first-order multiple shooting planner for learned latent spaces. PALM treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian. By relaxing dynamics constraints during optimization, PALM can move through infeasible regions and find better solutions on tasks where single shooting methods stall. We evaluate PALM on navigation (Wall, PointMaze) and manipulation (PushT) tasks. On Wall and PointMaze, PALM outperforms gradient-based baselines on average and degrades more slowly as the goal gets further: on the longest Wall crossing tasks, it succeeds on $82\\%$ of tasks, against at most $31\\%$ for other gradient-based planners. CEM achieves higher final success, but PALM reaches competitive success in less wall-clock time. On PushT, all planners reach similar success rates.",
+"published": "2026-12-17",
+"updated": "2026-12-17",
+"primary": "cs.RO",
+"cats": [
+"cs.RO",
+"cs.LG"
+],
+"by": [
+"lecun"
+],
+"seen": "2026-12-19"
+},
 {
 "id": "2612.27377",
 "title": "Landau theory of regularized neural networks: critical exponents and initialization",
@@ -6649,6 +6698,27 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2605.26379",
+"title": "When Does LeJEPA Learn a World Model?",
+"authors": [
+"David Klindt",
+"Yann LeCun",
+"Randall Balestriero"
+],
+"abstract": "A representation that scrambles the true degrees of freedom of the world cannot support reliable planning or compositional generalization. We prove that LeJEPA (alignment plus Gaussian regularization) linearly recovers the world's latent variables from nonlinear observations, a property known as linear identifiability, in a class of worlds where latents evolve under stationary, additive-noise transitions. Our main result is that among all such worlds, the Gaussian is the unique latent distribution for which this guarantee holds. The forward direction rests on a spectral decomposition in which each degree of nonlinearity is strictly penalized by alignment, making the linear map the optimum; the converse rules out every non-Gaussian alternative. We further prove an approximate identifiability result where the guarantee degrades gracefully, and show that linear, orthogonal identifiability enables optimal latent-space planning. We validate the theory with experiments ranging from 2D examples to 4096-dimensional latents, including ablations, pixel-based robotic control, and natural images from ImageNet-X. Our theory turns an empirically successful recipe into a mathematical guarantee, providing the foundation for building World Models that provably recover the structure of the world.",
+"published": "2026-05-25",
+"updated": "2026-11-09",
+"primary": "stat.ML",
+"cats": [
+"stat.ML",
+"cs.LG"
+],
+"by": [
+"lecun"
+],
+"seen": "2026-12-19"
+},
+{
 "id": "2605.26248",
 "title": "Unified Neural Scaling Laws",
 "authors": [
@@ -6754,6 +6824,36 @@
 "bruna"
 ],
 "seen": "2026-12-18"
+},
+{
+"id": "2605.21800",
+"title": "stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation",
+"authors": [
+"Lucas Maes",
+"Quentin Le Lidec",
+"Luiz Facury",
+"Nassim Massaudi",
+"Ayush Chaurasia",
+"Francesco Capuano",
+"Richard Gao",
+"Taj Gillin",
+"Dan Haramati",
+"Damien Scieur",
+"Yann LeCun",
+"Randall Balestriero"
+],
+"abstract": "World models are central to building agents that can reason, plan, and generalize beyond their training data. However, research on world models is currently fragmented, with disparate codebases, data pipelines, and evaluation protocols hindering reproducibility and fair comparison. Current practice is further limited by three key bottlenecks: fragile one-off codebases, slow video data loading, and the lack of standardized generalization benchmarks. We present stable-worldmodel (swm), an open-source platform for standardized and reproducible world modeling research and evaluation. It delivers (1) a high-performance Lance-based data layer with native support and conversion tools for MP4, HDF5, and LeRobot datasets, (2) clean, well-tested implementations of modern world model baselines and planning solvers, and (3) a broad suite of environments and tasks extended with controllable visual, geometric, and physical factors of variation for systematic in-silico evaluation of dynamics understanding, control performance, representation quality, and out-of-distribution generalization. By unifying the full pipeline under a single, scalable framework, \\texttt{swm} dramatically reduces research overhead and accelerates trustworthy progress toward reliable world models.",
+"published": "2026-05-20",
+"updated": "2026-05-20",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"cs.RO"
+],
+"by": [
+"lecun"
+],
+"seen": "2026-12-19"
 },
 {
 "id": "2605.21486",
@@ -6918,6 +7018,34 @@
 "seen": "2026-12-18"
 },
 {
+"id": "2605.14759",
+"title": "Crys-JEPA: Accelerating Crystal Discovery via Embedding Screening and Generative Refinement",
+"authors": [
+"Nian Liu",
+"Nikita Kazeev",
+"Stephen Gregory Dale",
+"Artem Maevskiy",
+"Yuwei Zeng",
+"Ryoji Kubo",
+"Pengru Huang",
+"Thomas Laurent",
+"Yann LeCun",
+"Kostya S. Novoselov",
+"Xavier Bresson"
+],
+"abstract": "De novo crystal generation seeks to discover materials that are not merely realistic, but also stable and novel. However, most existing generative models are trained to maximize the likelihood of observed crystals, which encourages samples to stay close to known materials yet not necessarily align with the criteria that matter in discovery. Our empirical analysis shows that current crystal generative models exhibit a clear conflict between stability and novelty: samples near the observed distribution tend to retain stability but offer limited novelty, whereas samples farther from it often lose stability rapidly. This suggests that the useful region for discovering crystals that are both stable and novel is extremely narrow. To move beyond this limitation, we introduce Crys-JEPA, a joint embedding predictive architecture for crystals that learns an energy-aware latent space preserving formation-energy differences. In this space, stability assessment can be reformulated as an embedding-based comparison against accessible training crystals, reducing the reliance on expensive energy evaluation and task-specific external references. Building on Crys-JEPA, we further develop a screening-and-refinement pipeline that identifies promising generated crystals and reintroduces them to refine the generative model. On MP-20 and Alex-MP-20 datasets, we achieve improvements over baselines up to 53.8% and 72.7% on V.S.U.N. metric, respectively.",
+"published": "2026-05-14",
+"updated": "2026-05-25",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"lecun"
+],
+"seen": "2026-12-19"
+},
+{
 "id": "2605.14567",
 "title": "Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model",
 "authors": [
@@ -6942,6 +7070,65 @@
 "loureiro"
 ],
 "seen": "2026-12-18"
+},
+{
+"id": "2605.13986",
+"title": "TabPFN-3: Technical Report",
+"authors": [
+"Léo Grinsztajn",
+"Klemens Flöge",
+"Oscar Key",
+"Felix Birkel",
+"Philipp Jund",
+"Brendan Roof",
+"Mihir Manium",
+"Shi Bin Hoo",
+"Magnus Bühler",
+"Anurag Garg",
+"Dominik Safaric",
+"Jake Robertson",
+"Benjamin Jäger",
+"Simone Alessi",
+"Adrian Hayler",
+"Vladyslav Moroshan",
+"Lennart Purucker",
+"Philipp Singer",
+"Alan Arazi",
+"Julien Siems",
+"Jan Hendrik Metzen",
+"Georg Grab",
+"Nick Erickson",
+"Siyuan Guo",
+"Eliott Kalfon",
+"Simon Bing",
+"David Salinas",
+"Clara Cornu",
+"Lilly Charlotte Wehrhahn",
+"Diana Kriuchkova",
+"Kursat Kaya",
+"Lydia Sidhoum",
+"Marie Salmon",
+"Jerry Chen",
+"Madelon Hulsebos",
+"Yann LeCun",
+"Samuel Müller",
+"Bernhard Schölkopf",
+"Sauraj Gambhir",
+"Noah Hollmann",
+"Frank Hutter"
+],
+"abstract": "Tabular data underpins most high-value prediction problems in science and industry, and TabPFN has driven the foundation model revolution for this modality. Designed with feedback from our users, TabPFN-3 builds on this foundation to scale state-of-the-art performance to datasets with 1M training rows and substantially reduce training and inference time. Pretrained exclusively on synthetic data from our prior, TabPFN-3 dramatically pushes the frontier of tabular prediction and brings substantial gains on time series, relational, and tabular-text data. On the standard tabular benchmark TabArena, a forward pass of TabPFN-3 outperforms all other models, including tuned and ensembled baselines, by a significant margin, and pareto-dominates the speed/performance frontier. On more diverse datasets, TabPFN-3 ranks first on datasets with many classes, and beats 8-hour-tuned gradient-boosted-tree baselines on datasets up to 1M training rows and 200 features. TabPFN-3 introduces test-time compute scaling to tabular foundation models. Our API offering TabPFN-3-Plus (Thinking) exploits this to beat all non-TabPFN models by over 200 Elo on TabArena, rising to 420 Elo on the largest data subset, and outperforms AutoGluon 1.5 extreme while being 10x faster, without using LLMs, real data, internet search or any other model besides TabPFN. TabPFN-3 extends the capabilities of our models, enabling SOTA prediction on relational data (new SOTA foundation model on RelBenchV1) and tabular-text data (SOTA on TabSTAR via TabPFN-3-Plus); and improves existing integrations: a specialized checkpoint, TabPFN-TS-3, ranks 2nd on the time-series benchmark fev-bench, and SHAP-value computation is up to 120x faster. TabPFN-3 achieves this performance while being up to 20x faster than TabPFN-2.5. In addition, a reduced KV cache and row-chunking scale to 1M rows on one H100 with fast inference speed.",
+"published": "2026-05-13",
+"updated": "2026-11-26",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"stat.ML"
+],
+"by": [
+"lecun"
+],
+"seen": "2026-12-19"
 },
 {
 "id": "2605.13612",
@@ -7244,6 +7431,28 @@
 "lauditi"
 ],
 "seen": "2026-12-18"
+},
+{
+"id": "2605.06732",
+"title": "On Training in Imagination",
+"authors": [
+"Nadav Timor",
+"Ravid Shwartz-Ziv",
+"Micah Goldblum",
+"Yann LeCun",
+"David Harel"
+],
+"abstract": "State-of-the-art model-based reinforcement learning methods train policies on imagined rollouts. These rollouts are trajectories generated by a learned dynamics model and are scored by a learned reward model, but without querying the true environment during policy updates. We study this training paradigm by quantifying how errors in learned dynamics and reward models affect returns and policy optimization. First, we extend the analysis of Asadi et al. (2018) to MDPs with learned reward models, and derive the optimal sample allocation--the ratio of dynamics samples to reward samples that minimizes a bound on return error under power-law scaling assumptions. We identify lower Lipschitz constants of the learned dynamics, reward, and policy as a representation desideratum that tightens this bound, and we connect this perspective to the temporal-straightening objective of Wang et al. (2026). Second, we examine how policy optimization with REINFORCE tolerates noisy rewards, which are often cheaper to obtain. We show that zero-mean reward noise leaves the gradient estimator unbiased and adds at most a variance term that decreases with the number of rollouts. This introduces a practical tradeoff: given a fixed budget, should one buy more rollouts with cheaper but noisier rewards, or fewer rollouts with more expensive but less noisy rewards? We reduce this choice to a one-dimensional optimization problem and characterize the optimum.",
+"published": "2026-05-07",
+"updated": "2026-05-11",
+"primary": "cs.LG",
+"cats": [
+"cs.LG"
+],
+"by": [
+"lecun"
+],
+"seen": "2026-12-19"
 },
 {
 "id": "2605.06210",
