@@ -66,7 +66,7 @@
   },
   {
    "id": "diffusion",
-   "name": "Diffusion & flow matching"
+   "name": "Diffusion models & sampling"
   },
   {
    "id": "vae",
@@ -335,60 +335,6 @@
    "blurb": "A practical overview of self-supervised learning methods and the tricks that make them work."
   },
   {
-   "id": "song-score-blog",
-   "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
-   "authors": "Yang Song",
-   "year": 2021,
-   "url": "https://yang-song.net/blog/2021/score/",
-   "topic": "diffusion",
-   "blurb": "A long blog tutorial on score matching, Langevin sampling and score-based diffusion with SDEs."
-  },
-  {
-   "id": "luo-understanding-diffusion",
-   "title": "Understanding Diffusion Models: A Unified Perspective",
-   "authors": "Calvin Luo",
-   "year": 2022,
-   "url": "https://arxiv.org/abs/2208.11970",
-   "topic": "diffusion",
-   "blurb": "Derives diffusion models from VAEs and connects the variational and score-based views."
-  },
-  {
-   "id": "holderrieth-erives-flow-diffusion",
-   "title": "An Introduction to Flow Matching and Diffusion Models",
-   "authors": "Peter Holderrieth, Ezra Erives",
-   "year": 2025,
-   "url": "https://arxiv.org/abs/2506.02070",
-   "topic": "diffusion",
-   "blurb": "MIT course notes that build flow matching and diffusion models from ODEs and SDEs."
-  },
-  {
-   "id": "lipman-flow-matching-guide",
-   "title": "Flow Matching Guide and Code",
-   "authors": "Yaron Lipman, Marton Havasi, Peter Holderrieth, et al.",
-   "year": 2024,
-   "url": "https://arxiv.org/abs/2412.06264",
-   "topic": "diffusion",
-   "blurb": "A complete reference on flow matching, with code, from the method's main authors."
-  },
-  {
-   "id": "olah-zoom-in-circuits",
-   "title": "Zoom In: An Introduction to Circuits",
-   "authors": "Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter",
-   "year": 2020,
-   "url": "https://distill.pub/2020/circuits/zoom-in/",
-   "topic": "mi-intro",
-   "blurb": "The Distill article that set out the features-and-circuits program for reading neural networks."
-  },
-  {
-   "id": "elhage-transformer-circuits-framework",
-   "title": "A Mathematical Framework for Transformer Circuits",
-   "authors": "Nelson Elhage, Neel Nanda, Catherine Olsson, et al.",
-   "year": 2021,
-   "url": "https://transformer-circuits.pub/2021/framework/index.html",
-   "topic": "circuits",
-   "blurb": "Rewrites attention-only transformers as sums of paths, introducing the residual stream view and induction heads."
-  },
-  {
    "id": "nanda-mech-interp-glossary",
    "title": "A Comprehensive Mechanistic Interpretability Explainer & Glossary",
    "authors": "Neel Nanda",
@@ -396,15 +342,6 @@
    "url": "https://www.neelnanda.io/mechanistic-interpretability/glossary",
    "topic": "mi-intro",
    "blurb": "A long glossary that explains the core concepts and jargon of mechanistic interpretability."
-  },
-  {
-   "id": "elhage-toy-models-superposition",
-   "title": "Toy Models of Superposition",
-   "authors": "Nelson Elhage, Tristan Hume, Catherine Olsson, et al.",
-   "year": 2022,
-   "url": "https://arxiv.org/abs/2209.10652",
-   "topic": "circuits",
-   "blurb": "Shows in small models how networks store more features than dimensions, with phase diagrams for when this happens."
   },
   {
    "id": "ferrando-primer-transformer-lms",
@@ -540,6 +477,33 @@
    "url": "https://alex-damian.github.io/18-s995/",
    "topic": "dloverview",
    "blurb": "Course page with lecture notes for each class: scaling limits (random features, NTK, mean field, muP), feature learning and multi-index models, and SGD dynamics and the edge of stability."
+  },
+  {
+   "id": "lai-song-principles-diffusion",
+   "title": "The Principles of Diffusion Models",
+   "authors": "Chieh-Hsin Lai, Yang Song, Dongjun Kim, Yuki Mitsufuji, Stefano Ermon",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2510.21890",
+   "topic": "diffusion",
+   "blurb": "A book-length treatment that derives the score-based, variational and flow-based views of diffusion models from shared mathematical ideas."
+  },
+  {
+   "id": "nakkiran-step-by-step-diffusion",
+   "title": "Step-by-Step Diffusion: An Elementary Tutorial",
+   "authors": "Preetum Nakkiran, Arwen Bradley, Hattie Zhou, Madhu Advani",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2406.08929",
+   "topic": "diffusion",
+   "blurb": "A short first course on diffusion models and flow matching, for readers with no background in diffusion."
+  },
+  {
+   "id": "chewi-log-concave-sampling",
+   "title": "Log-Concave Sampling",
+   "authors": "Sinho Chewi",
+   "year": 2026,
+   "url": "https://chewisinho.github.io/main.pdf",
+   "topic": "diffusion",
+   "blurb": "A book draft on the complexity of sampling from log-concave distributions with Langevin and related algorithms."
   }
  ],
  "books": [
@@ -880,6 +844,33 @@
   }
  ],
  "blogs": [
+  {
+   "id": "olah-zoom-in-circuits",
+   "title": "Zoom In: An Introduction to Circuits",
+   "authors": "Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter",
+   "year": 2020,
+   "url": "https://distill.pub/2020/circuits/zoom-in/",
+   "topic": "circuits",
+   "blurb": "The Distill article that set out the features-and-circuits program for reading neural networks."
+  },
+  {
+   "id": "elhage-transformer-circuits-framework",
+   "title": "A Mathematical Framework for Transformer Circuits",
+   "authors": "Nelson Elhage, Neel Nanda, Catherine Olsson, et al.",
+   "year": 2021,
+   "url": "https://transformer-circuits.pub/2021/framework/index.html",
+   "topic": "circuits",
+   "blurb": "Rewrites attention-only transformers as sums of paths, introducing the residual stream view and induction heads."
+  },
+  {
+   "id": "elhage-toy-models-superposition",
+   "title": "Toy Models of Superposition",
+   "authors": "Nelson Elhage, Tristan Hume, Catherine Olsson, et al.",
+   "year": 2022,
+   "url": "https://arxiv.org/abs/2209.10652",
+   "topic": "circuits",
+   "blurb": "Shows in small models how networks store more features than dimensions, with phase diagrams for when this happens."
+  },
   {
    "id": "bricken-towards-monosemanticity",
    "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
