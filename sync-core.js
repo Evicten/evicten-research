@@ -74,6 +74,7 @@ function union(a, b) {
   // starred: keep the stars from both sides (a's time wins when both starred the same item)
   out.starred = { ...(b.starred || {}), ...(a.starred || {}) };
   out.removed = { ...(b.removed || {}), ...(a.removed || {}) };
+  out.libHidden = { ...(b.libHidden || {}), ...(a.libHidden || {}) };
   out.autoplay = a.autoplay !== undefined ? a.autoplay : b.autoplay;
   // A key with no rule above is still kept (a's value first), so a new key is never dropped.
   for (const k of KEYS) if (out[k] === undefined) out[k] = clone(a[k] !== undefined ? a[k] : b[k]);
