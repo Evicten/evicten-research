@@ -148,13 +148,7 @@ document.addEventListener('click', e => {
   if (act === 'down' && i < items.length - 1) [items[i + 1], items[i]] = [items[i], items[i + 1]];
   if (act === 'note') { const n = prompt('Note for this item (leave empty to remove):', items[i].note || ''); if (n === null) return; items[i] = { ...items[i], note: n.trim() }; }
   if (act === 'move') return openModal('move-item', { pid, iid });
-  if (act === 'section') {
-    const names = sectionNames(p);
-    const n = prompt(`Section for this item${names.length ? ` (existing: ${names.join(' · ')})` : ''}. Leave empty for none:`, items[i].section || '');
-    if (n === null) return;
-    items[i] = { ...items[i], section: n.trim() || undefined };
-    if (n.trim() && !(p.sections || []).includes(n.trim())) S.projects[pid].sections = [...(p.sections || []), n.trim()];
-  }
+  if (act === 'section') return openModal('item-section', { pid, iid });
   setItems(pid, items); render(true);
 });
 
@@ -706,6 +700,28 @@ function openModal(kind, arg) {
       const id = found?.id || (src ? 'url:' + src : 'own:' + slug(f.title.value) + '-' + Date.now().toString(36));
       const ok = addItem(f.pid.value, { id, kind: f.kind.value, title: f.title.value.trim(), authors: f.authors.value.trim(), year: +f.year.value || null, url: found?.url || (/^https?:/.test(src) ? src : ''), ...(f.note.value.trim() ? { note: f.note.value.trim() } : {}), ...(f.section.value.trim() ? { section: f.section.value.trim() } : {}) });
       if (ok) { close(); location.hash === `#/projects/${f.pid.value}` ? render(true) : (location.hash = `#/projects/${f.pid.value}`); }
+    };
+  }
+  if (kind === 'item-section') {
+    // choose a section from a list of the project's sections, or make a new one
+    const { pid, iid } = arg, p = proj(pid), it = p.items.find(i => i.id === iid);
+    const names = sectionNames(p), cur = it.section || '';
+    body.innerHTML = `<h2>Section</h2><p>${esc(it.title)}</p>
+      <form id="fSec"><div class="field"><label for="secPick">Put it in</label><select name="pick" id="secPick">
+        <option value="" ${cur ? '' : 'selected'}>No section</option>
+        ${names.map(n => `<option value="${esc(n)}" ${n === cur ? 'selected' : ''}>${esc(n)}</option>`).join('')}
+        <option value="__new">New section…</option></select></div>
+      <div class="field" id="secNewF" hidden><label for="secNew">Name of the new section</label><input name="fresh" id="secNew" placeholder="e.g. Background"></div>
+      <div class="form-actions"><button type="button" class="pill-btn" data-close>Cancel</button><button class="pill-btn primary">Save</button></div></form>`;
+    const f = $('#fSec'), showNew = () => { const on = f.pick.value === '__new'; $('#secNewF').hidden = !on; f.fresh.required = on; if (on) f.fresh.focus(); };
+    f.pick.onchange = showNew;
+    f.pick.setAttribute('autofocus', '');
+    f.onsubmit = e => {
+      e.preventDefault();
+      const name = (f.pick.value === '__new' ? f.fresh.value : f.pick.value).trim();
+      const items = proj(pid).items.map(x => x.id === iid ? { ...x, section: name || undefined } : x);
+      if (name && !(proj(pid).sections || []).includes(name)) S.projects[pid].sections = [...(proj(pid).sections || []), name];
+      setItems(pid, items); close(); render(true);
     };
   }
   if (kind === 'move-item') {
