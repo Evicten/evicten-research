@@ -54,47 +54,43 @@
   },
   {
    "id": "rmt",
-   "name": "Random matrix theory & free probability"
-  },
-  {
-   "id": "infwidth",
-   "name": "Infinite-width limits: NNGP & NTK"
-  },
-  {
-   "id": "linear",
-   "name": "Linearized networks, kernels & random features"
+   "name": "Random Matrix Theory"
   },
   {
    "id": "scaling",
-   "name": "Scaling laws"
+   "name": "Scaling Laws"
   },
   {
-   "id": "mi-intro",
-   "name": "Mechanistic interpretability: introductions"
-  },
-  {
-   "id": "circuits",
-   "name": "Transformer circuits & superposition"
-  },
-  {
-   "id": "saes",
-   "name": "Sparse autoencoders & dictionary learning"
-  },
-  {
-   "id": "attribution",
-   "name": "Attribution graphs & circuit tracing"
-  },
-  {
-   "id": "xai",
-   "name": "Interpretable machine learning"
-  },
-  {
-   "id": "infotheory",
-   "name": "Information theory"
+   "id": "kernels",
+   "name": "Kernels & Gaussian Processes"
   },
   {
    "id": "mltext",
-   "name": "General machine learning & deep learning"
+   "name": "General ML Textbooks"
+  },
+  {
+   "id": "mi",
+   "name": "Mechanistic Interpretability"
+  },
+  {
+   "id": "mi-general",
+   "name": "Overviews & open problems",
+   "parent": "mi"
+  },
+  {
+   "id": "circuits",
+   "name": "Transformer circuits & superposition",
+   "parent": "mi"
+  },
+  {
+   "id": "saes",
+   "name": "Sparse autoencoders & dictionary learning",
+   "parent": "mi"
+  },
+  {
+   "id": "attribution",
+   "name": "Attribution graphs & circuit tracing",
+   "parent": "mi"
   }
  ],
  "notes": [
@@ -365,7 +361,7 @@
    "authors": "Alex Damian",
    "year": 2026,
    "url": "https://alex-damian.github.io/18-s995/",
-   "topic": "learning",
+   "topic": "optim",
    "blurb": "Course page with lecture notes for each class: scaling limits (random features, NTK, mean field, muP), feature learning and multi-index models, and SGD dynamics and the edge of stability."
   },
   {
@@ -403,6 +399,15 @@
    "url": "https://arxiv.org/abs/1901.10416",
    "topic": "sftml",
    "blurb": "Self-contained notes on path integrals, the cumulant expansion, loop corrections and dynamical field theory, applied to networks of rate units and binary spins."
+  },
+  {
+   "id": "halverson-tasi-physics4ml",
+   "title": "TASI Lectures on Physics for Machine Learning",
+   "authors": "James Halverson",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2408.00082",
+   "topic": "sftml",
+   "blurb": "Lectures on neural network theory organized by expressivity, statistics and dynamics, including the correspondence between networks and field theories."
   }
  ],
  "books": [
@@ -556,7 +561,7 @@
    "authors": "Carl Edward Rasmussen, Christopher K. I. Williams",
    "year": 2006,
    "url": "http://gaussianprocess.org/gpml/",
-   "topic": "infwidth",
+   "topic": "kernels",
    "blurb": "The standard text on Gaussian process regression and kernels."
   },
   {
@@ -565,7 +570,7 @@
    "authors": "Bernhard Schölkopf, Alexander J. Smola",
    "year": 2002,
    "url": "https://doi.org/10.7551/mitpress/4175.001.0001",
-   "topic": "linear",
+   "topic": "kernels",
    "blurb": "The classic reference on reproducing kernel Hilbert spaces and kernel methods."
   },
   {
@@ -578,21 +583,12 @@
    "blurb": "Covers generative models (VAEs, flows, diffusion), latent-variable models and inference."
   },
   {
-   "id": "molnar-interpretable-ml",
-   "title": "Interpretable Machine Learning: A Guide for Making Black Box Models Explainable",
-   "authors": "Christoph Molnar",
-   "year": 2025,
-   "url": "https://christophm.github.io/interpretable-ml-book/",
-   "topic": "xai",
-   "blurb": "A practical guide to classical interpretability methods such as feature importance and Shapley values."
-  },
-  {
    "id": "mackay-itila",
    "title": "Information Theory, Inference, and Learning Algorithms",
    "authors": "David J. C. MacKay",
    "year": 2003,
    "url": "https://www.inference.org.uk/itila/book.html",
-   "topic": "infotheory",
+   "topic": "mltext",
    "blurb": "Links information theory, Bayesian inference and neural networks in one book."
   },
   {
@@ -601,7 +597,7 @@
    "authors": "Thomas M. Cover, Joy A. Thomas",
    "year": 2006,
    "url": "https://doi.org/10.1002/047174882X",
-   "topic": "infotheory",
+   "topic": "mltext",
    "blurb": "The standard text on entropy, mutual information and coding theorems."
   },
   {
@@ -691,7 +687,7 @@
    "authors": "Francis Bach",
    "year": 2024,
    "url": "https://www.di.ens.fr/~fbach/ltfp_book.pdf",
-   "topic": "learning",
+   "topic": "optim",
    "blurb": "A modern learning theory text covering kernels, random features, neural networks and optimization; free PDF."
   },
   {
@@ -738,7 +734,7 @@
    "authors": "Lee Sharkey, Bilal Chughtai, Joshua Batson, et al.",
    "year": 2025,
    "url": "https://arxiv.org/abs/2501.16496",
-   "topic": "mi-intro",
+   "topic": "mi-general",
    "blurb": "A field-wide survey of open methodological and conceptual problems in mechanistic interpretability."
   }
  ],

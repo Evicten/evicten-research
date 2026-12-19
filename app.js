@@ -284,6 +284,21 @@ const LIB_TABS = [['', 'notes', 'Lecture notes', 'notes'], ['books', 'book', 'Te
 // topic ids from before the topics were split, so that entries you added earlier still land somewhere sensible
 const OLD_TOPIC = { statphys: 'smlearn', highdim: 'hdprob', dltheory: 'dloverview', scaling: 'scaling', unsup: 'diffusion', interp: 'mi-intro', mlfound: 'mltext', physics: 'statmech' };
 let showHidden = false;
+const openParents = new Set(); // parent topics (e.g. Mechanistic Interpretability) that are expanded on this visit
+// The topic sections of a Lecture notes tab. A topic with a "parent" goes inside a collapsible section for that parent.
+function libSections(groups, row) {
+  const sec = ([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`;
+  const out = [], done = new Set();
+  for (const g of groups) {
+    const p = g[0].parent; if (!p) { out.push(sec(g)); continue; }
+    if (done.has(p)) continue; done.add(p);
+    const kids = groups.filter(x => x[0].parent === p), n = kids.reduce((a, x) => a + x[1].length, 0);
+    const pt = LIB.topics.find(t => t.id === p) || { id: p, name: p };
+    out.push(`<details class="lib-parent" data-parent="${esc(p)}" ${openParents.has(p) ? 'open' : ''}><summary><h2>${esc(pt.name)}</h2><span class="quiet">${n}</span></summary>${kids.map(sec).join('')}</details>`);
+  }
+  return out.join('');
+}
+document.addEventListener('toggle', e => { const d = e.target; if (d.classList?.contains('lib-parent')) { if (d.open) openParents.add(d.dataset.parent); else openParents.delete(d.dataset.parent); } }, true);
 function pageNotes(which = '') {
   const tab = LIB_TABS.find(t => t[0] === which) || LIB_TABS[0], kind = tab[1];
   setTitle(tab[2]);
@@ -314,7 +329,7 @@ function pageNotes(which = '') {
     <div class="page-head"><div><h1>Lecture notes</h1></div>
       <div class="watch-actions"><button class="pill-btn" data-open="add-lib" data-arg="${kind}">+ Add ${tab[3]}</button></div></div>
     <div class="seg">${LIB_TABS.map(t => `<a class="${t === tab ? 'on' : ''}" href="#/notes${t[0] ? '/' + t[0] : ''}">${t[2]}</a>`).join('')}</div>
-    ${groups.length ? groups.map(([t, l]) => `<section class="lib-topic" id="t-${t.id}"><h2>${esc(t.name)}</h2>${l.map(row).join('')}</section>`).join('')
+    ${groups.length ? libSections(groups, row)
       : `<div class="empty"><h3>Nothing here yet</h3><p>Add ${tab[3]} with <b>+ Add</b>, or ask Claude to fill this list.</p></div>`}
     ${hidden.length ? `<div class="lib-removed"><button class="link-btn" data-showhidden>${showHidden ? 'Hide' : 'Show'} ${hidden.length} removed</button>
       ${showHidden ? hidden.map(hiddenRow).join('') : ''}</div>` : ''}
