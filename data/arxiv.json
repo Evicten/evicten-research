@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "failed": [],
 "papers": [
 {
@@ -7724,61 +7724,6 @@
 ],
 "by": [
 "jdlee"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2604.21691",
-"title": "There Will Be a Scientific Theory of Deep Learning",
-"authors": [
-"Jamie Simon",
-"Daniel Kunin",
-"Alexander Atanasov",
-"Enric Boix-Adserà",
-"Blake Bordelon",
-"Jeremy Cohen",
-"Nikhil Ghosh",
-"Florentin Guth",
-"Arthur Jacot",
-"Mason Kamb",
-"Dhruva Karkada",
-"Eric J. Michaud",
-"Berkan Ottlik",
-"Joseph Turnbull"
-],
-"abstract": "In this paper, we make the case that a scientific theory of deep learning is emerging. By this we mean a theory which characterizes important properties and statistics of the training process, hidden representations, final weights, and performance of neural networks. We pull together major strands of ongoing research in deep learning theory and identify five growing bodies of work that point toward such a theory: (a) solvable idealized settings that provide intuition for learning dynamics in realistic systems; (b) tractable limits that reveal insights into fundamental learning phenomena; (c) simple mathematical laws that capture important macroscopic observables; (d) theories of hyperparameters that disentangle them from the rest of the training process, leaving simpler systems behind; and (e) universal behaviors shared across systems and settings which clarify which phenomena call for explanation. Taken together, these bodies of work share certain broad traits: they are concerned with the dynamics of the training process; they primarily seek to describe coarse aggregate statistics; and they emphasize falsifiable quantitative predictions. We argue that the emerging theory is best thought of as a mechanics of the learning process, and suggest the name learning mechanics. We discuss the relationship between this mechanics perspective and other approaches for building a theory of deep learning, including the statistical and information-theoretic perspectives. In particular, we anticipate a symbiotic relationship between learning mechanics and mechanistic interpretability. We also review and address common arguments that fundamental theory will not be possible or is not important. We conclude with a portrait of important open directions in learning mechanics and advice for beginners. We host further introductory materials, perspectives, and open questions at learningmechanics.pub.",
-"published": "2026-04-23",
-"updated": "2026-11-11",
-"primary": "stat.ML",
-"cats": [
-"stat.ML",
-"cs.LG"
-],
-"by": [
-"bordelon"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2604.21215",
-"title": "The Recurrent Transformer: Greater Effective Depth and Efficient Decoding",
-"authors": [
-"Costin-Andrei Oncescu",
-"Depen Morwani",
-"Samy Jelassi",
-"Alexandru Meterez",
-"Mujin Kwun",
-"Sham Kakade"
-],
-"abstract": "Transformers process tokens in parallel but are temporally shallow: at position $t$, each layer attends to key-value pairs computed based on the previous layer, yielding a depth capped by the number of layers. Recurrent models offer unbounded temporal depth but suffer from optimization instability and historically underutilize modern accelerators. We introduce the Recurrent Transformer, a simple architectural change where each layer attends to key-value pairs computed off its own activations, yielding layerwise recurrent memory while preserving standard autoregressive decoding cost. We show that the architecture can emulate both (i) a conventional Transformer and (ii) token-to-token recurrent updates under mild assumptions, while avoiding optimization instability. Naively, prefill/training appears bandwidth-bound with effective arithmetic intensity near $1$ because keys and values are revealed sequentially; we give an exact tiling-based algorithm that preserves the mathematical computation while reducing HBM traffic from $Θ(N^2)$ to $Θ(N\\log N)$, increasing effective arithmetic intensity to $Θ(N/\\log N)$ for sequence length $N$. On 150M and 300M parameter C4 pretraining, Recurrent Transformers improve cross-entropy over a parameter-matched Transformer baseline and achieve the improvement with fewer layers (fixed parameters), suggesting that recurrence can trade depth for width, thus reducing KV cache memory footprint and inference latency.",
-"published": "2026-04-23",
-"updated": "2026-04-23",
-"primary": "cs.LG",
-"cats": [
-"cs.LG"
-],
-"by": [
-"meterez"
 ],
 "seen": "2026-12-18"
 }
