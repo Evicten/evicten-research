@@ -1,7 +1,51 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "failed": [],
 "papers": [
+{
+"id": "2612.30682",
+"title": "Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs",
+"authors": [
+"Colin Sandon",
+"Kirill Brilliantov",
+"Denys Pushkin",
+"Samy Bengio",
+"Emmanuel Abbe"
+],
+"abstract": "The use of intermediate planning steps can significantly enhance the reasoning of LLMs. Two fundamental questions now arise: (1) how can models learn such latent steps when training data lacks explicit annotations or rewards for them, and (2) are these steps necessary at all, or can alternative or scaled training strategies with standard LLMs suffice? These questions are especially critical in scientific discovery, where abstract concepts are to be uncovered from specific solutions, and in long-horizon assistance tasks, where execution traces may mask the coordinating strategy. The key object of interest here is the latent solution strategy that renders a solution easier to generate. Whether a conventional plan, task decomposition, or proof strategy, we refer to such an algorithmic latent variable as a plan. This paper conducts a foundational study on models generating and conditioning on such latent plans. We first formalize the structural gap between planless and planning autoregressive models (such as LRMs with retained chain-of-thought). We prove a strong computational separation between these, showing that planless models cannot solve certain tasks in poly-time that planning models can. This gap cannot be bridged by better training strategies such as curriculum learning, unlike star-graph traversal. Planning models are thus strictly necessary for efficient reasoning. We then address the key challenge of learning latent plans without direct supervision. We introduce Abstractor--Planner--Executor Systems (APEs), which train three LLMs in a coordinated manner to abstract actionable plans from solution traces. We establish a formal separation between APEs and single LLMs: on a clique detection task, APEs learn the target solution distribution in poly-time, whereas poly-sized planless LLMs fail under computational hardness assumptions. Experiments validate this result.",
+"published": "2026-12-18",
+"updated": "2026-12-18",
+"primary": "cs.AI",
+"cats": [
+"cs.AI"
+],
+"by": [
+"abbe"
+],
+"seen": "2026-12-21"
+},
+{
+"id": "2612.30255",
+"title": "A Frontier de Sitter model in M theory",
+"authors": [
+"G. Bruno De Luca",
+"Eva Silverstein",
+"Gonzalo Torroba"
+],
+"abstract": "We present an explicit de Sitter model in M theory developed with a frontier OpenAI model. It incorporates key contributions to the human literature from multiple research groups, put together cleanly in a novel way by AI. Stabilization is two-tiered, working throughout with internal fields matched consistently to local sources. First the negative tension of OM5 planes nearly cancels the positive energies of a negatively curved twisted torus and the flux required by the localized OM5 charge. Additional flux, negative Casimir energy and $E_8$ wall magnetic energy then compete with the small remainder. Using standard EFT -- power counting and assumptions on local source matching and response -- we find a metastable de Sitter minimum at large radius, with cosmological constant $Λ/M_4^2\\simeq 7\\times10^{-35}$. Curvatures and field strengths are weak outside the OM5 cores, which are governed by local supersymmetry. To analyze the stability in KK directions, we developed strategies for simplifying the Hessian analysis incorporating the necessary warp-factor constraint, eliciting physically rigorous reasoning from the mathematically rigorous AI model. It used these strategies to bound residual forces and Hessian components through a KK scale $0.12/\\ell_{11}$, finding stability: ``Under the stated assumptions on local source matching and M-theory EFT power counting, we show that the four-dimensional effective potential has a positive local minimum. After solving the warp-factor constraint and allowing the inhomogeneous fields to relax, the estimated corrections are small enough to preserve the energy well.'' We provide simpler by-hand estimates of residual forces and systematically analyze the model's insensitivity to irrelevant operators, finding robustness for a wide range of Wilson coefficients. We supply Python code for numerics and Lean verification of wall vector bundle properties.",
+"published": "2026-12-18",
+"updated": "2026-12-18",
+"primary": "hep-th",
+"cats": [
+"hep-th",
+"astro-ph.CO",
+"hep-ph"
+],
+"by": [
+"silverstein"
+],
+"seen": "2026-12-21"
+},
 {
 "id": "2612.29433",
 "title": "Imaging spin-glass formation one flip at a time",
@@ -4788,9 +4832,9 @@
 "authors": [
 "Marylou Gabrié"
 ],
-"abstract": "Sampling high-dimensional probability distributions is a central task in scientific computing, with applications ranging from Bayesian inference to statistical physics and molecular simulation. Despite decades of methodological developments, two major challenges remain: scaling to high dimensions and efficiently exploring multimodal distributions characterized by metastable states. Classical approaches such as Markov chain Monte Carlo, tempering methods, or enhanced sampling based on collective variables have achieved major successes, but they also face intrinsic limitations. This tutorial review explores a new paradigm that has recently emerged at the interface of machine learning and computational statistical physics: the use of generative models as tools for sampling. In this context, models such as normalizing flows and diffusion models are not used in their traditional data-driven setting, but rather as flexible probabilistic models that can assist the sampling of distributions known only up to a normalization constant. This manuscript reviews the early development of this rapidly evolving field and discusses several methodological directions, including exact samplers based on generative models and strategies to train such models in the absence of data. While an exhaustive survey of the literature is not attempted, we present a selection of key ideas and methods, along with a discussion of their strengths and limitations. The review is intended to be an accessible tutorial for both physics and machine learning audiences, and it aims to provide a starting point for researchers interested in exploring this exciting area of research.",
+"abstract": "Sampling high-dimensional probability distributions is a central task in scientific computing, with applications ranging from Bayesian inference to statistical physics and molecular simulation. Despite decades of methodological developments, two major challenges remain: scaling to high dimensions and efficiently exploring multimodal distributions characterized by metastable states. Classical approaches such as Markov chain Monte Carlo, tempering methods, or enhanced sampling based on collective variables have achieved major successes, but they also face intrinsic limitations. This tutorial review explores a new paradigm that has recently emerged at the interface of machine learning and computational statistical physics: the use of generative models as tools for sampling. In this context, models such as normalizing flows and diffusion models are not used in their traditional data-driven setting, but rather as flexible probabilistic models that can assist the sampling of distributions known only up to a normalization constant. This manuscript reviews the early development of this rapidly evolving field and discusses several methodological directions, including exact samplers based on generative models and strategies to train such models in the absence of data. While an exhaustive survey of the literature is not attempted, we present a selection of key ideas and methods, along with a discussion of their strengths and limitations. The review is intended to be an accessible tutorial for both physics and machine learning audiences, and it aims to provide a starting point for researchers interested in exploring this area of research.",
 "published": "2026-08-07",
-"updated": "2026-08-07",
+"updated": "2026-12-18",
 "primary": "stat.ML",
 "cats": [
 "stat.ML",
@@ -7701,29 +7745,6 @@
 ],
 "by": [
 "bietti"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2604.22951",
-"title": "The Power of Power Law: Asymmetry Enables Compositional Reasoning",
-"authors": [
-"Zixuan Wang",
-"Xingyu Dang",
-"Jason D. Lee",
-"Kaifeng Lyu"
-],
-"abstract": "Natural language data follows a power-law distribution, with most knowledge and skills appearing at very low frequency. While a common intuition suggests that reweighting or curating data towards a uniform distribution may help models better learn these long-tail skills, we find a counterintuitive result: across a wide range of compositional reasoning tasks, such as state tracking and multi-step arithmetic, training under power-law distributions consistently outperforms training under uniform distributions. To understand this advantage, we introduce a minimalist skill-composition task and show that learning under a power-law distribution provably requires significantly less training data. Our theoretical analysis reveals that power law sampling induces a beneficial asymmetry that improves the pathological loss landscape, which enables models to first acquire high-frequency skill compositions with low data complexity, which in turn serves as a stepping stone to efficiently learn rare long-tailed skills. Our results offer an alternative perspective on what constitutes an effective data distribution for training models.",
-"published": "2026-04-24",
-"updated": "2026-07-08",
-"primary": "cs.AI",
-"cats": [
-"cs.AI",
-"cs.CL",
-"cs.LG"
-],
-"by": [
-"jdlee"
 ],
 "seen": "2026-12-18"
 }
