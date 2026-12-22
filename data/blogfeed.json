@@ -105,6 +105,11 @@
  ],
  "learningmechanics": [
   {
+   "title": "Reflections on one year of learning mechanics",
+   "url": "https://learningmechanics.pub/reflections-2026",
+   "date": "2026-12-12"
+  },
+  {
    "title": "A tutorial on multi-index models: how neural networks learn features",
    "url": "https://learningmechanics.pub/multi-index-feature-learning",
    "date": "2026-12-11"
