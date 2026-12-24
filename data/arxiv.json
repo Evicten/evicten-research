@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "failed": [],
 "papers": [
 {
@@ -495,6 +495,7 @@
 "Maria Marchenko",
 "Bernhard Stadlbauer",
 "Quercus Hernández",
+"Markus Hennerbichler",
 "Nathan Simpson",
 "Léo Cotteleer",
 "Colin Bonatti",
@@ -622,6 +623,8 @@
 "Hugo Germain",
 "Hugo Thimonier",
 "Hugo Venturini",
+"Hyeonju Lee",
+"Hyunwoo Oh",
 "Iliass Lasri",
 "Ilyas Oulkadda",
 "Jacques Sun",
@@ -691,6 +694,7 @@
 "Matthieu André",
 "Matthieu Dinot",
 "Matthieu Futeral",
+"Maurits Bleeker",
 "Mauro Comi",
 "Max Mynter",
 "Maxim Hugo Berman",
@@ -726,6 +730,7 @@
 "Olivier Koch",
 "Parag Jain",
 "Patricia Wang",
+"Patrick Blies",
 "Patrick von Platen",
 "Patryk Saffer",
 "Paul Jacob",
@@ -733,6 +738,7 @@
 "Paul Wambergue",
 "Paula Kurylowicz",
 "Pavankumar Reddy Muddireddy",
+"Pavel Kuksa",
 "Philippe Formont",
 "Philippe Pinel",
 "Philomène Chagniot",
@@ -752,7 +758,9 @@
 "Raphaël Balouka",
 "Raphael Rialland",
 "Raul Perez Pelaez",
+"Reinhard Sonnleitner",
 "Rémi Delacourt",
+"Richard Kurle",
 "Rishi Shah",
 "Rob Romijnders",
 "Rohan Shah",
@@ -774,8 +782,10 @@
 "Sandeep Suresh Cranganore",
 "Sarthak Mittal",
 "Saskia Marie Adaime",
+"Scott Matthews",
 "Sean Cha",
 "Sebastian Kaltenbach",
+"Seungjae Jung",
 "Shashwat Verma",
 "Sherif Waly",
 "Shrimai Prabhumoye",
@@ -859,7 +869,7 @@
 ],
 "abstract": "Explicit finite-element analysis is the main tool for assessing crash safety in vehicle development. Simulations reduce the need for physical crash tests, but they remain expensive. A single full-vehicle run takes hours or days on hundreds to thousands of CPU cores, and tens of thousands of virtual crash tests are needed before a new vehicle reaches production. AI models that approximate the solver output in seconds rather than hours would enable engineers to accelerate this development cycle by orders of magnitude. We introduce \\emph{Crashtral}, the first foundation model for frontal full-vehicle crash simulation. It generalizes across vehicles and across their variations in shape, materials, and part thicknesses. As with large language models, this generalization is unlocked by data and scale. We train on the largest crash dataset to date, with 55k simulations (40k for pretraining), and find that generalization emerges as the model grows: with enough capacity, a single Crashtral model outperforms per-vehicle specialists at equal compute. Crashtral is based on the \\emph{Armadillo} architecture, a novel multi-scale transformer using geodesic patches, which advances the accuracy--compute Pareto frontier beyond previous state-of-the-art architectures. In industrial settings, AI models are limited by data. Each new vehicle or mesh resolution requires new simulations to train on. On meshes ten times finer than in pretraining, close to industrial fidelity, fine-tuning Crashtral reaches 3\\% relative error with $18\\times$ fewer simulations than training from scratch. The more vehicle designs Crashtral is pretrained on, the more data-efficient fine-tuning becomes, opening a scalable path toward crash simulation models for industrial use.",
 "published": "2026-12-02",
-"updated": "2026-12-02",
+"updated": "2026-12-23",
 "primary": "cs.LG",
 "cats": [
 "cs.LG",
@@ -7048,7 +7058,7 @@
 ],
 "abstract": "Can language-pretrained transformers become effective time-series forecasters, and why? In this paper, we show that cross-modal transfer arises because language pretraining preconditions time series training with a reusable manifold. A linear probe on frozen LLM states decodes realistic time-series trajectories without paired supervision, and retrieval in this projected space yields competitive forecasts, showing that structure and dynamics exist before finetuning. Pretrained initialization also improves optimization, producing coherent gradients and a highly anisotropic loss landscape unlike random initialization. Finetuning then acts as low-dimensional alignment, reusing existing directions rather than learning temporal primitives from scratch, as evidenced by low-rank updates, subspace alignment, and shared features for periodicity, trend, and repetition. Together, these results support a geometric account of LLM-to-time-series transfer: language pretraining builds the manifold, and finetuning projects numerical dynamics onto task-relevant directions.",
 "published": "2026-05-19",
-"updated": "2026-05-19",
+"updated": "2026-12-22",
 "primary": "cs.LG",
 "cats": [
 "cs.LG",
@@ -7785,56 +7795,6 @@
 ],
 "by": [
 "hanin"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2604.24506",
-"title": "MIMIC: A Generative Multimodal Foundation Model for Biomolecules",
-"authors": [
-"Siavash Golkar",
-"Jake Kovalic",
-"Irina Espejo Morales",
-"Samuel Sledzieski",
-"Minhuan Li",
-"Ksenia Sokolova",
-"Geraud Krawezik",
-"Alberto Bietti",
-"Claudia Skok Gibbs",
-"Roman Klypa",
-"Shengwei Xiong",
-"Amy Crawford",
-"Francois Lanusse",
-"Liam Parker",
-"Kyunghyun Cho",
-"Miles Cranmer",
-"Tom Hehir",
-"Michael McCabe",
-"Lucas Meyer",
-"Rudy Morel",
-"Payel Mukhopadhyay",
-"Mariel Pettee",
-"Helen Qu",
-"Jeff Shen",
-"David Fouhey",
-"Hadi Sotoudeh",
-"Vikram Mulligan",
-"Pilar Cossio",
-"Sonya M. Hanson",
-"Alisha N. Jones",
-"Olga G. Troyanskaya",
-"Shirley Ho"
-],
-"abstract": "Biological function emerges from coupled constraints across sequence, structure, regulation, evolution, and cellular context, yet most biological foundation models are trained on one modality or for a fixed forward task. We trained MIMIC, a generative multimodal foundation model, on LORE, our newly curated dataset aligning nucleic acid, protein, evolutionary, structural, regulatory, and semantic/contextual modalities in partially observed biomolecular states. From any subset of observed modalities, its split-track encoder-decoder reconstructs or generates missing state components across the genome, transcriptome, and proteome. Multimodal inputs consistently improve sequence reconstruction over sequence-only inputs. MIMIC's learned representations enable state-of-the-art results on downstream RNA and protein tasks. Its joint generative model enables isoform-aware inference, improving on its state-of-the-art splicing predictions. It accurately predicts nucleotide-specific DMS reactivity and guides RNA secondary structure prediction, outperforming conventional minimum free-energy folding. MIMIC uses evolutionary and structural signals to identify corrective edits for a clinically relevant splice-disrupting HBB mutation. In vitro splicing assays validate MIMIC-designed sequences that restore wild-type splicing while retaining the pathogenic mutation, consistent with RNA structural context and established splice-site scoring. For PD-L1 and hACE2, binding-site shape and surface chemistry jointly guide design of diverse, high-confidence protein sequences with strong in silico support for target binding. MIMIC models assay-dependent RNA chemical probing with experimental context as semantic input rather than a fixed output. MIMIC's aligned generative approach offers a strong foundation for unifying representation learning, conditional prediction, and constrained biomolecular design in one model.",
-"published": "2026-04-27",
-"updated": "2026-12-02",
-"primary": "cs.AI",
-"cats": [
-"cs.AI",
-"cs.LG"
-],
-"by": [
-"bietti"
 ],
 "seen": "2026-12-18"
 }
