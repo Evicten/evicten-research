@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "failed": [],
 "papers": [
 {
@@ -7773,28 +7773,6 @@
 ],
 "by": [
 "bach"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2604.27077",
-"title": "Learning Rate Transfer in Normalized Transformers",
-"authors": [
-"Boris Shigida",
-"Boris Hanin",
-"Andrey Gromov"
-],
-"abstract": "The Normalized Transformer, or nGPT (arXiv:2410.01131) achieves impressive training speedups and does not require weight decay or learning rate warmup. However, despite having hyperparameters that explicitly scale with model size, we observe that nGPT does not exhibit learning rate transfer across model dimension and token horizon. To rectify this, we combine numerical experiments with a principled use of alignment exponents (arXiv:2407.05872) to revisit and modify the $μ$P approach to hyperparameter transfer (arXiv:2011.14522). The result is a novel nGPT parameterization we call $ν$GPT. Through extensive empirical validation, we find $ν$GPT exhibits learning rate transfer across width, depth, and token horizon.",
-"published": "2026-04-29",
-"updated": "2026-05-01",
-"primary": "cs.LG",
-"cats": [
-"cs.LG",
-"cs.AI",
-"stat.ML"
-],
-"by": [
-"hanin"
 ],
 "seen": "2026-12-18"
 }
