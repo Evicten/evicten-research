@@ -1,7 +1,51 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "failed": [],
 "papers": [
+{
+"id": "2612.45123",
+"title": "Sampling from the antiferromagnetic Potts model via masked diffusions and belief propagation",
+"authors": [
+"Brice Huang",
+"Rupert Li",
+"Andrea Montanari"
+],
+"abstract": "Masked diffusions provide a general scheme for sampling high-dimensional discrete distributions, using an oracle that approximates the conditional distribution of each coordinate given previously sampled coordinates. We apply this approach to the problem of sampling low-temperature configurations of the $q$-state antiferromagnetic Potts model on the sparse random graph $G\\sim \\mathcal{G}(N,γ/N)$. We use a finite-window oracle to approximate the conditional marginals, implemented via $O(1)$ iterations of belief propagation. This results in an algorithm with complexity $O(N)$. We prove that the algorithm succeeds with high probability if $γ\\le q(\\log q -c_1)$, and fails for $γ\\ge q(\\log q +c_2)$, for suitable ($q$-independent) constants $c_1,c_2$. Our proofs make use of general theorems from our companion paper (arXiv:2612.06473). These theorems establish that failure/success of masked diffusions (for a general class of Gibbs measures on random graphs) are asymptotically equivalent to reconstruction/non-reconstruction in an associated tree model, in which a fraction of the vertices is unmasked (`pinned'). This reconstruction phase transition can also be interpreted as divergence of a `point-to-set' correlation length. In particular, we establish that the threshold for masked diffusion is close to, but separated from, the tree `reconstruction/dynamical threshold' $γ_{r}(q)=q(\\log q+\\log\\log q+O(1))$, which is believed to coincide with the threshold for polynomial-time sampling.",
+"published": "2026-12-28",
+"updated": "2026-12-28",
+"primary": "math.PR",
+"cats": [
+"math.PR",
+"stat.ML"
+],
+"by": [
+"montanari"
+],
+"seen": "2026-12-29"
+},
+{
+"id": "2612.42330",
+"title": "The Do-No-Harm Contract: Towards Modular Updating in Machine Learning Pipelines",
+"authors": [
+"Axel Benyamine",
+"Eugène Berta",
+"Alain Durmus",
+"Francis Bach",
+"Michael I. Jordan"
+],
+"abstract": "Machine learning systems are increasingly assembled into pipelines, particularly in agentic systems, where the outputs of one model are consumed by other models and by decision makers. Each module in such a pipeline is updated on its own schedule, often silently, and an update that improves a module by its own metric can degrade the systems that depend on it. We study this general problem in an idealized setting involving a module that issues probabilistic forecasts that are used by downstream decision makers that the forecaster neither sees nor controls. We ask when the forecaster can update its model without harming any of these users, and how it can check this on its own data. We model each user as an agent who knows how the forecast quantity and her own side information generate her target, trusts the forecast, and takes the optimal action it induces. Every such downstream problem induces a proper scoring rule on the forecast, so that the user's expected loss splits into a calibration and a refinement term for a score the forecaster does not know. Asking the new forecast to be calibrated controls the first term. For the second, the exact requirement is Blackwell dominance, which is hard to check from data. Because the new forecast is built by a team that has access to the old one, we can ask for a stronger requirement that can be checked on data. We derive a do-no-harm contract: a single equality stating that the new forecast is the conditional law of the outcome given both forecasts and the side information. It guarantees that no user is worse off, and the side information can be dropped when it adds nothing about the forecast quantity beyond the two forecasts. Violations of the contract can be detected with any strictly proper score, and an approximate version can be certified from samples for restricted classes of users.",
+"published": "2026-12-25",
+"updated": "2026-12-25",
+"primary": "cs.LG",
+"cats": [
+"cs.LG",
+"stat.ML"
+],
+"by": [
+"bach"
+],
+"seen": "2026-12-29"
+},
 {
 "id": "2612.36122",
 "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
@@ -7539,7 +7583,7 @@
 ],
 "abstract": "Stein Variational Gradient Descent (SVGD) is a deterministic interacting-particle method for sampling from a target probability measure given access to its score function. In the mean-field and continuous-time limit, it is known that the flow converges weakly toward the target, but no quantitative rate is known for the last iterate. In this paper, we establish quantitative local convergence in strong norms for this dynamics, when the interaction kernel is of Riesz type on the $d$-dimensional torus. Specifically, assuming that the initial density and the target are smooth and close in $L^2$-norm, we obtain explicit polynomial convergence rates in $L^2$-norm that depend on the dimension and on the regularity parameters of the kernel, the initialization and the target. We further show that these rates are sharp in certain regimes, and support the theory with numerical experiments. In the edge case of kernels with a Coulomb singularity, we recover the global exponential convergence result established in prior work. Our analysis is inspired by recent results on Wasserstein gradient flows of kernel mean discrepancies.",
 "published": "2026-05-10",
-"updated": "2026-05-10",
+"updated": "2026-12-28",
 "primary": "stat.ML",
 "cats": [
 "stat.ML",
