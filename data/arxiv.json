@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "failed": [],
 "papers": [
 {
@@ -6685,14 +6685,14 @@
 },
 {
 "id": "2606.05217",
-"title": "The Score Hamiltonian: Mapping Diffusion Models to Adiabatic Transport",
+"title": "The Score Hamiltonian: Mapping Diffusion to Adiabatic Transport",
 "authors": [
 "Peter Halmos",
 "Boris Hanin"
 ],
-"abstract": "We exhibit an exact correspondence between sampling with score-based diffusion models and adiabatic transport of ground states for a family of Schrödinger operators we call Score Hamiltonians, built from the learned score's quantum potential. We obtain novel density reconstruction bounds and principled annealing schedules via adiabatic theorems for Fokker-Planck equations with time-varying potentials. We find the fundamental limit of sampling is set by the ratio of squared score-matching error to Score Hamiltonian spectral gap - the inverse Poincaré constant of the data density.",
+"abstract": "We establish an exact correspondence between annealed Langevin sampling and adiabatic transport of ground states for a family of Schrödinger operators we call Score Hamiltonians, built from the learned score's quantum potential. This correspondence yields adiabatic tracking bounds for Fokker-Planck equations with time-varying potentials. We introduce Adiabatic Langevin dynamics with an annealing schedule that minimizes the resulting supremum tracking bound, and establish a quasi-steady lower bound matching the leading-order lag. We then apply this framework to sampling with learned scores in score-based diffusion models. For conservative learned scores, the squared total variation error in the adiabatic limit is bounded by the squared score-matching error divided by the Score Hamiltonian spectral gap, equal to the inverse Poincaré constant of the data density. A family of examples attains the terminal reconstruction bound up to constants for small errors, certifying that the bounds are sharp.",
 "published": "2026-05-28",
-"updated": "2026-07-28",
+"updated": "2026-12-30",
 "primary": "math-ph",
 "cats": [
 "math-ph",
