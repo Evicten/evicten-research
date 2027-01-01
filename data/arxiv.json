@@ -1,7 +1,29 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "failed": [],
 "papers": [
+{
+"id": "2612.49180",
+"title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
+"authors": [
+"Ryohei Kobayashi",
+"Maissam Barkeshli"
+],
+"abstract": "The Lieb-Schultz-Mattis (LSM) theorem forces a one-dimensional spin chain to remain gapless when its symmetries are unbroken. We show that the LSM anomaly places a lower bound on the central charge of a rational conformal field theory (CFT) describing the symmetric gapless state. We consider a translation-invariant spin chain with onsite $\\mathbb Z_n\\times\\mathbb Z_n$ symmetry with a primitive projective representation per unit cell. For $n$ a prime power, we prove that a unitary rational CFT matching this anomaly with a unique vacuum must satisfy $c\\ge n-1$. When $n=2$, this bound applies to generic unitary CFTs without the assumption of rationality. The proof combines anomaly-enforced degeneracies in twisted sectors with the modular properties of CFT characters. The $SU(n)_1$ Wess-Zumino-Witten theory saturates the bound. We also derive central charge bounds for more general finite-group anomalies that enforce multiplets in twisted sectors.",
+"published": "2026-12-30",
+"updated": "2026-12-30",
+"primary": "cond-mat.str-el",
+"cats": [
+"cond-mat.str-el",
+"hep-th",
+"math-ph",
+"quant-ph"
+],
+"by": [
+"barkeshli"
+],
+"seen": "2027-01-01"
+},
 {
 "id": "2612.45123",
 "title": "Sampling from the antiferromagnetic Potts model via masked diffusions and belief propagation",
@@ -7752,27 +7774,6 @@
 ],
 "by": [
 "jdlee"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2605.04266",
-"title": "Explaining and Preventing Alignment Collapse in Iterative RLHF",
-"authors": [
-"Etienne Gauthier",
-"Francis Bach",
-"Michael I. Jordan"
-],
-"abstract": "Reinforcement learning from human feedback (RLHF) typically assumes a static or non-strategic reward model (RM). In iterative deployment, however, the policy generates the data on which the RM is retrained, creating a feedback loop. Building on the Stackelberg game formulation of this interaction, we derive an analytical decomposition of the policy's true optimization gradient into a standard policy gradient and a parameter-steering term that captures the policy's influence on the RM's future parameters. We show that standard iterative RLHF, which drops this steering term entirely, suffers from alignment collapse: the policy systematically exploits the RM's blind spots, producing low-quality, high-reward outputs whose feedback reinforces the very errors it exploits. To mitigate this, we propose foresighted policy optimization (FPO), a mechanism-design intervention that restores the missing steering term by regularizing the policy's parameter-steering effect on RM updates. We instantiate FPO via a scalable first-order approximation and demonstrate that it prevents alignment collapse on both controlled environments and an LLM alignment pipeline using Llama-3.2-1B.",
-"published": "2026-05-05",
-"updated": "2026-11-07",
-"primary": "cs.LG",
-"cats": [
-"cs.LG",
-"stat.ML"
-],
-"by": [
-"bach"
 ],
 "seen": "2026-12-18"
 }
