@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "failed": [],
 "papers": [
 {
@@ -7706,74 +7706,6 @@
 ],
 "by": [
 "epaquette"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2605.05357",
-"title": "Small Vacuum Energy and Tunneling in a Modified Bousso-Polchinski Model",
-"authors": [
-"James Halverson",
-"Justin Khoury",
-"Cody Long"
-],
-"abstract": "We propose a simplified model for the cosmological constant in string theory flux vacua motivated by type IIB and F-theory compactifications. Relative to the Bousso-Polchinski model, small vacuum energy spacing occurs in thin wafers rather than thin shells. The model is applied to the entire Schöller-Skarke database of Calabi-Yau fourfolds, which exhibit $532,600,483$ distinct sets of Hodge numbers. The overwhelming majority of those ($99.95\\%$ percent for some choices of parameters) exhibit a vacuum energy spacing of~$10^{-120}$ in Planck units or smaller. Brown-Teitelboim membrane nucleation transitions can populate this landscape of flux vacua. In the thin-wall approximation, and ignoring gravitational corrections, we find that the bubble transitions are always dominated by giant leaps in flux space. The age of the universe places a bound on Calabi-Yau topology that is satisfied for the entire Schöller-Skarke database.",
-"published": "2026-05-06",
-"updated": "2026-05-06",
-"primary": "hep-th",
-"cats": [
-"hep-th",
-"astro-ph.CO",
-"gr-qc"
-],
-"by": [
-"halverson"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2605.05336",
-"title": "Wormholes and the imaginary distance bound",
-"authors": [
-"Juan Maldacena",
-"Alexander Maloney",
-"Brian McPeak"
-],
-"abstract": "Some of the simplest wormhole solutions involve massless scalar fields that take imaginary values. Massless fields can be interpreted as coupling constants in asymptotically flat or asymptotically AdS gravity theories. We argue that wormhole effects imply an imaginary distance bound, an upper limit for the analytic continuation of the theory to imaginary values of these couplings. In string theory examples, we find explicit effects that render the low-energy theory invalid either before or precisely at this wormhole limit. We argue that the existence of such effects enforcing the distance bound is a general feature of string theories containing wormholes. In some cases, the bounds we discuss coincide with the weak gravity conjecture, and with the Kontsevich-Segal-Witten condition on complex metrics.",
-"published": "2026-05-06",
-"updated": "2026-07-07",
-"primary": "hep-th",
-"cats": [
-"hep-th",
-"gr-qc",
-"hep-ph"
-],
-"by": [
-"maloney"
-],
-"seen": "2026-12-18"
-},
-{
-"id": "2605.05189",
-"title": "Sharp Capacity Thresholds in Linear Associative Memory: From Top-1 Retrieval to Tail-Average Learning",
-"authors": [
-"Nicholas Barnfield",
-"Juno Kim",
-"Eshaan Nichani",
-"Jason D. Lee",
-"Yue M. Lu"
-],
-"abstract": "How many key-value associations can a $d\\times d$ linear memory store? The answer depends not only on the $d^2$ degrees of freedom in the memory matrix, but also on the retrieval criterion. Under isotropic Gaussian embeddings, we prove a sharp threshold for top-1 retrieval, where every signal must beat its largest distractor: the critical value of $d^2/(n\\log n)$ is $2$. Above the threshold, we explicitly construct a linear memory that retrieves all $n$ associations with high probability; below it, no data-dependent linear memory can do so. The $\\log n$ factor is therefore the unavoidable extreme-value cost of winner-take-all decoding. Without the logarithmic factor---that is, when $n/d^2\\toα\\in(0,\\infty)$---simultaneous top-1 retrieval is impossible. The matched target can nevertheless remain near the top of the ranking. We capture this weaker retrieval goal with the Tail-Average Margin (TAM), which, for list size $k$, compares each signal with the average of its $k$ strongest competitors; a positive TAM margin certifies that the target belongs to the top-$k$ candidate list. When $k/n\\to r\\in(0,1)$, we learn the memory by empirical risk minimization with a smoothed TAM objective and derive an exact high-dimensional characterization through a two-parameter scalar variational problem. The result gives limiting laws for signal and competitor scores, margins, and percentile ranks. Sending the ridge parameter to zero after the high-dimensional limit yields a closed-form critical load $α_c(r)$ separating vanishing from positive average loss. The analysis in this work also develops a coupled leave-one-out method for matrix-valued empirical risk problems in which each sample enters many dependent comparisons, a tool that may be useful beyond associative memory.",
-"published": "2026-05-06",
-"updated": "2026-08-19",
-"primary": "stat.ML",
-"cats": [
-"stat.ML",
-"cs.IT",
-"cs.LG"
-],
-"by": [
-"jdlee"
 ],
 "seen": "2026-12-18"
 }
